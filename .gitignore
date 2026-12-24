@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local data / logs
+data/progress.db
+data/progress.db-wal
+data/progress.db-shm
+data/server.log
+data/fetch.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Attachments kept for provenance
+.cloud-attachments/

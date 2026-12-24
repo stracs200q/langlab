@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-fontsize="2">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ur LangLab</title>
+  <meta name="description" content="Learn vocabulary with pictures, sounds and small challenges." />
+  <link rel="icon" href="/app/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/app/css/styles.css?v=14" />
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+
+  <div class="app">
+    <aside class="rail rail-left" aria-label="Main navigation">
+      <a class="rail-brand" href="#/languages" aria-label="Ur LangLab home">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <path fill="var(--green)" d="M15.3 20.6c-.7-4-.6-7.3.2-9.9h1.7c.7 2.7.7 6-.1 9.9z"/>
+          <path fill="var(--green)" d="M15.6 16.4c-3.9.2-6.4-1.6-7.1-5.1 3.7-.5 6.3 1.4 7.1 5.1z"/>
+          <path fill="var(--green-strong)" d="M16.5 13.8c3.8.3 6.1-1.3 6.8-4.6-3.4-.6-6.1 1.1-6.8 4.6z"/>
+          <path fill="var(--green)" opacity=".7" d="M16.1 10.9c-.2-2.9 1.2-5 3.7-6.1.5 2.9-.9 5.1-3.7 6.1z"/>
+          <rect x="8.4" y="20.4" width="15.2" height="3.2" rx="1.4" fill="#b06a49"/>
+          <path fill="#c9835f" d="M10.2 23.6h11.6l-1.5 6.4H11.7z"/>
+        </svg>
+      </a>
+      <nav class="rail-nav">
+        <a class="rail-btn" data-nav="home" href="#/de" title="Home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/></svg>
+        </a>
+        <a class="rail-btn" data-nav="games" href="#/de/games" title="Games">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="5"/><path d="M7 10v4M5 12h4M16 11h.01M18.5 13.5h.01"/></svg>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="view">
+      <div id="view" tabindex="-1">
+        <div class="page-loading">Loading your words…</div>
+      </div>
+      <footer class="app-footer">
+        <p><span id="footer-version">Version 1.0.0</span></p>
+        <p>© 2026 Ur LangLab · source order 1 – N preserved for every language</p>
+      </footer>
+    </main>
+
+    <aside class="rail rail-right" aria-label="Utilities">
+      <button class="rail-btn" id="theme-toggle" title="Toggle dark mode" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      </button>
+      <a class="rail-stat rail-stat--good" id="rail-good" href="#/de/games" title="Answers without help">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+      </a>
+      <a class="rail-stat rail-stat--bad" id="rail-bad" href="#/de/mistakes" title="Mistake words">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </a>
+      <a class="rail-btn" id="rail-levels" href="#/de/levels" title="Levels">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-6M12 15 7 9M12 15l5-6M6 9h12M9 4h6"/></svg>
+      </a>
+      <a class="rail-btn rail-flag" id="rail-flag" href="#/languages" title="Language: German"
+        aria-label="Language: German" data-flag="de">
+        <svg viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="20" fill="#101010"/><rect y="20" width="60" height="20" fill="#dd0000"/><rect y="40" width="60" height="20" fill="#ffce00"/></svg>
+      </a>
+      <button class="rail-btn" id="open-settings" title="Settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2 2 2 0 1 1-4 0 1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.7 1.7 0 0 0 3 15a2 2 0 1 1 0-4 1.7 1.7 0 0 0 1.5-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.7 1.7 0 0 0 10 4.6a2 2 0 1 1 4 0 1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1A1.7 1.7 0 0 0 21 11a2 2 0 1 1 0 4z"/></svg>
+      </button>
+      <button class="rail-btn" id="open-profile" title="Profile" aria-label="Profile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+      </button>
+    </aside>
+  </div>
+
+  <button class="fontsize-btn" id="fontsize-toggle" title="Text size">A+</button>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="modal-root" class="modal-root" hidden></div>
+
+  <script type="module" src="/app/js/app.js?v=14"></script>
+</body>
+</html>

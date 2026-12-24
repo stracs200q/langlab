@@ -1,0 +1,76 @@
+/* Games hub — "Let's play with words." */
+import { store } from "../store.js?v=11";
+import { esc, icon } from "../ui.js?v=9";
+
+/* One distinct icon per game, so no two cards repeat the same picture. */
+const MODE_ICONS = {
+  easiest: "type",
+  improve: "cards",
+  sentences: "time",
+  meaning: "picture",
+  littlewords: "letters",
+  rain: "rain",
+  fill: "pencil",
+  shadowing: "headphones",
+  match: "tiles",
+  search: "search",
+};
+
+function gameCard(mode) {
+  return `<a class="game-card" href="#${esc(mode.route)}">
+    ${mode.badge ? `<span class="badge ${mode.badge === "NEW" ? "badge--blue" : "badge--gold"}">${mode.badge === "NEW" ? "★ NEW" : "★ " + esc(mode.badge)}</span>` : ""}
+    <span class="game-icon" aria-hidden="true">${icon(MODE_ICONS[mode.id] || "help")}</span>
+    <span>
+      <h3>${esc(mode.title)}</h3>
+      <p>${esc(mode.description)}</p>
+    </span>
+    <span class="kbd-hint" aria-hidden="true">▶</span>
+  </a>`;
+}
+
+export function renderHub(container) {
+  const modes = store.config.modes;
+  const start = modes.find((m) => m.group === "start");
+  const fresh = modes.filter((m) => m.group === "new");
+
+  container.innerHTML = `
+    <div class="page page--wide">
+      <div class="hub-head">
+        <div>
+          <div class="eyebrow">Small steps, lasting words</div>
+          <h1 class="display">Grow <em>Your Words</em></h1>
+          <p class="lead">Short focused sessions to train memory and recall.</p>
+        </div>
+      </div>
+
+      <a class="banner" href="#${esc(start.route)}">
+        <span class="banner-media" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <path fill="var(--green)" d="M15.3 20.6c-.7-4-.6-7.3.2-9.9h1.7c.7 2.7.7 6-.1 9.9z"/>
+            <path fill="var(--green)" d="M15.6 16.4c-3.9.2-6.4-1.6-7.1-5.1 3.7-.5 6.3 1.4 7.1 5.1z"/>
+            <path fill="var(--green-strong)" d="M16.5 13.8c3.8.3 6.1-1.3 6.8-4.6-3.4-.6-6.1 1.1-6.8 4.6z"/>
+            <path fill="var(--green)" opacity=".7" d="M16.1 10.9c-.2-2.9 1.2-5 3.7-6.1.5 2.9-.9 5.1-3.7 6.1z"/>
+            <rect x="8.4" y="20.4" width="15.2" height="3.2" rx="1.4" fill="#b06a49"/>
+            <path fill="#c9835f" d="M10.2 23.6h11.6l-1.5 6.4H11.7z"/>
+          </svg>
+        </span>
+        <span class="banner-body">
+          <span class="banner-kicker">Start here</span>
+          <h2>${esc(start.title)}</h2>
+          <span class="banner-tags">
+            <span>${icon("eye")} See</span>
+            <span>${icon("speaker")} Hear</span>
+            <span>${icon("play")} Type</span>
+          </span>
+          <span class="banner-note">${esc(start.description)}</span>
+        </span>
+        <span class="banner-arrow" aria-hidden="true">${icon("arrowRight")}</span>
+      </a>
+
+      <div class="section-head">
+        <h2 class="section-title">New games available</h2>
+        <span class="section-sub">Fresh in Ur LangLab · try them first</span>
+      </div>
+      <div class="game-grid">${fresh.map(gameCard).join("")}</div>
+    </div>`;
+}
