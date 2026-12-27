@@ -7,6 +7,19 @@ const PREF_KEYS = { de: "ev.prefs.v1", en: "ev.prefs.en.v1" };
 /* Rounds ship in two sizes only: 5-word rounds were retired. */
 export const ROUND_SIZES = [10, 20];
 export const DEFAULT_ROUND_SIZE = 10;
+/* A2 and above always use 20-word rounds; the size chooser is A1 only. */
+export const ADVANCED_ROUND_SIZE = 20;
+const LEVEL_RANK = { a1: 1, a2: 2, b1: 3, b2: 4, c1: 5, c2: 6 };
+
+export function isAdvancedLevel(level = store?.level) {
+  return (LEVEL_RANK[String(level || "").toLowerCase()] || 1) >= 2;
+}
+
+/** Effective round size for a level: 20 for A2+, the saved choice for A1. */
+export function effectiveRoundSize(level = store?.level, requested = null) {
+  if (isAdvancedLevel(level)) return ADVANCED_ROUND_SIZE;
+  return normalizeRoundSize(requested ?? store?.prefs?.roundSize);
+}
 
 /** Coerce any saved/URL size (e.g. a stale 5) to a supported one. */
 export function normalizeRoundSize(value) {
@@ -137,15 +150,11 @@ export function paintRails() {
 /** The static shell links always point at the active language. */
 export function paintChromeLinks() {
   const links = {
-    home: document.querySelector('[data-nav="home"]'),
-    games: document.querySelector('[data-nav="games"]'),
     good: document.getElementById("rail-good"),
     bad: document.getElementById("rail-bad"),
     levels: document.getElementById("rail-levels"),
   };
   const targets = {
-    home: store.base,
-    games: `${store.base}/games`,
     good: `${store.base}/games`,
     bad: `${store.base}/mistakes`,
     levels: `${store.base}/levels`,

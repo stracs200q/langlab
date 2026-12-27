@@ -71,5 +71,5 @@ export const api = {
   credits: () => request("/api/credits"),
   assets: () => request("/api/assets/status"),
   setRoundSize: (roundSize) => request("/api/settings", { method: "POST", headers: jsonHeaders, body: JSON.stringify({ roundSize }) }),
-  reset: () => request("/api/reset", { method: "POST" }),
+  reset: () => request("/api/reset?all=1", { method: "POST" }),
 };

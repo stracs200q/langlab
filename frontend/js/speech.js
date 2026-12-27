@@ -1,14 +1,14 @@
 /* Reliable pronunciation, in priority order:
      1. a local MP3 recorded for the entry (assets/audio[/en]/item_XXX_word|sentence.mp3),
      2. speechSynthesis with a voice for the active language (de-DE / en-GB),
-     3. A2 only: a real English/German clip from the local /api/tts cache,
-     4. a short Web Audio cue when none is available — never silent.
+     3. every level: a real English/German clip from the local /api/tts cache,
+     4. a short Web Audio cue only when the network clip also fails — never silent.
 
    English is locked to English voices only and German to German voices only.
    A French or other non-matching voice is never selected.
 */
 import { toast } from "./ui.js?v=9";
-import { store } from "./store.js?v=11";
+import { store } from "./store.js?v=12";
 
 const LANG_TAG = { de: "de-DE", en: "en-GB" };
 const LANG_FALLBACK_TAG = { de: "de-DE", en: "en-US" };
@@ -291,7 +291,7 @@ function notifyTtsUnavailable(lang) {
   toast(`${LANG_NAME[code]} pronunciation audio is unavailable right now — check your connection or add a ${LANG_NAME[code]} voice.`, 5200);
 }
 
-/** A2 fallback: real English/German audio from the backend cache (never French). */
+/** Fallback for every level: real English/German audio from the backend cache (never French). */
 function playTtsFallback(lang, text, { onStart = null, token = synthRequestId } = {}) {
   const code = isEnglishLang(lang) ? "en" : "de";
   try {
@@ -500,51 +500,45 @@ function speakLockedNow(lang, text, { rate = 0.92, pitch = 1, onStart = null } =
 }
 
 function speakSynth(text, { rate = 0.92, pitch = 1, onStart = null } = {}) {
-  const a2 = store.level === "a2";
   const code = isEnglishLang(store.lang) ? "en" : "de";
   if (!speechAvailable()) {
-    if (a2) {
-      const token = ++synthRequestId;
-      stopLastAudio();
-      return playTtsFallback(code, text, { onStart, token });
-    }
-    tick("fallback");
-    notify("No speech engine here — playing a short cue instead.");
-    return false;
+    const token = ++synthRequestId;
+    stopLastAudio();
+    return playTtsFallback(code, text, { onStart, token });
   }
 
   primeVoices();
   const token = ++synthRequestId;
-  if (a2) {
-    stopLastAudio();
-    try { synth().cancel(); } catch { /* ignore */ }
-  }
+  stopLastAudio();
+  try { synth().cancel(); } catch { /* ignore */ }
   let fellBack = false;
-  const fallback = a2
-    ? () => {
-        if (fellBack || token !== synthRequestId) return;
-        fellBack = true;
-        playTtsFallback(code, text, { onStart, token });
-      }
-    : null;
+  const fallback = () => {
+    if (fellBack || token !== synthRequestId) return;
+    fellBack = true;
+    playTtsFallback(code, text, { onStart, token });
+  };
   const voice = languageVoice(code);
   if (voice) {
     return speakLockedNow(code, text, { rate, pitch, onStart }, voice, fallback, token);
   }
 
-  /* Voices can load asynchronously (or only non-matching voices can be listed
-     first). Wait for voiceschanged before deciding that no voice exists. */
-  waitForLanguageVoices(code, 1600).then(() => {
+  /* If voices are loaded but none matches the active language, use the real
+     language clip right away (no 1.6 s wait). If the list is still empty,
+     wait briefly for voiceschanged, then use the clip. */
+  const startOrFallback = () => {
     if (token !== synthRequestId) return;
     const ready = languageVoice(code);
     if (ready) {
       speakLockedNow(code, text, { rate, pitch, onStart }, ready, fallback, token);
-    } else if (fallback) {
-      fallback();
     } else {
-      voiceMissing(code, text, { rate, pitch, onStart });
+      fallback();
     }
-  });
+  };
+  if (loadVoices().length) {
+    fallback();
+  } else {
+    waitForLanguageVoices(code, 500).then(startOrFallback);
+  }
   return true;
 }
 

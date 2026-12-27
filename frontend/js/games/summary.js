@@ -1,7 +1,7 @@
 /* Shared end-of-session summary for the practice games. */
 import { esc, icon } from "../ui.js?v=9";
-import { wordCardHtml, bindWordCards } from "../views/cards.js";
-import { refreshStats, store } from "../store.js?v=11";
+import { wordCardHtml, bindWordCards } from "../views/cards.js?v=2";
+import { refreshStats, store } from "../store.js?v=12";
 
 export function renderSessionSummary(container, {
   title = "Well done!",
@@ -26,17 +26,16 @@ export function renderSessionSummary(container, {
         </div>
         <h1>${esc(title)}</h1>
         ${subtitle ? `<div class="complete-round">${esc(subtitle)}</div>` : ""}
-        <div class="complete-score">Without help: ${withoutHelp} / ${total}</div>
-        <div class="complete-rate">${percent}% · ${correct} correct answers</div>
+        <div class="complete-score">Score: ${correct} / ${total}</div>
+        <div class="complete-rate">${percent}% without help</div>
 
         ${entries.length ? `
-          <div class="your-words-label">YOUR WORDS</div>
+          <div class="your-words-label">WORDS</div>
           <div class="your-words" id="session-words">${entries.map((e) => wordCardHtml(e)).join("")}</div>
         ` : ""}
 
         <div class="complete-actions">
           <button class="btn" id="session-restart">${icon("restart")} ${esc(restartLabel)}</button>
-          <a class="btn" href="#${store.base}/rounds">All rounds</a>
           <a class="btn btn--primary" href="#${store.base}/games">Back to games ${icon("arrowRight")}</a>
         </div>
       </div>

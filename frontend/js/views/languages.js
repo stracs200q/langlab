@@ -1,5 +1,5 @@
 /* Language selection hub — English and German are both live. */
-import { store } from "../store.js?v=11";
+import { store } from "../store.js?v=12";
 import { esc, flagSvg } from "../ui.js?v=9";
 
 const MARKS = [

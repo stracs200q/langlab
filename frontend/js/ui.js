@@ -1,10 +1,12 @@
 /* Shared UI helpers: DOM building, icons, flags, modal, toast, text utilities. */
-import { store } from "./store.js?v=11";
+import { store } from "./store.js?v=12";
 
 const ICONS = {
   back: '<path d="m14.5 5.5-6.5 6.5 6.5 6.5"/>',
   restart: '<path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.2 4.8v4.4h4.4"/>',
   eye: '<path d="M2.5 12S6 6 12 6s9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.6"/>',
+  eyeOff: '<path d="M3 3l18 18"/><path d="M10.6 6.2A9.8 9.8 0 0 1 12 6c6 0 9.5 6 9.5 6a17 17 0 0 1-3.1 3.7M6.6 7.6A16.6 16.6 0 0 0 2.5 12s3.5 6 9.5 6a9.4 9.4 0 0 0 4-.9"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
+  sentence: '<path d="M4 6h16M4 10.5h16M4 15h11M4 19.5h7"/>',
   speaker: '<path d="M11 5 6.6 9H3v6h3.6L11 19z"/><path d="M15.5 9.2a4 4 0 0 1 0 5.6M18.4 6.3a8 8 0 0 1 0 11.4"/>',
   star: '<path d="m12 3.6 2.6 5.3 5.9.9-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.8l5.9-.9z"/>',
   check: '<path d="m5 12.5 4.6 4.6L19 7.6"/>',

@@ -1,8 +1,8 @@
 /* Round completion screen: "Well done!" + YOUR WORDS. */
 import { api } from "../api.js";
-import { store, normalizeRoundSize } from "../store.js?v=11";
+import { store, effectiveRoundSize } from "../store.js?v=12";
 import { esc, icon } from "../ui.js?v=9";
-import { wordCardHtml, bindWordCards } from "./cards.js";
+import { wordCardHtml, bindWordCards } from "./cards.js?v=2";
 
 const BOOK = `<svg viewBox="0 0 48 48" aria-hidden="true">
   <rect x="6" y="8" width="16" height="32" rx="4" fill="#1a73c8"/>
@@ -13,7 +13,7 @@ const BOOK = `<svg viewBox="0 0 48 48" aria-hidden="true">
 </svg>`;
 
 export async function renderComplete(container, params) {
-  const size = normalizeRoundSize(Number(params.size) || store.prefs.roundSize);
+  const size = effectiveRoundSize(store.level, Number(params.size) || store.prefs.roundSize);
   const roundNo = Number(params.round) || 1;
   const data = await api.round(roundNo, size);
   const entries = data.entries;

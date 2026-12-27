@@ -1,0 +1,27 @@
+[audio:en] 549 entries x 2 clips · workers=6
+[audio:en] 25/549 entries · 25 complete · 4s
+[audio:en] 50/549 entries · 50 complete · 7s
+[audio:en] 75/549 entries · 75 complete · 11s
+[audio:en] 100/549 entries · 100 complete · 14s
+[audio:en] 125/549 entries · 125 complete · 18s
+[audio:en] 150/549 entries · 150 complete · 21s
+[audio:en] 175/549 entries · 175 complete · 24s
+[audio:en] 200/549 entries · 200 complete · 28s
+[audio:en] 225/549 entries · 225 complete · 32s
+[audio:en] 250/549 entries · 250 complete · 35s
+[audio:en] 275/549 entries · 275 complete · 39s
+[audio:en] 300/549 entries · 300 complete · 42s
+[audio:en] 325/549 entries · 325 complete · 46s
+[audio:en] 350/549 entries · 350 complete · 49s
+[audio:en] 375/549 entries · 375 complete · 53s
+[audio:en] 400/549 entries · 400 complete · 56s
+[audio:en] 425/549 entries · 425 complete · 60s
+[audio:en] 450/549 entries · 450 complete · 64s
+[audio:en] 475/549 entries · 475 complete · 68s
+[audio:en] 500/549 entries · 500 complete · 72s
+[audio:en] 525/549 entries · 525 complete · 75s
+[audio:en] 549/549 entries · 549 complete · 79s
+[audio:en] verdict feedback_correct.mp3: downloaded
+[audio:en] verdict feedback_wrong.mp3: downloaded
+[audio:en] this run: {"ok": 549}
+[audio:en] dataset audio stats: {'words': 549, 'sentences': 549, 'entriesWithBoth': 549, 'missing': 0}

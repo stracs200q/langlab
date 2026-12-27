@@ -1,0 +1,831 @@
+301. der Chef | Mein Chef ist heute nicht im Büro.
+https://www.google.com/search?tbm=isch&q=empty+boss+office+desk
+
+302. der Doktor | Herr Doktor, ich habe Kopfschmerzen.
+https://www.google.com/search?tbm=isch&q=patient+with+headache+talking+to+doctor
+
+303. der Kollege | Mein Kollege hilft mir bei der Arbeit.
+https://www.google.com/search?tbm=isch&q=two+colleagues+working+together+office
+
+304. die Hausfrau | Meine Mutter ist Hausfrau.
+https://www.google.com/search?tbm=isch&q=woman+cleaning+cooking+at+home
+
+305. der Hausmann | Er bleibt zu Hause und ist Hausmann.
+https://www.google.com/search?tbm=isch&q=man+doing+housework+cooking
+
+306. der Lehrer | Der Lehrer erklärt die Grammatik.
+https://www.google.com/search?tbm=isch&q=teacher+writing+on+blackboard+classroom
+
+307. der Reiseführer | Der Reiseführer zeigt uns die Stadt.
+https://www.google.com/search?tbm=isch&q=tour+guide+showing+city+tourists
+
+308. arbeiten | Ich arbeite von Montag bis Freitag.
+https://www.google.com/search?tbm=isch&q=person+working+on+laptop+office
+
+309. der Fahrer | Der Fahrer fährt den Bus sehr vorsichtig.
+https://www.google.com/search?tbm=isch&q=bus+driver+driving+bus
+
+310. arbeitslos | Er ist leider seit zwei Monaten arbeitslos.
+https://www.google.com/search?tbm=isch&q=unemployed+person+searching+for+job
+
+311. verdienen | Sie verdient viel Geld als Ärztin.
+https://www.google.com/search?tbm=isch&q=doctor+holding+money+salary
+
+312. die Briefmarke | Ich brauche eine Briefmarke für den Brief.
+https://www.google.com/search?tbm=isch&q=postage+stamp+on+envelope
+
+313. das Handy | Wo ist mein Handy?
+https://www.google.com/search?tbm=isch&q=smartphone+on+table
+
+314. das Telefon | Das Telefon klingelt.
+https://www.google.com/search?tbm=isch&q=ringing+office+telephone
+
+315. der Computer | Ich schreibe eine E-Mail am Computer.
+https://www.google.com/search?tbm=isch&q=person+typing+on+desktop+computer
+
+316. der Drucker | Der Drucker hat kein Papier mehr.
+https://www.google.com/search?tbm=isch&q=office+printer+out+of+paper
+
+317. das Bild | Das Bild an der Wand ist sehr schön.
+https://www.google.com/search?tbm=isch&q=framed+painting+hanging+on+wall
+
+318. der Bleistift | Ich schreibe mit einem Bleistift.
+https://www.google.com/search?tbm=isch&q=writing+with+a+pencil+notebook
+
+319. der Kugelschreiber | Hast du einen Kugelschreiber für mich?
+https://www.google.com/search?tbm=isch&q=ballpoint+pen
+
+320. das Papier | Ich brauche ein Blatt Papier.
+https://www.google.com/search?tbm=isch&q=sheet+of+white+paper
+
+321. das Gepäck | Mein Gepäck ist sehr schwer.
+https://www.google.com/search?tbm=isch&q=heavy+suitcases+luggage+airport
+
+322. der Plan | Hast du einen Plan von der Stadt?
+https://www.google.com/search?tbm=isch&q=tourist+holding+city+map
+
+323. das Licht | Mach bitte das Licht an!
+https://www.google.com/search?tbm=isch&q=turning+on+light+switch+lamp
+
+324. das Bett | Ich bin müde und gehe ins Bett.
+https://www.google.com/search?tbm=isch&q=comfortable+bed+bedroom
+
+325. der Kühlschrank | Die Milch steht im Kühlschrank.
+https://www.google.com/search?tbm=isch&q=milk+bottle+inside+open+refrigerator
+
+326. die Flasche | Ich trinke eine Flasche Wasser.
+https://www.google.com/search?tbm=isch&q=bottle+of+mineral+water
+
+327. der Herd | Der Topf steht auf dem Herd.
+https://www.google.com/search?tbm=isch&q=cooking+pot+on+kitchen+stove
+
+328. der Schlüssel | Ich finde meinen Hausschlüssel nicht.
+https://www.google.com/search?tbm=isch&q=house+keys+keychain
+
+329. der Schrank | Die Kleidung hängt im Schrank.
+https://www.google.com/search?tbm=isch&q=clothes+hanging+in+wardrobe+closet
+
+330. das Sofa | Wir sitzen abends auf dem Sofa.
+https://www.google.com/search?tbm=isch&q=people+relaxing+on+living+room+sofa
+
+331. der Tisch | Das Essen steht auf dem Tisch.
+https://www.google.com/search?tbm=isch&q=food+served+on+dining+table
+
+332. das Glas | Ich möchte bitte ein Glas Saft.
+https://www.google.com/search?tbm=isch&q=glass+of+orange+juice
+
+333. die Fahrkarte | Wo kann ich eine Fahrkarte kaufen?
+https://www.google.com/search?tbm=isch&q=buying+bus+train+ticket+machine
+
+334. der Hund | Der Hund spielt im Park.
+https://www.google.com/search?tbm=isch&q=dog+playing+in+park
+
+335. die Katze | Die Katze schläft auf dem Stuhl.
+https://www.google.com/search?tbm=isch&q=cat+sleeping+on+chair
+
+336. das Pferd | Das Pferd läuft schnell.
+https://www.google.com/search?tbm=isch&q=horse+running+field
+
+337. die Kuh | Die Kuh gibt uns Milch.
+https://www.google.com/search?tbm=isch&q=cow+in+green+pasture
+
+338. das Schwein | Das Schwein ist rosa.
+https://www.google.com/search?tbm=isch&q=pink+pig+farm
+
+339. das Schaf | Auf der Wiese stehen viele Schafe.
+https://www.google.com/search?tbm=isch&q=sheep+grazing+on+meadow
+
+340. der Vogel | Der Vogel singt im Baum.
+https://www.google.com/search?tbm=isch&q=bird+singing+on+tree+branch
+
+341. der Fisch | Der Fisch schwimmt im Wasser.
+https://www.google.com/search?tbm=isch&q=fish+swimming+underwater
+
+342. die Maus | Die Maus frisst Käse.
+https://www.google.com/search?tbm=isch&q=mouse+eating+cheese
+
+343. der Löwe | Der Löwe ist ein großes Tier.
+https://www.google.com/search?tbm=isch&q=lion+wild+animal
+
+344. der Esel | Der Esel trägt schwere Taschen.
+https://www.google.com/search?tbm=isch&q=donkey+carrying+bags
+
+345. ich / du / er / sie / es / wir / ihr / Sie | Ich bin Student und du bist Lehrer.
+https://www.google.com/search?tbm=isch&q=student+and+teacher+talking
+
+346. der / die / das | Der Mann, die Frau und das Kind sind hier.
+https://www.google.com/search?tbm=isch&q=man+woman+and+child+family
+
+347. ein / kein | Ich habe ein Auto, aber kein Fahrrad.
+https://www.google.com/search?tbm=isch&q=car+without+bicycle
+
+348. dies | Dieses Buch ist sehr interessant.
+https://www.google.com/search?tbm=isch&q=person+reading+interesting+book
+
+349. mein / dein / ihr / unser / euer | Das ist mein Haus und das ist dein Auto.
+https://www.google.com/search?tbm=isch&q=house+and+car+driveway
+
+350. mich / dich / ihn / uns / mir / dir / ihm / ihnen | Kannst du mir bitte helfen?
+https://www.google.com/search?tbm=isch&q=person+helping+another+person
+
+351. all | Alle Schüler sind heute in der Klasse.
+https://www.google.com/search?tbm=isch&q=full+classroom+students
+
+352. wer / was | Wer ist das und was macht er?
+https://www.google.com/search?tbm=isch&q=person+asking+question+confused
+
+353. ab / an / auf / aus /bei / bis / durch / für / gegen / in / mit / nach / ohne / seit / über / um / unter /von / vor / zu / zwischen | Das Buch liegt auf dem Tisch und die Katze sitzt unter dem Stuhl.
+https://www.google.com/search?tbm=isch&q=book+on+table+cat+under+chair
+
+354. hell | Das Zimmer ist groß und hell.
+https://www.google.com/search?tbm=isch&q=bright+sunny+living+room
+
+355. dunkel | Im Winter wird es früh dunkel.
+https://www.google.com/search?tbm=isch&q=dark+winter+evening+streetlights
+
+356. gut | Das Essen schmeckt sehr gut.
+https://www.google.com/search?tbm=isch&q=delicious+meal+thumbs+up
+
+357. schlecht | Mir ist heute leider schlecht.
+https://www.google.com/search?tbm=isch&q=sick+person+feeling+nauseous
+
+358. ruhig | Unsere Straße ist sehr ruhig.
+https://www.google.com/search?tbm=isch&q=quiet+peaceful+residential+street
+
+359. neu | Ich habe ein neues Handy gekauft.
+https://www.google.com/search?tbm=isch&q=brand+new+smartphone+in+box
+
+360. billig | Die Schuhe sind sehr billig.
+https://www.google.com/search?tbm=isch&q=cheap+shoes+sale+price+tag
+
+361. günstig | Das Hotel ist gut und günstig.
+https://www.google.com/search?tbm=isch&q=affordable+hotel+room+good+value
+
+362. teuer | Das Auto ist mir zu teuer.
+https://www.google.com/search?tbm=isch&q=expensive+luxury+sports+car
+
+363. lustig | Der Film ist sehr lustig.
+https://www.google.com/search?tbm=isch&q=people+laughing+watching+comedy+movie
+
+364. wunderbar | Das Wetter ist heute wunderbar!
+https://www.google.com/search?tbm=isch&q=beautiful+sunny+blue+sky+park
+
+365. bitter / lecker | Der Kaffee ist bitter, aber der Kuchen ist lecker.
+https://www.google.com/search?tbm=isch&q=black+coffee+and+delicious+cake
+
+366. breit / schmal | Die Straße ist breit, aber der Weg ist schmal.
+https://www.google.com/search?tbm=isch&q=wide+road+and+narrow+path
+
+367. klar | Ja, alles ist klar!
+https://www.google.com/search?tbm=isch&q=person+nodding+understanding+ok+sign
+
+368. normal | Das ist ganz normal.
+https://www.google.com/search?tbm=isch&q=ordinary+everyday+scene
+
+369. jung | Mein Bruder ist noch sehr jung.
+https://www.google.com/search?tbm=isch&q=young+boy+smiling
+
+370. alt | Mein Großvater ist 80 Jahre alt.
+https://www.google.com/search?tbm=isch&q=elderly+80+year+old+grandfather
+
+371. ledig | Er ist noch ledig und nicht verheiratet.
+https://www.google.com/search?tbm=isch&q=single+man+smiling
+
+372. verheiratet | Meine Schwester ist seit zwei Jahren verheiratet.
+https://www.google.com/search?tbm=isch&q=married+couple+wearing+wedding+rings
+
+373. männlich | Bitte kreuzen Sie männlich oder weiblich an.
+https://www.google.com/search?tbm=isch&q=male+female+checkbox+form
+
+374. weiblich | Die Ärztin ist weiblich.
+https://www.google.com/search?tbm=isch&q=female+doctor+portrait
+
+375. klein | Unsere Wohnung ist klein, aber gemütlich.
+https://www.google.com/search?tbm=isch&q=small+cozy+apartment+interior
+
+376. groß | Berlin ist eine sehr große Stadt.
+https://www.google.com/search?tbm=isch&q=berlin+big+city+skyline
+
+377. kurz | Der Text ist sehr kurz.
+https://www.google.com/search?tbm=isch&q=short+text+note+paper
+
+378. lang | Die Hose ist zu lang für mich.
+https://www.google.com/search?tbm=isch&q=trousers+pants+too+long
+
+379. falsch | Die Antwort ist leider falsch.
+https://www.google.com/search?tbm=isch&q=red+cross+wrong+answer+exam
+
+380. richtig | Deine Lösung ist richtig!
+https://www.google.com/search?tbm=isch&q=green+checkmark+correct+answer
+
+381. schnell | Der Zug fährt sehr schnell.
+https://www.google.com/search?tbm=isch&q=high+speed+bullet+train
+
+382. langsam | Bitte sprechen Sie etwas langsamer!
+https://www.google.com/search?tbm=isch&q=turtle+snail+slow+motion
+
+383. laut | Die Musik ist zu laut.
+https://www.google.com/search?tbm=isch&q=loud+music+speaker+covering+ears
+
+384. leise | Sei bitte leise, das Baby schläft.
+https://www.google.com/search?tbm=isch&q=shh+finger+on+lips+sleeping+baby
+
+385. leicht / erleichtert | Die Prüfung war leicht und ich bin erleichtert.
+https://www.google.com/search?tbm=isch&q=relieved+student+after+easy+exam
+
+386. schwer | Der Koffer ist sehr schwer.
+https://www.google.com/search?tbm=isch&q=person+lifting+heavy+suitcase
+
+387. geöffnet | Das Geschäft ist bis 20 Uhr geöffnet.
+https://www.google.com/search?tbm=isch&q=open+sign+on+shop+door
+
+388. geschlossen | Am Sonntag ist die Bank geschlossen.
+https://www.google.com/search?tbm=isch&q=closed+sign+on+bank+door
+
+389. automatisch | Die Tür öffnet sich automatisch.
+https://www.google.com/search?tbm=isch&q=automatic+sliding+glass+doors
+
+390. bar | Kann ich hier bar bezahlen?
+https://www.google.com/search?tbm=isch&q=paying+with+cash+money
+
+391. eilig | Ich habe es heute sehr eilig.
+https://www.google.com/search?tbm=isch&q=person+running+checking+watch+in+a+hurry
+
+392. fertig | Bist du mit den Hausaufgaben fertig?
+https://www.google.com/search?tbm=isch&q=student+finished+homework+desk
+
+393. fremd | Ich bin fremd hier in der Stadt.
+https://www.google.com/search?tbm=isch&q=lost+tourist+looking+at+map+in+city
+
+394. herzlich | Herzlich willkommen in Deutschland!
+https://www.google.com/search?tbm=isch&q=welcome+sign+handshake
+
+395. kaputt | Mein Fahrrad ist leider kaputt.
+https://www.google.com/search?tbm=isch&q=broken+bicycle+flat+tire
+
+396. möglich | Ist ein Termin morgen möglich?
+https://www.google.com/search?tbm=isch&q=calendar+appointment+check
+
+397. nächst | Nächste Woche fahre ich in Urlaub.
+https://www.google.com/search?tbm=isch&q=calendar+next+week+vacation
+
+398. spät | Es ist schon spät, wir müssen gehen.
+https://www.google.com/search?tbm=isch&q=clock+showing+late+night+time
+
+399. weit | Der Bahnhof ist nicht weit von hier.
+https://www.google.com/search?tbm=isch&q=train+station+nearby+walking+distance
+
+400. wichtig | Deutsch lernen ist sehr wichtig für mich.
+https://www.google.com/search?tbm=isch&q=learning+german+language+books
+401. gestorben | Sein Großvater ist letztes Jahr gestorben.
+https://www.google.com/search?tbm=isch&q=memorial+candle+flowers
+
+402. tot | Der Vogel im Garten ist leider tot.
+https://www.google.com/search?tbm=isch&q=wilted+dead+flower+leaf
+
+403. der Tod | Der Tod gehört zum Leben.
+https://www.google.com/search?tbm=isch&q=cemetery+graveyard+peaceful
+
+404. best | Du bist mein bester Freund!
+https://www.google.com/search?tbm=isch&q=two+best+friends+hugging+smiling
+
+405. frei | Ist dieser Platz noch frei?
+https://www.google.com/search?tbm=isch&q=empty+seat+chair+cafe
+
+406. einfach | Die Übung ist sehr einfach.
+https://www.google.com/search?tbm=isch&q=easy+math+problem+1+plus+1
+
+407. gleich | Wir sind gleich alt.
+https://www.google.com/search?tbm=isch&q=two+friends+same+age+smiling
+
+408. müde | Ich habe viel gearbeitet und bin müde.
+https://www.google.com/search?tbm=isch&q=tired+person+yawning+at+desk
+
+409. hoch | Der Berg ist sehr hoch.
+https://www.google.com/search?tbm=isch&q=high+snowy+mountain+peak
+
+410. wenig | Ich habe heute nur wenig Zeit.
+https://www.google.com/search?tbm=isch&q=person+looking+at+watch+little+time
+
+411. kulturell | Berlin bietet viele kulturelle Veranstaltungen.
+https://www.google.com/search?tbm=isch&q=museum+theater+cultural+event
+
+412. gültig | Mein Pass ist noch zwei Jahre gültig.
+https://www.google.com/search?tbm=isch&q=valid+passport+with+stamps
+
+413. verboten | Rauchen ist hier verboten!
+https://www.google.com/search?tbm=isch&q=no+smoking+forbidden+sign
+
+414. sein | Ich bin glücklich und gesund.
+https://www.google.com/search?tbm=isch&q=happy+healthy+person+smiling
+
+415. machen | Was machst du am Wochenende?
+https://www.google.com/search?tbm=isch&q=friends+enjoying+weekend+activities
+
+416. fragen | Darf ich Sie etwas fragen?
+https://www.google.com/search?tbm=isch&q=student+raising+hand+asking+question
+
+417. antworten | Bitte antworten Sie schnell auf meine E-Mail.
+https://www.google.com/search?tbm=isch&q=person+replying+to+email+laptop
+
+418. sich kümmern | Die Mutter kümmert sich um ihr Baby.
+https://www.google.com/search?tbm=isch&q=mother+taking+care+of+baby
+
+419. können | Kannst du gut Deutsch sprechen?
+https://www.google.com/search?tbm=isch&q=people+speaking+german+conversation
+
+420. finden | Ich kann meinen Schlüssel nicht finden.
+https://www.google.com/search?tbm=isch&q=person+looking+for+lost+keys
+
+421. stellen | Bitte stellen Sie die Flasche auf den Tisch.
+https://www.google.com/search?tbm=isch&q=hand+placing+bottle+on+table
+
+422. suchen | Ich suche eine neue Wohnung in der Stadt.
+https://www.google.com/search?tbm=isch&q=person+searching+apartments+online
+
+423. werden | Mein Sohn möchte später Arzt werden.
+https://www.google.com/search?tbm=isch&q=child+dressed+as+doctor+stethoscope
+
+424. anfangen | Der Unterricht fängt um 8 Uhr an.
+https://www.google.com/search?tbm=isch&q=clock+8+am+school+class+starting
+
+425. enden | Der Film endet um 22 Uhr.
+https://www.google.com/search?tbm=isch&q=movie+theater+end+credits+screen
+
+426. benutzen | Im Unterricht darf man kein Handy benutzen.
+https://www.google.com/search?tbm=isch&q=no+cell+phone+in+classroom+sign
+
+427. kommen | Woher kommen Sie?
+https://www.google.com/search?tbm=isch&q=world+map+flags+countries
+
+428. unterschreiben | Bitte unterschreiben Sie hier unten.
+https://www.google.com/search?tbm=isch&q=hand+signing+document+with+pen
+
+429. leben | Meine Familie lebt in Marokko.
+https://www.google.com/search?tbm=isch&q=morocco+city+family+home
+
+430. sehen | Ich sehe einen Vogel im Garten.
+https://www.google.com/search?tbm=isch&q=person+looking+at+bird+in+garden
+
+431. hören | Ich höre gern klassische Musik.
+https://www.google.com/search?tbm=isch&q=person+listening+to+music+headphones
+
+432. helfen | Kann ich Ihnen helfen?
+https://www.google.com/search?tbm=isch&q=person+helping+elderly+with+bags
+
+433. brauchen | Ich brauche Hilfe bei den Hausaufgaben.
+https://www.google.com/search?tbm=isch&q=student+needing+help+studying
+
+434. müssen | Ich muss heute früh aufstehen.
+https://www.google.com/search?tbm=isch&q=alarm+clock+waking+up+early
+
+435. abgeben | Ich muss das Formular im Büro abgeben.
+https://www.google.com/search?tbm=isch&q=handing+over+form+at+office+desk
+
+436. holen | Ich hole dich vom Bahnhof ab.
+https://www.google.com/search?tbm=isch&q=picking+up+friend+at+train+station
+
+437. sich duschen | Ich dusche mich jeden Morgen.
+https://www.google.com/search?tbm=isch&q=person+taking+morning+shower
+
+438. baden | Im Sommer baden wir gern im Meer.
+https://www.google.com/search?tbm=isch&q=people+swimming+bathing+in+sea
+
+439. sich waschen | Vor dem Essen wasche ich mir die Hände.
+https://www.google.com/search?tbm=isch&q=washing+hands+with+soap+and+water
+
+440. besuchen | Am Sonntag besuchen wir unsere Großeltern.
+https://www.google.com/search?tbm=isch&q=family+visiting+grandparents
+
+441. anmachen | Es ist dunkel, mach bitte das Licht an.
+https://www.google.com/search?tbm=isch&q=finger+turning+on+light+switch
+
+442. schlafen | Das Kind schläft schon.
+https://www.google.com/search?tbm=isch&q=child+sleeping+peacefully+in+bed
+
+443. kochen | Meine Mutter kocht heute eine leckere Suppe.
+https://www.google.com/search?tbm=isch&q=mother+cooking+soup+in+kitchen
+
+444. aufstehen | Ich stehe jeden Tag um 7 Uhr auf.
+https://www.google.com/search?tbm=isch&q=waking+up+getting+out+of+bed
+
+445. stehen | Im Bus sind keine Plätze frei, ich muss stehen.
+https://www.google.com/search?tbm=isch&q=passengers+standing+inside+crowded+bus
+
+446. gehen | Wir gehen heute Abend ins Kino.
+https://www.google.com/search?tbm=isch&q=friends+walking+into+movie+theater
+
+447. laufen | Er läuft jeden Morgen im Park.
+https://www.google.com/search?tbm=isch&q=man+jogging+running+in+park
+
+448. anmachen | Mach bitte das Radio an!
+https://www.google.com/search?tbm=isch&q=turning+on+radio+music
+
+449. ausmachen | Bitte mach den Fernseher aus!
+https://www.google.com/search?tbm=isch&q=turning+off+tv+remote+control
+
+450. riechen | Die Blumen riechen sehr gut.
+https://www.google.com/search?tbm=isch&q=woman+smelling+fresh+flowers
+
+451. liegen | Die Zeitung liegt auf dem Tisch.
+https://www.google.com/search?tbm=isch&q=newspaper+lying+on+coffee+table
+
+452. sitzen | Wir sitzen im Café und trinken Kaffee.
+https://www.google.com/search?tbm=isch&q=friends+sitting+in+cafe+drinking+coffee
+
+453. der Eintritt | Der Eintritt ins Museum ist für Kinder frei.
+https://www.google.com/search?tbm=isch&q=museum+entrance+ticket+booth
+
+454. der Blick | Vom Balkon hat man einen schönen Blick auf das Meer.
+https://www.google.com/search?tbm=isch&q=balcony+sea+view+ocean
+
+455. der Teil | Das ist der erste Teil vom Buch.
+https://www.google.com/search?tbm=isch&q=book+chapter+part+one
+
+456. der Automat | Ich kaufe die Fahrkarte am Automaten.
+https://www.google.com/search?tbm=isch&q=ticket+vending+machine+station
+
+457. das Formular | Bitte füllen Sie dieses Formular aus.
+https://www.google.com/search?tbm=isch&q=filling+out+application+form+pen
+
+458. der Fehler | Im Text sind leider zwei Fehler.
+https://www.google.com/search?tbm=isch&q=red+pen+circling+mistake+on+paper
+
+459. das Leben | Das Leben in der Stadt ist manchmal laut.
+https://www.google.com/search?tbm=isch&q=busy+city+life+traffic+street
+
+460. das Feuer | Wir machen im Garten ein kleines Feuer.
+https://www.google.com/search?tbm=isch&q=small+campfire+in+garden
+
+461. die Reparatur | Die Reparatur vom Auto ist sehr teuer.
+https://www.google.com/search?tbm=isch&q=car+repair+mechanic+garage
+
+462. der Termin | Ich habe morgen einen Termin beim Arzt.
+https://www.google.com/search?tbm=isch&q=doctor+appointment+calendar
+
+463. der Schluss | Zum Schluss singen alle zusammen ein Lied.
+https://www.google.com/search?tbm=isch&q=group+of+people+singing+together
+
+464. der Urlaub | Im August machen wir Urlaub am Meer.
+https://www.google.com/search?tbm=isch&q=summer+beach+vacation+relaxing
+
+465. das Rauchen | Das Rauchen ist ungesund.
+https://www.google.com/search?tbm=isch&q=cigarette+smoke+unhealthy+lungs
+
+466. die Reise | Wir wünschen Ihnen eine gute Reise!
+https://www.google.com/search?tbm=isch&q=travelers+with+suitcases+airplane
+
+467. der Anfang | Am Anfang war Deutsch etwas schwer.
+https://www.google.com/search?tbm=isch&q=beginner+german+textbook+first+page
+
+468. die Ankunft | Die Ankunft des Zuges ist um 14:30 Uhr.
+https://www.google.com/search?tbm=isch&q=train+arriving+at+platform+board
+
+469. der Anschluss | Ich habe meinen Anschluss nach Berlin verpasst.
+https://www.google.com/search?tbm=isch&q=missed+train+connection+station
+
+470. der Ausgang | Wo ist hier bitte der Ausgang?
+https://www.google.com/search?tbm=isch&q=green+exit+sign+door
+
+471. die Auskunft | Fragen Sie bitte an der Auskunft nach dem Weg.
+https://www.google.com/search?tbm=isch&q=information+desk+train+station
+
+472. das Beispiel | Kannst du mir ein Beispiel geben?
+https://www.google.com/search?tbm=isch&q=teacher+writing+example+on+board
+
+473. das Ende | Die Straße hat hier ein Ende.
+https://www.google.com/search?tbm=isch&q=dead+end+road+sign
+
+474. das Ergebnis | Morgen bekommen wir das Ergebnis der Prüfung.
+https://www.google.com/search?tbm=isch&q=exam+results+paper+grade
+
+475. die Führung | Die Führung durch das Schloss dauert eine Stunde.
+https://www.google.com/search?tbm=isch&q=guided+tour+inside+castle
+
+476. das Gewicht | Das Gepäck hat ein Gewicht von 20 Kilo.
+https://www.google.com/search?tbm=isch&q=weighing+suitcase+scale+airport
+
+477. das Glück | Viel Glück bei der Prüfung!
+https://www.google.com/search?tbm=isch&q=four+leaf+clover+good+luck
+
+478. die Gruppe | Unsere Gruppe lernt zusammen Deutsch.
+https://www.google.com/search?tbm=isch&q=study+group+students+learning+together
+
+479. die Größe | Welche Größe haben Sie?
+https://www.google.com/search?tbm=isch&q=clothing+size+labels+S+M+L+XL
+
+480. die Karte | Ich bezahle im Restaurant mit Karte.
+https://www.google.com/search?tbm=isch&q=paying+by+credit+card+restaurant
+
+481. das Lied | Dieses Lied ist sehr bekannt.
+https://www.google.com/search?tbm=isch&q=musical+notes+song+sheet
+
+482. die Maschine | Die Maschine nach Frankfurt fliegt pünktlich ab.
+https://www.google.com/search?tbm=isch&q=airplane+taking+off+runway
+
+483. die Mitte | Der Tisch steht in der Mitte vom Zimmer.
+https://www.google.com/search?tbm=isch&q=table+in+center+middle+of+room
+
+484. die Ordnung | Alles ist in Ordnung!
+https://www.google.com/search?tbm=isch&q=thumbs+up+everything+is+okay
+
+485. das Problem | Kein Problem, ich helfe dir gerne.
+https://www.google.com/search?tbm=isch&q=friendly+person+helping+no+problem
+
+486. das Wort | Wie schreibt man dieses Wort?
+https://www.google.com/search?tbm=isch&q=writing+german+word+in+notebook
+
+487. die Zigarette | Er raucht eine Zigarette vor der Tür.
+https://www.google.com/search?tbm=isch&q=man+smoking+cigarette+outside
+
+488. der Zoll | Am Flughafen müssen wir durch den Zoll gehen.
+https://www.google.com/search?tbm=isch&q=airport+customs+checkpoint
+
+489. der Mensch | Alle Menschen brauchen Wasser und Essen.
+https://www.google.com/search?tbm=isch&q=diverse+group+of+people+smiling
+
+490. früher | Früher habe ich in einer kleinen Stadt gewohnt.
+https://www.google.com/search?tbm=isch&q=old+vintage+photo+small+town
+
+491. später | Ich rufe dich später an.
+https://www.google.com/search?tbm=isch&q=person+looking+at+clock+call+later
+
+492. wann | Wann fährt der nächste Zug?
+https://www.google.com/search?tbm=isch&q=train+timetable+schedule+board
+
+493. dann | Zuerst esse ich, und dann lerne ich Deutsch.
+https://www.google.com/search?tbm=isch&q=eating+meal+then+studying+books
+
+494. bald | Bis bald, wir sehen uns morgen!
+https://www.google.com/search?tbm=isch&q=friends+waving+goodbye+see+you+soon
+
+495. gerade | Ich koche gerade das Mittagessen.
+https://www.google.com/search?tbm=isch&q=person+cooking+lunch+right+now
+
+496. jetzt | Jetzt habe ich keine Zeit.
+https://www.google.com/search?tbm=isch&q=busy+person+working+now
+
+497. zurzeit | Zurzeit mache ich einen Deutschkurs.
+https://www.google.com/search?tbm=isch&q=students+in+german+language+course
+
+498. sofort | Bitte kommen Sie sofort!
+https://www.google.com/search?tbm=isch&q=urgent+exclamation+mark+hurry
+
+499. gestern | Gestern hat es den ganzen Tag geregnet.
+https://www.google.com/search?tbm=isch&q=rainy+day+yesterday+calendar
+
+500. heute | Heute scheint die Sonne.
+https://www.google.com/search?tbm=isch&q=bright+sunny+day+today
+501. morgen | Morgen gehe ich mit meinen Freunden ins Kino.
+https://www.google.com/search?tbm=isch&q=calendar+tomorrow+cinema+tickets
+
+502. immer | Er trinkt morgens immer einen Kaffee.
+https://www.google.com/search?tbm=isch&q=morning+coffee+cup+every+day
+
+503. oft | Wir gehen am Wochenende oft im Park spazieren.
+https://www.google.com/search?tbm=isch&q=couple+walking+in+park+weekend
+
+504. nie | Ich trinke nie Alkohol.
+https://www.google.com/search?tbm=isch&q=no+alcohol+sign+crossed+out+glass
+
+505. lange | Wir mussten lange auf den Bus warten.
+https://www.google.com/search?tbm=isch&q=people+waiting+long+time+bus+stop
+
+506. warum | Warum lernst du Deutsch?
+https://www.google.com/search?tbm=isch&q=person+thinking+question+mark+why
+
+507. wie | Wie heißt du?
+https://www.google.com/search?tbm=isch&q=two+people+meeting+and+introducing
+
+508. wie viel | Wie viel kostet das Brot?
+https://www.google.com/search?tbm=isch&q=price+tag+on+fresh+bread+bakery
+
+509. also | Es regnet, also bleibe ich heute zu Hause.
+https://www.google.com/search?tbm=isch&q=rain+on+window+staying+cozy+at+home
+
+510. circa | Die Fahrt dauert circa zwanzig Minuten.
+https://www.google.com/search?tbm=isch&q=clock+showing+20+minutes+duration
+
+511. leider | Ich kann heute leider nicht kommen.
+https://www.google.com/search?tbm=isch&q=sad+person+apologizing+on+phone
+
+512. lieber | Ich trinke lieber Tee als Kaffee.
+https://www.google.com/search?tbm=isch&q=cup+of+tea+preferred+over+coffee
+
+513. nur | Ich habe nur fünf Euro in der Tasche.
+https://www.google.com/search?tbm=isch&q=5+euro+banknote+in+wallet
+
+514. vielleicht | Vielleicht fahren wir am Sonntag ans Meer.
+https://www.google.com/search?tbm=isch&q=person+thinking+about+beach+trip
+
+515. weiter | Bitte lesen Sie den Text weiter!
+https://www.google.com/search?tbm=isch&q=person+reading+next+page+of+book
+
+516. zurück | Wann kommst du aus dem Urlaub zurück?
+https://www.google.com/search?tbm=isch&q=person+returning+home+with+suitcase
+
+517. zusammen | Wir lernen zusammen für die Prüfung.
+https://www.google.com/search?tbm=isch&q=two+students+studying+together
+
+518. allein | Ich wohne allein in einer kleinen Wohnung.
+https://www.google.com/search?tbm=isch&q=person+relaxing+alone+in+apartment
+
+519. viel | Ich wünsche dir viel Erfolg!
+https://www.google.com/search?tbm=isch&q=thumbs+up+good+luck+success
+
+520. gern | Ich esse gern Pizza und Salat.
+https://www.google.com/search?tbm=isch&q=happy+person+eating+pizza+and+salad
+
+521. mehr | Ich möchte bitte noch mehr Wasser.
+https://www.google.com/search?tbm=isch&q=pouring+more+water+into+glass
+
+522. meist | Meist stehe ich um sieben Uhr auf.
+https://www.google.com/search?tbm=isch&q=alarm+clock+7+am+morning+routine
+
+523. sehr | Das Essen schmeckt sehr gut!
+https://www.google.com/search?tbm=isch&q=delicious+meal+smiling+person
+
+524. auch | Ich komme aus Marokko, und mein Freund auch.
+https://www.google.com/search?tbm=isch&q=two+friends+smiling+together+morocco
+
+525. so | Das Wetter ist heute so schön!
+https://www.google.com/search?tbm=isch&q=beautiful+sunny+blue+sky+landscape
+
+526. wo | Wo wohnst du jetzt?
+https://www.google.com/search?tbm=isch&q=location+pin+on+city+map
+
+527. wohin | Wohin fährst du im Sommer?
+https://www.google.com/search?tbm=isch&q=directional+signpost+travel+destinations
+
+528. woher | Woher kommt deine Familie?
+https://www.google.com/search?tbm=isch&q=globe+world+map+pointing+origin
+
+529. da | Dein Buch liegt da auf dem Stuhl.
+https://www.google.com/search?tbm=isch&q=book+lying+on+wooden+chair
+
+530. daneben | Die Bank ist links und die Post ist direkt daneben.
+https://www.google.com/search?tbm=isch&q=two+buildings+next+to+each+other+street
+
+531. dort | Dort drüben ist der Bahnhof.
+https://www.google.com/search?tbm=isch&q=hand+pointing+towards+train+station
+
+532. dorthin | Ich gehe in den Supermarkt, kommst du auch dorthin?
+https://www.google.com/search?tbm=isch&q=walking+towards+supermarket+entrance
+
+533. draußen | Die Kinder spielen draußen im Garten.
+https://www.google.com/search?tbm=isch&q=children+playing+outside+in+garden
+
+534. geradeaus | Gehen Sie bitte immer geradeaus!
+https://www.google.com/search?tbm=isch&q=straight+ahead+arrow+road+sign
+
+535. hier | Hier darf man nicht parken.
+https://www.google.com/search?tbm=isch&q=no+parking+sign+street
+
+536. hinten | Im Bus sitze ich gern ganz hinten.
+https://www.google.com/search?tbm=isch&q=back+seats+inside+a+bus
+
+537. links | An der Kreuzung müssen Sie links abbiegen.
+https://www.google.com/search?tbm=isch&q=turn+left+traffic+sign
+
+538. rechts | Die Bäckerei ist gleich rechts um die Ecke.
+https://www.google.com/search?tbm=isch&q=turn+right+arrow+street+corner
+
+539. oben | Mein Zimmer ist oben im zweiten Stock.
+https://www.google.com/search?tbm=isch&q=stairs+going+upstairs+in+house
+
+540. unten | Die Küche und das Wohnzimmer sind unten.
+https://www.google.com/search?tbm=isch&q=downstairs+living+room+and+kitchen
+
+541. Grüße | Viele Grüße aus Deutschland!
+https://www.google.com/search?tbm=isch&q=postcard+greetings+from+germany
+
+542. Persönliche Informationen | Bitte schreiben Sie hier Ihre persönlichen Informationen.
+https://www.google.com/search?tbm=isch&q=personal+information+form+id
+
+543. Familie und Freunde | Am Wochenende treffe ich Familie und Freunde.
+https://www.google.com/search?tbm=isch&q=family+and+friends+gathering+happy
+
+544. Essen und Getränke | Im Supermarkt kaufen wir Essen und Getränke.
+https://www.google.com/search?tbm=isch&q=groceries+food+and+drinks+table
+
+545. Essen | Das Essen in diesem Restaurant ist super.
+https://www.google.com/search?tbm=isch&q=delicious+restaurant+food+plate
+
+546. Zutaten | Für den Kuchen brauchen wir viele Zutaten.
+https://www.google.com/search?tbm=isch&q=baking+ingredients+flour+eggs+milk
+
+547. Körper und Gesundheit | Sport ist gut für Körper und Gesundheit.
+https://www.google.com/search?tbm=isch&q=healthy+lifestyle+fitness+exercise
+
+548. Heim | Nach der Arbeit gehe ich gern in mein Heim.
+https://www.google.com/search?tbm=isch&q=cozy+warm+home+living+room
+
+549. Schule und Bildung | Schule und Bildung sind sehr wichtig für Kinder.
+https://www.google.com/search?tbm=isch&q=school+classroom+education+books
+
+550. Woche | Eine Woche hat sieben Tage.
+https://www.google.com/search?tbm=isch&q=weekly+calendar+7+days+monday+to+sunday
+
+551. Monate und Jahreszeiten | Im Kurs lernen wir die Monate und Jahreszeiten.
+https://www.google.com/search?tbm=isch&q=four+seasons+and+months+illustration
+
+552. Zeit | Ich habe heute am Nachmittag viel Zeit.
+https://www.google.com/search?tbm=isch&q=clock+watch+free+time+relaxing
+
+553. Orte | Es gibt viele schöne Orte in diesem Land.
+https://www.google.com/search?tbm=isch&q=beautiful+travel+places+landmarks
+
+554. Hobbys und Unterhaltung | Lesen und Musik sind meine Hobbys.
+https://www.google.com/search?tbm=isch&q=reading+book+and+listening+to+music
+
+555. Nummer | Wie ist deine Telefonnummer?
+https://www.google.com/search?tbm=isch&q=smartphone+keypad+dialing+number
+
+556. Kommunikation und Medien | Das Internet ist wichtig für Kommunikation und Medien.
+https://www.google.com/search?tbm=isch&q=social+media+communication+devices
+
+557. Kauf | Der Kauf von dem neuen Auto war teuer.
+https://www.google.com/search?tbm=isch&q=buying+a+new+car+keys+handover
+
+558. Gedanken und Gefühle | Freude und Liebe sind schöne Gefühle.
+https://www.google.com/search?tbm=isch&q=heart+and+brain+thoughts+feelings
+
+559. Farben | Rot, Blau und Gelb sind meine Lieblingsfarben.
+https://www.google.com/search?tbm=isch&q=colorful+paint+palette+red+blue+yellow
+
+560. Anlässe und Feiern | Geburtstage und Hochzeiten sind schöne Feiern.
+https://www.google.com/search?tbm=isch&q=celebration+party+balloons+confetti
+
+561. Natur und Wetter | Ich mag die Natur und das sonnige Wetter.
+https://www.google.com/search?tbm=isch&q=sunny+nature+landscape+trees+sky
+
+562. Fahrzeuge und Transport | Busse und Züge sind wichtige Fahrzeuge.
+https://www.google.com/search?tbm=isch&q=public+transport+bus+and+train
+
+563. Jobs und Berufe | Es gibt viele interessante Jobs und Berufe.
+https://www.google.com/search?tbm=isch&q=different+professions+and+jobs+people
+
+564. Objekte und Geräte | Im Büro brauchen wir viele Geräte wie Computer.
+https://www.google.com/search?tbm=isch&q=office+devices+computer+printer+phone
+
+565. Nationalität | Welche Nationalität haben Sie?
+https://www.google.com/search?tbm=isch&q=international+flags+nationality
+
+566. Tiere | Hunde, Katzen und Pferde sind beliebte Tiere.
+https://www.google.com/search?tbm=isch&q=dog+cat+and+horse+animals
+
+567. Pronomen und Determinatoren | „Ich“, „du“ und „er“ sind Pronomen.
+https://www.google.com/search?tbm=isch&q=german+grammar+pronouns+ich+du+er
+
+568. Präpositionen | „In“, „auf“ und „unter“ sind Präpositionen.
+https://www.google.com/search?tbm=isch&q=german+prepositions+in+auf+unter
+
+569. Adjektive der Qualität | „Gut“ und „schlecht“ sind Adjektive der Qualität.
+https://www.google.com/search?tbm=isch&q=good+and+bad+thumbs+up+down
+
+570. Gegenteilige Adjektive | „Groß“ und „klein“ sind gegenteilige Adjektive.
+https://www.google.com/search?tbm=isch&q=big+and+small+elephant+and+mouse
+
+571. Gebräuchliche Adjektive | „Neu“, „alt“ und „schön“ sind gebräuchliche Adjektive.
+https://www.google.com/search?tbm=isch&q=new+and+old+car+comparison
+
+572. Gemeinsame Verben | „Gehen“, „kommen“ und „machen“ sind wichtige Verben.
+https://www.google.com/search?tbm=isch&q=action+verbs+walking+running+working
+
+573. Alltag und Alltagshandlungen | Aufstehen und Frühstücken gehören zum Alltag.
+https://www.google.com/search?tbm=isch&q=daily+morning+routine+breakfast
+
+574. Wichtige Substantive | „Zeit“, „Geld“ und „Arbeit“ sind wichtige Substantive.
+https://www.google.com/search?tbm=isch&q=time+money+and+work+icons
+
+575. Gebräuchliche Substantive | „Tisch“, „Stuhl“ und „Buch“ sind Substantive.
+https://www.google.com/search?tbm=isch&q=table+chair+and+book+room
+
+576. Adverbien der Zeit | „Heute“, „morgen“ und „gestern“ sind Adverbien der Zeit.
+https://www.google.com/search?tbm=isch&q=yesterday+today+tomorrow+calendar
+
+577. Gebräuchliche Adverbien | „Gern“, „sehr“ und „oft“ sind gebräuchliche Adverbien.
+https://www.google.com/search?tbm=isch&q=german+vocabulary+flashcards+adverbs
+
+578. Adverbien des Ortes | „Hier“, „dort“ und „oben“ sind Adverbien des Ortes.
+https://www.google.com/search?tbm=isch&q=here+there+up+arrows+direction

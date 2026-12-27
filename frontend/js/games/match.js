@@ -1,8 +1,8 @@
 /* Match the Pairs — memory game pairing each picture with its word. */
 import { api } from "../api.js";
-import { refreshStats, store } from "../store.js?v=11";
+import { refreshStats, store } from "../store.js?v=12";
 import { esc, icon, imageTag, shuffle } from "../ui.js?v=9";
-import { renderSessionSummary } from "./summary.js";
+import { renderSessionSummary } from "./summary.js?v=2";
 
 export async function renderMatch(container) {
   const data = await api.random(6, "all");
@@ -19,7 +19,6 @@ export async function renderMatch(container) {
   container.innerHTML = `
     <div class="page page--wide">
       <div class="rounds-top">
-        <a class="circle-btn" href="#${store.base}/games" aria-label="Back">${icon("back")}</a>
         <span class="rounds-mode"><span aria-hidden="true">🧩</span> Match the Pairs</span>
       </div>
       <div class="review-head">

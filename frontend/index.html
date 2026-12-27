@@ -6,7 +6,7 @@
   <title>Ur LangLab</title>
   <meta name="description" content="Learn vocabulary with pictures, sounds and small challenges." />
   <link rel="icon" href="/app/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="/app/css/styles.css?v=14" />
+  <link rel="stylesheet" href="/app/css/styles.css?v=21" />
 </head>
 <body>
   <a class="skip-link" href="#view">Skip to content</a>
@@ -24,12 +24,9 @@
         </svg>
       </a>
       <nav class="rail-nav">
-        <a class="rail-btn" data-nav="home" href="#/de" title="Home">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/></svg>
-        </a>
-        <a class="rail-btn" data-nav="games" href="#/de/games" title="Games">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="5"/><path d="M7 10v4M5 12h4M16 11h.01M18.5 13.5h.01"/></svg>
-        </a>
+        <button class="rail-btn" id="rail-back" type="button" title="Back to parent screen" aria-label="Back to parent screen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg>
+        </button>
       </nav>
     </aside>
 
@@ -74,6 +71,6 @@
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   <div id="modal-root" class="modal-root" hidden></div>
 
-  <script type="module" src="/app/js/app.js?v=14"></script>
+  <script type="module" src="/app/js/app.js?v=24"></script>
 </body>
 </html>

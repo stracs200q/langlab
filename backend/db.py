@@ -206,9 +206,16 @@ def clear_mistakes(lang: str = "de") -> int:
 
 
 def reset_all(lang: str = "de") -> None:
+    init_db(lang)
     conn = connect(lang)
     conn.executescript(
         "DELETE FROM attempts; DELETE FROM round_results; "
         "UPDATE word_state SET mistake=0, seen=0, correct=0, wrong=0, last_seen=NULL;"
     )
     conn.commit()
+
+
+def reset_everywhere() -> None:
+    """Clear progress in every persisted language + level scope."""
+    for key in DB_PATHS:
+        reset_all(key)

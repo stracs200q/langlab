@@ -3,13 +3,17 @@
    Step B : type the same word inside its own example sentence
    Then the next entry. Audio works on both steps. */
 import { api } from "../api.js";
-import { store, refreshStats, toggleMark, normalizeRoundSize } from "../store.js?v=11";
+import { store, refreshStats, toggleMark, effectiveRoundSize } from "../store.js?v=12";
 import { esc, icon, imageTag, findForm, toast } from "../ui.js?v=9";
 import { speakWord, speakSentence, stopAudio, tick } from "../speech.js";
-import { createTypeStation } from "./typeslots.js?v=7";
-import { renderSessionSummary } from "./summary.js";
+import { createTypeStation } from "./typeslots.js?v=8";
+import { renderSessionSummary } from "./summary.js?v=2";
 
 const PAD = ["ä", "ö", "ü", "ß"];
+
+/* CEFR rank: full-sentence typing applies from A2 upward for every language. */
+const LEVEL_RANK = { a1: 1, a2: 2, b1: 3, b2: 4, c1: 5, c2: 6 };
+const levelRank = (level) => LEVEL_RANK[String(level || "").toLowerCase()] || 1;
 
 /** Umlaut pad — German only. English needs no special-character keys. */
 const padHtml = () => (store.lang === "en"
@@ -18,7 +22,9 @@ const padHtml = () => (store.lang === "en"
 
 export async function renderTypingGame(container, params) {
   const mode = params.mode === "sentence" ? "sentence" : "word";
-  const size = normalizeRoundSize(Number(params.size) || store.prefs.roundSize);
+  const sentenceModeAvailable = levelRank(store.level || store.config?.level) >= 2;
+  /* A2 and above always run 20-word rounds, even from an old size link. */
+  const size = effectiveRoundSize(store.level, Number(params.size) || store.prefs.roundSize);
   const isRound = Boolean(params.round);
   const title = params.title
     ? decodeURIComponent(params.title)
@@ -31,6 +37,10 @@ export async function renderTypingGame(container, params) {
     const data = await api.round(Number(params.round), size);
     entries = data.entries;
     roundInfo = { round: Number(params.round), of: data.of };
+  } else if (params.marked) {
+    /* Only the words starred in the active language + level database. */
+    const data = await api.review("marked");
+    entries = data.entries;
   } else if (params.ids) {
     const maxIndex = store.config?.totalEntries || 578;
     const ids = params.ids.split(",").map(Number).filter((n) => n >= 1 && n <= maxIndex);
@@ -42,8 +52,13 @@ export async function renderTypingGame(container, params) {
   }
 
   if (!entries.length) {
-    container.innerHTML = `<div class="page"><div class="empty-state"><b>No words to practise</b>
-      <p>Start a round instead.</p>
+    const markedEmpty = Boolean(params.marked);
+    const levelLabel = String(store.level || "a1").toUpperCase();
+    const langName = store.config?.languageName || (store.lang === "en" ? "English" : "German");
+    container.innerHTML = `<div class="page"><div class="empty-state"><b>${markedEmpty ? "No marked words yet" : "No words to practise"}</b>
+      <p>${markedEmpty
+        ? `Star a word in ${esc(langName)} ${esc(levelLabel)} and it will appear here.`
+        : "Start a round instead."}</p>
       <div class="complete-actions"><a class="btn btn--primary" href="#${store.base}/rounds">Choose a round</a></div></div></div>`;
     return;
   }
@@ -57,12 +72,13 @@ export async function renderTypingGame(container, params) {
     mistakes: 0,
     correctCount: 0,
     withoutHelp: 0,
+    fullSentence: false,
+    hideSentence: false,
   };
 
   container.innerHTML = `
     <div class="play">
       <div class="play-top">
-        <a class="circle-btn" href="${isRound ? `#${store.base}/rounds` : `#${store.base}/games`}" aria-label="Back">${icon("back")}</a>
         <div class="round-pill-wrap">
           <div class="round-pill">
             ${roundInfo
@@ -71,7 +87,6 @@ export async function renderTypingGame(container, params) {
           </div>
           <div class="pill-bar"><i id="bar" style="width:0%"></i></div>
         </div>
-        <button class="ghost-btn" id="restart">${icon("restart")} Restart</button>
       </div>
 
       <div class="stage stage--typing" id="stage"></div>
@@ -86,6 +101,12 @@ export async function renderTypingGame(container, params) {
           <span id="foot-step">Step 1 of 2</span>
         </div>
         <div class="foot-center">
+          ${sentenceModeAvailable ? `
+          <button class="round-btn" id="btn-full" type="button" title="Type the full sentence" aria-pressed="false" hidden>${icon("sentence")}</button>
+          <button class="round-btn" id="btn-sentence-audio" type="button" title="Replay the sentence" hidden>${icon("speaker")}</button>
+          <button class="round-btn" id="btn-hide" type="button" title="Hide the sentence text" aria-pressed="false" hidden>${icon("eyeOff")}</button>
+          <button class="round-btn" id="btn-hint" type="button" title="Show the first letter of this word" hidden>${icon("letters")}</button>
+          ` : ""}
           <button class="round-btn" id="btn-eye" title="Show the answer">${icon("eye")}</button>
           <button class="round-btn" id="btn-speak" title="Hear it in ${esc(store.config.languageName)}">${icon("speaker")}</button>
           <button class="round-btn" id="btn-star" title="Mark this word">${icon("star")}</button>
@@ -100,9 +121,14 @@ export async function renderTypingGame(container, params) {
   const starBtn = container.querySelector("#btn-star");
   const eyeBtn = container.querySelector("#btn-eye");
   const speakBtn = container.querySelector("#btn-speak");
+  const fullBtn = container.querySelector("#btn-full");
+  const sentenceAudioBtn = container.querySelector("#btn-sentence-audio");
+  const hideBtn = container.querySelector("#btn-hide");
+  const hintBtn = container.querySelector("#btn-hint");
   const footStep = container.querySelector("#foot-step");
 
   let station = null;
+  let hintFlashTimer = null;
   let advancing = false;
   let currentStep = "word";
   let currentTarget = "";
@@ -112,8 +138,29 @@ export async function renderTypingGame(container, params) {
 
   const entryNow = () => entries[state.entry];
 
-  function stepTarget(entry, kind) {
+  const clearHintFlash = () => {
+    if (hintFlashTimer) {
+      clearTimeout(hintFlashTimer);
+      hintFlashTimer = null;
+    }
+    hintBtn?.classList.remove("is-flash");
+  };
+
+  const flashHintButton = () => {
+    if (!hintBtn) return;
+    clearHintFlash();
+    hintBtn.classList.add("is-flash");
+    hintFlashTimer = setTimeout(() => {
+      hintBtn.classList.remove("is-flash");
+      hintFlashTimer = null;
+    }, 2000);
+  };
+
+  function stepTarget(entry, kind, fullSentenceMode = false) {
     if (kind !== "sentence") return { target: entry.word, form: null };
+    if (fullSentenceMode) {
+      return { target: String(entry.sentence || entry.word || "").trim(), form: null };
+    }
     const form = findForm(entry);
     return { target: form?.token || entry.word, form };
   }
@@ -140,29 +187,66 @@ export async function renderTypingGame(container, params) {
     const entry = entryNow();
     const kind = steps[state.step];
     currentStep = kind;
-    const { target, form } = stepTarget(entry, kind);
+    const fullSentenceMode = kind === "sentence" && sentenceModeAvailable
+      && (state.fullSentence || state.hideSentence);
+    const hideMode = fullSentenceMode && state.hideSentence;
+    const { target, form } = stepTarget(entry, kind, fullSentenceMode);
     currentTarget = target;
     state.solved = false;
 
+    /* Strict step badge: only the position, never extra wording. */
     const stepLabel = mode === "sentence"
-      ? "Type the word inside the sentence"
-      : kind === "word"
-        ? "Step 1 of 2 · Type the word"
-        : "Step 2 of 2 · Type the word in the sentence";
-
-    footStep.textContent = mode === "sentence"
-      ? "Sentence step"
-      : kind === "word" ? "Step 1 of 2" : "Step 2 of 2";
+      ? "1 of 1"
+      : kind === "word" ? "1 of 2" : "2 of 2";
+    footStep.textContent = stepLabel;
 
     const pos = container.querySelector("#card-pos");
     if (pos) pos.textContent = String(state.entry + 1);
+
+    /* Sentence tools exist from A2 upward; A1 keeps its original controls. */
+    const sentenceTools = sentenceModeAvailable && kind === "sentence";
+    if (fullBtn) {
+      fullBtn.hidden = !sentenceTools;
+      fullBtn.classList.toggle("is-on", fullSentenceMode);
+      fullBtn.setAttribute("aria-pressed", String(fullSentenceMode));
+      fullBtn.title = fullSentenceMode ? "Type the word in the sentence" : "Type the full sentence";
+    }
+    if (sentenceAudioBtn) sentenceAudioBtn.hidden = !sentenceTools;
+    if (hideBtn) {
+      /* Dictation toggle appears only once full-sentence typing is active. */
+      hideBtn.hidden = !fullSentenceMode;
+      hideBtn.classList.toggle("is-on", hideMode);
+      hideBtn.setAttribute("aria-pressed", String(hideMode));
+      hideBtn.title = hideMode ? "Show the sentence text" : "Hide the sentence text";
+    }
+    /* First-letter hint appears only once hide-text dictation mode is active. */
+    if (hintBtn) {
+      hintBtn.hidden = !hideMode;
+      if (!hideMode) clearHintFlash();
+    }
+    /* A2+ sentence step has no reveal button; A1 and word steps keep it. */
+    if (eyeBtn) {
+      if (sentenceTools) {
+        eyeBtn.remove();
+      } else if (!eyeBtn.isConnected && speakBtn?.parentNode) {
+        speakBtn.parentNode.insertBefore(eyeBtn, speakBtn);
+      }
+    }
+    if (speakBtn) speakBtn.hidden = sentenceTools;
 
     if (kind === "word") {
       stage.innerHTML = `
         <div class="step-badge">${esc(stepLabel)}</div>
         ${imageTag(entry, "stage-img", entry.word)}
-        <div class="stage-caption">What is this in ${esc(store.config.languageName)}?</div>
+        ${padHtml()}
         <div class="type-mount type-mount--big" id="type-mount"></div>
+        <div class="feedback" id="feedback" aria-live="polite"></div>`;
+    } else if (fullSentenceMode) {
+      /* No caption and no dotted preview line: only the typing slots remain. */
+      stage.innerHTML = `
+        <div class="step-badge">${esc(stepLabel)}</div>
+        ${imageTag(entry, "stage-img stage-img--small", entry.word)}
+        <div class="type-mount type-mount--big type-mount--sentence" id="type-mount"></div>
         ${padHtml()}
         <div class="feedback" id="feedback" aria-live="polite"></div>`;
     } else {
@@ -175,7 +259,6 @@ export async function renderTypingGame(container, params) {
         ${form
           ? `<div class="sentence-type" id="sentence-line">${sentenceHtml}</div>`
           : `<div class="sentence-type">${sentenceHtml}</div>
-             <div class="stage-caption">Type the word that belongs to this sentence:</div>
              <div class="type-mount type-mount--big" id="type-mount"></div>`}
         ${padHtml()}
         <div class="feedback" id="feedback" aria-live="polite"></div>`;
@@ -185,6 +268,9 @@ export async function renderTypingGame(container, params) {
     station = createTypeStation({
       target,
       variant: kind === "word" || !form ? "block" : "inline",
+      maskGhost: hideMode,
+      skipPunctuation: fullSentenceMode,
+      ariaLabel: fullSentenceMode ? "Type the full sentence" : "Type the word",
       onWrong: ({ expected }) => {
         state.mistakes += 1;
         // The wrong key is never written into the word — just say what is needed.
@@ -212,6 +298,8 @@ export async function renderTypingGame(container, params) {
     });
 
     setProgress();
+    /* Star marks the word on Step 1 only; the sentence step has no star. */
+    starBtn.hidden = kind !== "word";
     starBtn.classList.toggle("is-on", store.markedIds.has(entry.index));
     mainBtn.disabled = true;
     mainBtn.textContent = "Continue";
@@ -354,10 +442,39 @@ export async function renderTypingGame(container, params) {
     station.reveal();
   });
 
+  hintBtn?.addEventListener("click", () => {
+    if (!station || state.solved || hintBtn.hidden) return;
+    /* Reveal only the first letter of the word under the cursor. */
+    if (station.hintFirstLetter()) state.hints += 1;
+    flashHintButton();
+    station.focus();
+  });
+
   speakBtn.addEventListener("click", () => {
     const entry = entryNow();
     if (currentStep === "word") speakWord(entry);
     else speakSentence(entry);
+  });
+
+  fullBtn?.addEventListener("click", () => {
+    if (currentStep !== "sentence") return;
+    const next = !(state.fullSentence || state.hideSentence);
+    state.fullSentence = next;
+    if (!next && state.hideSentence) state.hideSentence = false;
+    renderStep();
+  });
+
+  hideBtn?.addEventListener("click", () => {
+    if (currentStep !== "sentence") return;
+    state.hideSentence = !state.hideSentence;
+    if (state.hideSentence) state.fullSentence = true;
+    renderStep();
+  });
+
+  sentenceAudioBtn?.addEventListener("click", () => {
+    const entry = entryNow();
+    if (currentStep === "sentence") speakSentence(entry);
+    else speakWord(entry);
   });
 
   starBtn.addEventListener("click", async () => {
@@ -397,24 +514,12 @@ export async function renderTypingGame(container, params) {
   };
   window.addEventListener("keydown", onWindowKey);
 
-  container.querySelector("#restart").addEventListener("click", () => {
-    stopAudio();
-    disarmGestureFallback();
-    advancing = false;
-    state.entry = 0;
-    state.step = 0;
-    state.hints = 0;
-    state.mistakes = 0;
-    state.correctCount = 0;
-    state.withoutHelp = 0;
-    renderStep();
-  });
-
   renderStep();
 
   return () => {
     stopAudio();
     disarmGestureFallback();
+    clearHintFlash();
     station?.destroy?.();
     station = null;
     window.removeEventListener("keydown", onWindowKey);

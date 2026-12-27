@@ -1,0 +1,897 @@
+1. hello | Hello, how are you today?
+https://www.google.com/search?tbm=isch&q=two+people+waving+saying+hello
+
+2. goodbye | Goodbye, see you tomorrow!
+https://www.google.com/search?tbm=isch&q=person+waving+goodbye+leaving
+
+3. hi | Hi, my name is Sarah.
+https://www.google.com/search?tbm=isch&q=friendly+greeting+hi+wave
+
+4. bye | Bye! Have a nice day.
+https://www.google.com/search?tbm=isch&q=waving+hand+bye
+
+5. good morning | Good morning! Time for breakfast.
+https://www.google.com/search?tbm=isch&q=sunrise+good+morning+coffee
+
+6. good afternoon | Good afternoon, welcome to our shop.
+https://www.google.com/search?tbm=isch&q=sunny+afternoon+greeting
+
+7. good evening | Good evening, how was your day?
+https://www.google.com/search?tbm=isch&q=sunset+evening+sky+greeting
+
+8. good night | Good night, sleep well!
+https://www.google.com/search?tbm=isch&q=moon+stars+good+night+sleep
+
+9. thank you | Thank you very much for your help.
+https://www.google.com/search?tbm=isch&q=thank+you+handshake+grateful
+
+10. thanks | Thanks for the nice gift!
+https://www.google.com/search?tbm=isch&q=smiling+person+receiving+gift+thanks
+
+11. please | Please open the door.
+https://www.google.com/search?tbm=isch&q=polite+person+asking+please
+
+12. OK | Are you ready? Yes, I am OK.
+https://www.google.com/search?tbm=isch&q=thumbs+up+ok+sign
+
+13. yes | Yes, I like apples.
+https://www.google.com/search?tbm=isch&q=green+checkmark+yes+nodding
+
+14. no | No, I do not drink coffee.
+https://www.google.com/search?tbm=isch&q=red+cross+no+sign
+
+15. sorry | I am sorry I am late.
+https://www.google.com/search?tbm=isch&q=apologetic+person+saying+sorry
+
+16. welcome | Welcome to my house!
+https://www.google.com/search?tbm=isch&q=welcome+mat+at+front+door
+
+17. man | The man is reading a book.
+https://www.google.com/search?tbm=isch&q=man+reading+a+book
+
+18. woman | The woman is drinking tea.
+https://www.google.com/search?tbm=isch&q=woman+drinking+cup+of+tea
+
+19. boy | The boy is playing football.
+https://www.google.com/search?tbm=isch&q=young+boy+playing+football
+
+20. girl | The girl is riding a bicycle.
+https://www.google.com/search?tbm=isch&q=young+girl+riding+bicycle
+
+21. friend | Ali is my best friend.
+https://www.google.com/search?tbm=isch&q=two+best+friends+smiling+together
+
+22. boyfriend | Her boyfriend is very kind.
+https://www.google.com/search?tbm=isch&q=happy+couple+boyfriend+and+girlfriend
+
+23. girlfriend | He buys flowers for his girlfriend.
+https://www.google.com/search?tbm=isch&q=man+giving+flowers+to+girlfriend
+
+24. person | There is one person in the room.
+https://www.google.com/search?tbm=isch&q=one+person+standing+in+a+room
+
+25. people | Many people are in the park.
+https://www.google.com/search?tbm=isch&q=many+people+walking+in+a+park
+
+26. adult | Tickets are ten dollars for an adult.
+https://www.google.com/search?tbm=isch&q=adult+man+and+woman+standing
+
+27. baby | The baby is sleeping in the bed.
+https://www.google.com/search?tbm=isch&q=cute+baby+sleeping+in+crib
+
+28. Mr | Mr Smith is our English teacher.
+https://www.google.com/search?tbm=isch&q=male+teacher+in+classroom
+
+29. Mrs | Mrs Brown lives next door.
+https://www.google.com/search?tbm=isch&q=friendly+married+woman+neighbor
+
+30. miss | Miss Taylor works at the bank.
+https://www.google.com/search?tbm=isch&q=young+woman+working+at+bank
+
+31. parent | Every parent loves their child.
+https://www.google.com/search?tbm=isch&q=parent+holding+child+hand
+
+32. father | My father drives a blue car.
+https://www.google.com/search?tbm=isch&q=father+driving+a+blue+car
+
+33. mother | My mother cooks delicious food.
+https://www.google.com/search?tbm=isch&q=mother+cooking+in+kitchen
+
+34. dad | Dad is watching television now.
+https://www.google.com/search?tbm=isch&q=father+watching+tv+on+sofa
+
+35. mom | Mom is watering the flowers.
+https://www.google.com/search?tbm=isch&q=mother+watering+flowers+garden
+
+36. wife | His wife is a doctor.
+https://www.google.com/search?tbm=isch&q=female+doctor+in+hospital
+
+37. husband | Her husband works in an office.
+https://www.google.com/search?tbm=isch&q=man+working+in+office+desk
+
+38. child | The child is drawing a picture.
+https://www.google.com/search?tbm=isch&q=child+drawing+with+crayons
+
+39. son | Their son is ten years old.
+https://www.google.com/search?tbm=isch&q=10+year+old+boy+smiling
+
+40. daughter | Their daughter goes to school.
+https://www.google.com/search?tbm=isch&q=young+girl+with+backpack+going+to+school
+
+41. sister | My sister has long black hair.
+https://www.google.com/search?tbm=isch&q=girl+with+long+black+hair
+
+42. brother | My brother is taller than me.
+https://www.google.com/search?tbm=isch&q=two+brothers+standing+together
+
+43. family | I love my family very much.
+https://www.google.com/search?tbm=isch&q=happy+family+portrait+together
+
+44. grandmother | My grandmother makes great cakes.
+https://www.google.com/search?tbm=isch&q=grandmother+baking+a+cake
+
+45. grandfather | My grandfather reads the newspaper every day.
+https://www.google.com/search?tbm=isch&q=grandfather+reading+newspaper
+
+46. grandchild | She is playing with her grandchild.
+https://www.google.com/search?tbm=isch&q=grandmother+playing+with+grandchild
+
+47. aunt | My aunt lives in London.
+https://www.google.com/search?tbm=isch&q=woman+in+london+city
+
+48. uncle | My uncle has a big dog.
+https://www.google.com/search?tbm=isch&q=man+walking+with+big+dog
+
+49. niece | My niece is five years old.
+https://www.google.com/search?tbm=isch&q=cute+5+year+old+girl
+
+50. nephew | I buy a toy for my nephew.
+https://www.google.com/search?tbm=isch&q=little+boy+playing+with+toy
+
+51. cousin | My cousin comes to visit us today.
+https://www.google.com/search?tbm=isch&q=cousins+hugging+and+smiling
+
+52. month | There are twelve months in a year.
+https://www.google.com/search?tbm=isch&q=calendar+showing+12+months
+
+53. January | January is the first month of the year.
+https://www.google.com/search?tbm=isch&q=january+calendar+winter+snow
+
+54. February | February is a very cold month.
+https://www.google.com/search?tbm=isch&q=february+calendar+cold+weather
+
+55. March | Spring starts in March.
+https://www.google.com/search?tbm=isch&q=march+calendar+spring+flowers
+
+56. April | It often rains in April.
+https://www.google.com/search?tbm=isch&q=april+rain+umbrella
+
+57. May | The flowers bloom in May.
+https://www.google.com/search?tbm=isch&q=colorful+blooming+flowers+in+may
+
+58. June | School ends in June.
+https://www.google.com/search?tbm=isch&q=june+calendar+summer+vacation
+
+59. July | July is very hot here.
+https://www.google.com/search?tbm=isch&q=hot+sunny+july+beach
+
+60. August | We go to the beach in August.
+https://www.google.com/search?tbm=isch&q=family+at+beach+in+august
+
+61. September | Students go back to school in September.
+https://www.google.com/search?tbm=isch&q=back+to+school+september+calendar
+
+62. October | Leaves fall from trees in October.
+https://www.google.com/search?tbm=isch&q=autumn+leaves+falling+in+october
+
+63. November | November is a windy month.
+https://www.google.com/search?tbm=isch&q=windy+november+weather+trees
+
+64. December | December is the last month of the year.
+https://www.google.com/search?tbm=isch&q=december+calendar+winter
+
+65. season | Summer is my favorite season.
+https://www.google.com/search?tbm=isch&q=four+seasons+nature+illustration
+
+66. spring | Birds sing in spring.
+https://www.google.com/search?tbm=isch&q=birds+singing+on+spring+tree
+
+67. summer | We eat ice cream in summer.
+https://www.google.com/search?tbm=isch&q=eating+ice+cream+in+summer
+
+68. fall / autumn | The trees are orange in fall / autumn.
+https://www.google.com/search?tbm=isch&q=orange+trees+in+autumn+forest
+
+69. winter | It snows in winter.
+https://www.google.com/search?tbm=isch&q=snowy+winter+landscape
+
+70. clock | Look at the clock on the wall.
+https://www.google.com/search?tbm=isch&q=wall+clock+telling+time
+
+71. year | Happy New Year!
+https://www.google.com/search?tbm=isch&q=happy+new+year+fireworks+calendar
+
+72. time | What time is it now?
+https://www.google.com/search?tbm=isch&q=person+looking+at+wristwatch+time
+
+73. date | What is the date today?
+https://www.google.com/search?tbm=isch&q=calendar+date+circled
+
+74. day | Today is a sunny day.
+https://www.google.com/search?tbm=isch&q=bright+sunny+day+blue+sky
+
+75. hour | The movie is two hours long.
+https://www.google.com/search?tbm=isch&q=hourglass+or+clock+showing+hours
+
+76. o'clock | I wake up at seven o'clock.
+https://www.google.com/search?tbm=isch&q=alarm+clock+showing+7+o+clock
+
+77. minute | Wait one minute, please.
+https://www.google.com/search?tbm=isch&q=stopwatch+showing+one+minute
+
+78. second | There are sixty seconds in a minute.
+https://www.google.com/search?tbm=isch&q=clock+second+hand+moving
+
+79. morning | I drink coffee in the morning.
+https://www.google.com/search?tbm=isch&q=cup+of+coffee+in+the+morning
+
+80. afternoon | We play tennis in the afternoon.
+https://www.google.com/search?tbm=isch&q=playing+tennis+in+the+afternoon
+
+81. evening | We eat dinner in the evening.
+https://www.google.com/search?tbm=isch&q=family+eating+dinner+in+evening
+
+82. night | The stars shine at night.
+https://www.google.com/search?tbm=isch&q=starry+night+sky+moon
+
+83. week | A week has seven days.
+https://www.google.com/search?tbm=isch&q=7+days+of+the+week+calendar
+
+84. Sunday | Sunday is a day to rest.
+https://www.google.com/search?tbm=isch&q=relaxing+on+sunday+morning
+
+85. Monday | I go to work on Monday.
+https://www.google.com/search?tbm=isch&q=monday+morning+going+to+work
+
+86. Tuesday | We have English class on Tuesday.
+https://www.google.com/search?tbm=isch&q=english+classroom+lesson
+
+87. Wednesday | Wednesday is the middle of the week.
+https://www.google.com/search?tbm=isch&q=wednesday+calendar+page
+
+88. Thursday | I visit my grandma on Thursday.
+https://www.google.com/search?tbm=isch&q=visiting+grandmother+at+home
+
+89. Friday | Friday is my favorite day.
+https://www.google.com/search?tbm=isch&q=happy+friday+celebration
+
+90. Saturday | We go shopping on Saturday.
+https://www.google.com/search?tbm=isch&q=shopping+bags+on+saturday
+
+91. weekend | Have a great weekend!
+https://www.google.com/search?tbm=isch&q=relaxing+weekend+nature+trip
+
+92. next | See you next week!
+https://www.google.com/search?tbm=isch&q=arrow+pointing+to+next+week+calendar
+
+93. half | Give me half of the apple, please.
+https://www.google.com/search?tbm=isch&q=apple+cut+in+half
+
+94. name | My name is Karim.
+https://www.google.com/search?tbm=isch&q=hello+my+name+is+tag
+
+95. last name | What is your last name?
+https://www.google.com/search?tbm=isch&q=passport+showing+last+name
+
+96. age | Please write your name and age.
+https://www.google.com/search?tbm=isch&q=filling+form+name+and+age
+
+97. address | What is your home address?
+https://www.google.com/search?tbm=isch&q=envelope+with+home+address
+
+98. birthday | Today is my birthday!
+https://www.google.com/search?tbm=isch&q=birthday+cake+with+candles
+
+99. birthdate | Write your birthdate on the form.
+https://www.google.com/search?tbm=isch&q=date+of+birth+form+calendar
+
+100. single | He is single and lives alone.
+https://www.google.com/search?tbm=isch&q=single+man+relaxing+in+apartment
+101. married | They are a happy married couple.
+https://www.google.com/search?tbm=isch&q=happy+married+couple+wedding+rings
+
+102. passport | Do not forget your passport at the airport.
+https://www.google.com/search?tbm=isch&q=traveler+holding+passport+at+airport
+
+103. phone number | What is your phone number?
+https://www.google.com/search?tbm=isch&q=person+typing+phone+number+on+smartphone
+
+104. question | I have a question for the teacher.
+https://www.google.com/search?tbm=isch&q=student+raising+hand+to+ask+question
+
+105. answer | She knows the right answer.
+https://www.google.com/search?tbm=isch&q=student+answering+question+in+class
+
+106. body | Exercise is good for your body.
+https://www.google.com/search?tbm=isch&q=person+exercising+healthy+body
+
+107. hand | Wash your hands before eating.
+https://www.google.com/search?tbm=isch&q=washing+hands+with+soap+and+water
+
+108. arm | He has a watch on his left arm.
+https://www.google.com/search?tbm=isch&q=wristwatch+on+man+arm
+
+109. foot | My right foot hurts today.
+https://www.google.com/search?tbm=isch&q=person+holding+sore+foot
+
+110. head | Put the hat on your head.
+https://www.google.com/search?tbm=isch&q=person+putting+hat+on+head
+
+111. leg | A dog has four legs.
+https://www.google.com/search?tbm=isch&q=dog+standing+four+legs
+
+112. knee | He fell and hurt his knee.
+https://www.google.com/search?tbm=isch&q=child+holding+hurt+knee
+
+113. back | My back hurts after working all day.
+https://www.google.com/search?tbm=isch&q=person+with+back+pain
+
+114. stomach | My stomach is full after dinner.
+https://www.google.com/search?tbm=isch&q=happy+person+rubbing+full+stomach
+
+115. hair | She has short brown hair.
+https://www.google.com/search?tbm=isch&q=woman+with+short+brown+hair
+
+116. neck | He wears a warm scarf around his neck.
+https://www.google.com/search?tbm=isch&q=person+wearing+scarf+around+neck
+
+117. face | Wash your face every morning.
+https://www.google.com/search?tbm=isch&q=person+washing+face+morning
+
+118. eye | She has beautiful green eyes.
+https://www.google.com/search?tbm=isch&q=close+up+green+eyes
+
+119. nose | The clown has a big red nose.
+https://www.google.com/search?tbm=isch&q=clown+with+big+red+nose
+
+120. ear | Rabbits have very long ears.
+https://www.google.com/search?tbm=isch&q=rabbit+with+long+ears
+
+121. cheek | The baby has soft pink cheeks.
+https://www.google.com/search?tbm=isch&q=cute+baby+with+rosy+cheeks
+
+122. chin | He has a small beard on his chin.
+https://www.google.com/search?tbm=isch&q=man+with+beard+on+chin
+
+123. mouth | Open your mouth and say "Ah".
+https://www.google.com/search?tbm=isch&q=doctor+checking+patient+open+mouth
+
+124. tooth | Brush your teeth twice a day.
+https://www.google.com/search?tbm=isch&q=person+brushing+teeth+toothbrush
+
+125. lip | Her lips are cold in winter.
+https://www.google.com/search?tbm=isch&q=woman+putting+lip+balm+in+winter
+
+126. good | This pizza is very good!
+https://www.google.com/search?tbm=isch&q=delicious+pizza+thumbs+up
+
+127. bad | Smoking is bad for your health.
+https://www.google.com/search?tbm=isch&q=no+smoking+bad+for+health
+
+128. high | That mountain is very high.
+https://www.google.com/search?tbm=isch&q=very+high+snowy+mountain
+
+129. low | The chair is very low.
+https://www.google.com/search?tbm=isch&q=small+low+wooden+chair
+
+130. big | An elephant is a big animal.
+https://www.google.com/search?tbm=isch&q=big+african+elephant
+
+131. small | A mouse is a small animal.
+https://www.google.com/search?tbm=isch&q=tiny+small+mouse
+
+132. heavy | This box is too heavy for me.
+https://www.google.com/search?tbm=isch&q=person+lifting+heavy+cardboard+box
+
+133. light | A feather is very light.
+https://www.google.com/search?tbm=isch&q=white+feather+floating+light
+
+134. expensive | That gold watch is very expensive.
+https://www.google.com/search?tbm=isch&q=luxury+expensive+gold+watch
+
+135. cheap | These apples are very cheap today.
+https://www.google.com/search?tbm=isch&q=apples+at+market+cheap+price+tag
+
+136. old | My grandfather is eighty years old.
+https://www.google.com/search?tbm=isch&q=smiling+80+year+old+man
+
+137. new | I have a new red bicycle.
+https://www.google.com/search?tbm=isch&q=shiny+new+red+bicycle
+
+138. beautiful | Look at that beautiful sunset!
+https://www.google.com/search?tbm=isch&q=beautiful+colorful+sunset+ocean
+
+139. ugly | That old monster in the movie is ugly.
+https://www.google.com/search?tbm=isch&q=funny+ugly+cartoon+monster
+
+140. clean | My room is clean and tidy.
+https://www.google.com/search?tbm=isch&q=clean+and+tidy+bedroom
+
+141. dirty | Your shoes are very dirty!
+https://www.google.com/search?tbm=isch&q=muddy+dirty+shoes
+
+142. easy | This English test is very easy.
+https://www.google.com/search?tbm=isch&q=student+smiling+easy+exam+A+plus
+
+143. difficult | Chinese is a difficult language to learn.
+https://www.google.com/search?tbm=isch&q=student+studying+difficult+books
+
+144. fast | A cheetah is a very fast animal.
+https://www.google.com/search?tbm=isch&q=fast+cheetah+running
+
+145. slow | A turtle is a very slow animal.
+https://www.google.com/search?tbm=isch&q=slow+turtle+walking
+
+146. different | Our bags are different colors.
+https://www.google.com/search?tbm=isch&q=two+bags+different+colors
+
+147. same | We wear the same shoes.
+https://www.google.com/search?tbm=isch&q=two+people+wearing+same+sneakers
+
+148. right | Turn right at the corner.
+https://www.google.com/search?tbm=isch&q=traffic+sign+turn+right+arrow
+
+149. wrong | Two plus two is five? No, that is wrong!
+https://www.google.com/search?tbm=isch&q=wrong+math+answer+red+cross
+
+150. open | The shop is open now.
+https://www.google.com/search?tbm=isch&q=shop+door+open+sign
+
+151. closed | The bank is closed on Sunday.
+https://www.google.com/search?tbm=isch&q=closed+sign+on+bank+door
+
+152. true | Is this story true? Yes, it is!
+https://www.google.com/search?tbm=isch&q=true+stamp+green+checkmark
+
+153. false | That statement is false.
+https://www.google.com/search?tbm=isch&q=false+stamp+red+cross
+
+154. rich | The rich man lives in a huge house.
+https://www.google.com/search?tbm=isch&q=huge+luxury+mansion+house
+
+155. poor | We should help poor people.
+https://www.google.com/search?tbm=isch&q=helping+hands+charity+donation
+
+156. sure | Are you sure about that? Yes, I am sure.
+https://www.google.com/search?tbm=isch&q=confident+person+nodding+yes
+
+157. unsure | She is unsure which dress to buy.
+https://www.google.com/search?tbm=isch&q=woman+choosing+between+two+dresses+unsure
+
+158. correct | Your answer is correct!
+https://www.google.com/search?tbm=isch&q=teacher+marking+correct+answer+checkmark
+
+159. building | That is a very tall office building.
+https://www.google.com/search?tbm=isch&q=tall+modern+office+building
+
+160. house | We live in a small white house.
+https://www.google.com/search?tbm=isch&q=small+white+family+house
+
+161. home | I go home after school.
+https://www.google.com/search?tbm=isch&q=student+walking+home+from+school
+
+162. apartment | My apartment is on the third floor.
+https://www.google.com/search?tbm=isch&q=cozy+modern+apartment+interior
+
+163. floor | Do not leave your clothes on the floor.
+https://www.google.com/search?tbm=isch&q=clean+wooden+floor+in+room
+
+164. door | Please close the door behind you.
+https://www.google.com/search?tbm=isch&q=wooden+front+door+of+house
+
+165. window | Open the window for some fresh air.
+https://www.google.com/search?tbm=isch&q=open+window+sunny+day
+
+166. wall | There is a big picture on the wall.
+https://www.google.com/search?tbm=isch&q=framed+picture+hanging+on+wall
+
+167. room | This room is very bright.
+https://www.google.com/search?tbm=isch&q=bright+sunny+living+room
+
+168. roof | There is a cat on the roof!
+https://www.google.com/search?tbm=isch&q=cat+sitting+on+house+roof
+
+169. ceiling | Look at the lamp on the ceiling.
+https://www.google.com/search?tbm=isch&q=modern+ceiling+light+lamp
+
+170. living room | We watch TV in the living room.
+https://www.google.com/search?tbm=isch&q=family+watching+tv+in+living+room
+
+171. dining room | We eat dinner in the dining room.
+https://www.google.com/search?tbm=isch&q=dining+room+table+set+for+dinner
+
+172. kitchen | My dad is cooking in the kitchen.
+https://www.google.com/search?tbm=isch&q=man+cooking+in+modern+kitchen
+
+173. bedroom | There is a big bed in my bedroom.
+https://www.google.com/search?tbm=isch&q=comfortable+bedroom+with+big+bed
+
+174. bathroom | I brush my teeth in the bathroom.
+https://www.google.com/search?tbm=isch&q=clean+modern+bathroom+sink
+
+175. garden | There are many red roses in the garden.
+https://www.google.com/search?tbm=isch&q=garden+full+of+red+roses
+
+176. upstairs | My bedroom is upstairs.
+https://www.google.com/search?tbm=isch&q=wooden+stairs+going+upstairs
+
+177. downstairs | The kitchen is downstairs.
+https://www.google.com/search?tbm=isch&q=stairs+leading+downstairs+to+kitchen
+
+178. closet | Put your coat in the closet.
+https://www.google.com/search?tbm=isch&q=clothes+hanging+in+bedroom+closet
+
+179. part | This is my favorite part of the movie.
+https://www.google.com/search?tbm=isch&q=puzzle+piece+part+of+whole
+
+180. elevator | Let us take the elevator to the fifth floor.
+https://www.google.com/search?tbm=isch&q=people+waiting+for+elevator+doors
+
+181. yard | The children are playing in the yard.
+https://www.google.com/search?tbm=isch&q=children+playing+in+green+backyard
+
+182. desk | My computer is on the desk.
+https://www.google.com/search?tbm=isch&q=laptop+computer+on+wooden+desk
+
+183. chair | Please sit down on this chair.
+https://www.google.com/search?tbm=isch&q=simple+wooden+chair
+
+184. table | Put the plates on the table.
+https://www.google.com/search?tbm=isch&q=plates+on+wooden+dining+table
+
+185. sofa | The cat is sleeping on the sofa.
+https://www.google.com/search?tbm=isch&q=cat+sleeping+on+comfortable+sofa
+
+186. bed | I go to bed at ten o'clock.
+https://www.google.com/search?tbm=isch&q=cozy+bed+with+pillows+and+blanket
+
+187. cabinet | The cups are in the kitchen cabinet.
+https://www.google.com/search?tbm=isch&q=open+kitchen+cabinet+with+cups
+
+188. refrigerator | Put the milk in the refrigerator.
+https://www.google.com/search?tbm=isch&q=open+refrigerator+with+milk+and+food
+
+189. television | Do not watch television all day.
+https://www.google.com/search?tbm=isch&q=modern+flat+screen+television
+
+190. stove | Be careful, the stove is hot!
+https://www.google.com/search?tbm=isch&q=cooking+pot+on+hot+kitchen+stove
+
+191. money | I need some money to buy bread.
+https://www.google.com/search?tbm=isch&q=wallet+with+cash+money
+
+192. job | He has a good job in a bank.
+https://www.google.com/search?tbm=isch&q=man+working+at+bank+office
+
+193. work | I start work at nine o'clock.
+https://www.google.com/search?tbm=isch&q=person+arriving+at+work+office
+
+194. doctor | If you are sick, go to the doctor.
+https://www.google.com/search?tbm=isch&q=doctor+examining+patient+stethoscope
+
+195. dentist | I visit the dentist every six months.
+https://www.google.com/search?tbm=isch&q=dentist+checking+patient+teeth
+
+196. nurse | The nurse helps the doctor at the hospital.
+https://www.google.com/search?tbm=isch&q=friendly+nurse+in+hospital
+
+197. teacher | Our teacher writes on the board.
+https://www.google.com/search?tbm=isch&q=teacher+writing+on+classroom+board
+
+198. engineer | My brother is a civil engineer.
+https://www.google.com/search?tbm=isch&q=civil+engineer+wearing+hard+hat
+
+199. actor | He is a famous movie actor.
+https://www.google.com/search?tbm=isch&q=movie+actor+on+film+set
+
+200. actress | She is a very talented actress.
+https://www.google.com/search?tbm=isch&q=actress+on+theater+stage
+201. police officer | The police officer helps people in the street.
+https://www.google.com/search?tbm=isch&q=friendly+police+officer+helping+people
+
+202. waiter | The waiter brings our food to the table.
+https://www.google.com/search?tbm=isch&q=waiter+serving+food+at+restaurant+table
+
+203. waitress | The waitress gives us the menu.
+https://www.google.com/search?tbm=isch&q=waitress+handing+menu+to+customers
+
+204. driver | The bus driver is very friendly.
+https://www.google.com/search?tbm=isch&q=smiling+bus+driver+at+steering+wheel
+
+205. clothes | I buy new clothes every summer.
+https://www.google.com/search?tbm=isch&q=rack+of+colorful+summer+clothes
+
+206. shirt | He wears a clean white shirt.
+https://www.google.com/search?tbm=isch&q=man+wearing+clean+white+dress+shirt
+
+207. T-shirt | I like wearing a blue T-shirt.
+https://www.google.com/search?tbm=isch&q=person+wearing+blue+t+shirt
+
+208. pants | My black pants are too long.
+https://www.google.com/search?tbm=isch&q=pair+of+black+pants+trousers
+
+209. dress | She wears a pretty red dress.
+https://www.google.com/search?tbm=isch&q=woman+wearing+pretty+red+dress
+
+210. skirt | Her new skirt is yellow.
+https://www.google.com/search?tbm=isch&q=yellow+skirt+fashion
+
+211. coat | Wear a warm coat in winter.
+https://www.google.com/search?tbm=isch&q=person+wearing+warm+winter+coat
+
+212. jacket | Take your jacket, it is cold outside.
+https://www.google.com/search?tbm=isch&q=casual+denim+jacket
+
+213. jeans | Everyone likes to wear blue jeans.
+https://www.google.com/search?tbm=isch&q=pair+of+blue+jeans
+
+214. sweater | My grandmother made this warm sweater.
+https://www.google.com/search?tbm=isch&q=cozy+knitted+wool+sweater
+
+215. suit | He wears a dark suit to the meeting.
+https://www.google.com/search?tbm=isch&q=businessman+wearing+dark+suit
+
+216. tie | My father wears a red tie to work.
+https://www.google.com/search?tbm=isch&q=man+wearing+red+necktie
+
+217. hat | Wear a hat on sunny days.
+https://www.google.com/search?tbm=isch&q=person+wearing+sun+hat+on+beach
+
+218. purse | Her phone is inside her purse.
+https://www.google.com/search?tbm=isch&q=woman+leather+handbag+purse
+
+219. shoe | Take off your shoes at the door.
+https://www.google.com/search?tbm=isch&q=pair+of+shoes+by+front+door
+
+220. boot | I wear heavy boots when it snows.
+https://www.google.com/search?tbm=isch&q=winter+snow+boots
+
+221. sock | I cannot find my other sock.
+https://www.google.com/search?tbm=isch&q=pair+of+colorful+socks
+
+222. pajamas | The children put on their pajamas before bed.
+https://www.google.com/search?tbm=isch&q=child+wearing+pajamas+bedtime
+
+223. underwear | Buy clean cotton underwear.
+https://www.google.com/search?tbm=isch&q=folded+cotton+underwear
+
+224. swimsuit | Do not forget your swimsuit for the beach.
+https://www.google.com/search?tbm=isch&q=colorful+swimsuit+beachwear
+
+225. animal | A lion is a wild animal.
+https://www.google.com/search?tbm=isch&q=wild+animals+safari
+
+226. cat | My cat likes to drink milk.
+https://www.google.com/search?tbm=isch&q=cute+cat+drinking+milk
+
+227. dog | The dog is playing with a ball.
+https://www.google.com/search?tbm=isch&q=happy+dog+playing+with+ball
+
+228. horse | She can ride a brown horse.
+https://www.google.com/search?tbm=isch&q=girl+riding+brown+horse
+
+229. sheep | There are many white sheep on the farm.
+https://www.google.com/search?tbm=isch&q=white+sheep+on+green+farm
+
+230. cow | A cow gives us fresh milk.
+https://www.google.com/search?tbm=isch&q=dairy+cow+in+green+pasture
+
+231. pig | The pink pig is in the mud.
+https://www.google.com/search?tbm=isch&q=pink+pig+on+farm
+
+232. lion | The lion is the king of the jungle.
+https://www.google.com/search?tbm=isch&q=male+lion+in+savannah
+
+233. rabbit | The white rabbit eats a carrot.
+https://www.google.com/search?tbm=isch&q=white+rabbit+eating+carrot
+
+234. mouse | The small mouse likes cheese.
+https://www.google.com/search?tbm=isch&q=small+mouse+with+cheese
+
+235. snake | Be careful, there is a long snake in the grass.
+https://www.google.com/search?tbm=isch&q=green+snake+in+grass
+
+236. fish | Many colorful fish swim in the sea.
+https://www.google.com/search?tbm=isch&q=colorful+fish+swimming+in+ocean
+
+237. elephant | An elephant has a very long nose.
+https://www.google.com/search?tbm=isch&q=elephant+with+long+trunk
+
+238. bird | A small bird is singing in the tree.
+https://www.google.com/search?tbm=isch&q=small+bird+singing+on+tree+branch
+
+239. chicken | We have five chickens in our yard.
+https://www.google.com/search?tbm=isch&q=chickens+walking+in+farm+yard
+
+240. to be | I want to be a good doctor.
+https://www.google.com/search?tbm=isch&q=young+student+dreaming+to+be+a+doctor
+
+241. to wake up | I wake up at seven o'clock every morning.
+https://www.google.com/search?tbm=isch&q=person+waking+up+in+bed+morning+sun
+
+242. to sleep | Babies sleep many hours a day.
+https://www.google.com/search?tbm=isch&q=peaceful+sleeping+baby
+
+243. to work | My parents work in a big hospital.
+https://www.google.com/search?tbm=isch&q=people+working+in+hospital
+
+244. to drive | My father drives a blue car.
+https://www.google.com/search?tbm=isch&q=man+driving+blue+car
+
+245. to buy | I go to the shop to buy bread.
+https://www.google.com/search?tbm=isch&q=person+buying+bread+at+bakery
+
+246. to sell | They sell fresh fruit at the market.
+https://www.google.com/search?tbm=isch&q=vendor+selling+fresh+fruit+market
+
+247. to read | I like to read books before sleeping.
+https://www.google.com/search?tbm=isch&q=person+reading+book+in+bed
+
+248. to write | Please write your name on the paper.
+https://www.google.com/search?tbm=isch&q=hand+writing+name+on+paper
+
+249. to play | The kids love to play soccer in the park.
+https://www.google.com/search?tbm=isch&q=children+playing+soccer+in+park
+
+250. to pay | You can pay with cash or a card.
+https://www.google.com/search?tbm=isch&q=customer+paying+with+credit+card
+
+251. to rest | Sit down and rest for ten minutes.
+https://www.google.com/search?tbm=isch&q=tired+person+resting+on+bench
+
+252. to wash | Wash the apples before you eat them.
+https://www.google.com/search?tbm=isch&q=washing+red+apples+under+water
+
+253. to drink | Drink a lot of water every day.
+https://www.google.com/search?tbm=isch&q=person+drinking+glass+of+water
+
+254. to cook | My mother loves to cook dinner for us.
+https://www.google.com/search?tbm=isch&q=mother+cooking+dinner+in+kitchen
+
+255. to eat | We eat breakfast at eight o'clock.
+https://www.google.com/search?tbm=isch&q=family+eating+breakfast+together
+
+256. to have | I have two brothers and one sister.
+https://www.google.com/search?tbm=isch&q=siblings+brothers+and+sister+smiling
+
+257. to make | Let us make a chocolate cake today.
+https://www.google.com/search?tbm=isch&q=baking+chocolate+cake+in+kitchen
+
+258. to wear | I wear warm clothes in winter.
+https://www.google.com/search?tbm=isch&q=person+wearing+winter+hat+and+scarf
+
+259. to clean | We clean the house every Saturday.
+https://www.google.com/search?tbm=isch&q=family+cleaning+living+room
+
+260. to think | Think carefully before you answer.
+https://www.google.com/search?tbm=isch&q=person+thinking+hand+on+chin
+
+261. to take | Take an umbrella, it is raining.
+https://www.google.com/search?tbm=isch&q=person+taking+umbrella+in+rain
+
+262. to stand | Please stand up when the teacher enters.
+https://www.google.com/search?tbm=isch&q=students+standing+up+in+classroom
+
+263. to speak | Can you speak English?
+https://www.google.com/search?tbm=isch&q=two+people+speaking+english+conversation
+
+264. to spell | How do you spell your last name?
+https://www.google.com/search?tbm=isch&q=alphabet+letters+spelling+word
+
+265. to dislike | I dislike cold and rainy weather.
+https://www.google.com/search?tbm=isch&q=sad+person+looking+at+rainy+window
+
+266. to add | Add a little salt to the soup.
+https://www.google.com/search?tbm=isch&q=adding+salt+to+cooking+pot
+
+267. to call | I will call you tonight on the phone.
+https://www.google.com/search?tbm=isch&q=person+making+phone+call+smartphone
+
+268. to create | Children love to create colorful drawings.
+https://www.google.com/search?tbm=isch&q=child+creating+colorful+drawing
+
+269. to cut | Use a sharp knife to cut the bread.
+https://www.google.com/search?tbm=isch&q=cutting+fresh+bread+with+knife
+
+270. dish | This chicken dish is delicious.
+https://www.google.com/search?tbm=isch&q=delicious+roasted+chicken+dish
+
+271. spoon | Eat your soup with a spoon.
+https://www.google.com/search?tbm=isch&q=eating+soup+with+metal+spoon
+
+272. fork | Use a fork and a knife to eat meat.
+https://www.google.com/search?tbm=isch&q=silver+fork+and+knife+on+plate
+
+273. knife | Be careful with that sharp knife.
+https://www.google.com/search?tbm=isch&q=sharp+kitchen+knife+on+cutting+board
+
+274. plate | Put the sandwich on a clean plate.
+https://www.google.com/search?tbm=isch&q=sandwich+on+white+ceramic+plate
+
+275. glass | Give me a glass of cold water, please.
+https://www.google.com/search?tbm=isch&q=glass+of+cold+water+with+ice
+
+276. bottle | I have a bottle of juice in my bag.
+https://www.google.com/search?tbm=isch&q=bottle+of+orange+juice
+
+277. cup | My dad drinks a cup of coffee every morning.
+https://www.google.com/search?tbm=isch&q=hot+cup+of+coffee+morning
+
+278. soap | Wash your hands with soap and water.
+https://www.google.com/search?tbm=isch&q=bar+of+soap+and+bubbles
+
+279. brush | She uses a brush for her long hair.
+https://www.google.com/search?tbm=isch&q=woman+brushing+hair+with+hairbrush
+
+280. toothbrush | I bought a new blue toothbrush.
+https://www.google.com/search?tbm=isch&q=blue+toothbrush+with+toothpaste
+
+281. pillow | My head is on a soft pillow.
+https://www.google.com/search?tbm=isch&q=soft+white+pillow+on+bed
+
+282. trash can | Throw the old paper into the trash can.
+https://www.google.com/search?tbm=isch&q=throwing+paper+into+trash+can
+
+283. box | Put all the toys inside the big box.
+https://www.google.com/search?tbm=isch&q=cardboard+box+full+of+toys
+
+284. thing | What is that round thing on the table?
+https://www.google.com/search?tbm=isch&q=mysterious+round+object+on+table
+
+285. ball | The boys are kicking a football.
+https://www.google.com/search?tbm=isch&q=black+and+white+soccer+ball
+
+286. doll | The little girl plays with her pretty doll.
+https://www.google.com/search?tbm=isch&q=little+girl+playing+with+doll
+
+287. food | Italian food is very popular.
+https://www.google.com/search?tbm=isch&q=delicious+italian+food+pasta+pizza
+
+288. meat | Do you eat meat or are you vegetarian?
+https://www.google.com/search?tbm=isch&q=grilled+steak+meat+on+plate
+
+289. fish | We eat fresh fish every Friday.
+https://www.google.com/search?tbm=isch&q=cooked+fish+dinner+with+lemon
+
+290. chicken | I like fried chicken and rice.
+https://www.google.com/search?tbm=isch&q=fried+chicken+with+white+rice
+
+291. vegetable | Eat fresh vegetables to stay healthy.
+https://www.google.com/search?tbm=isch&q=basket+of+fresh+colorful+vegetables
+
+292. cucumber | Put slices of green cucumber in the salad.
+https://www.google.com/search?tbm=isch&q=fresh+sliced+green+cucumber
+
+293. potato | French fries are made from potatoes.
+https://www.google.com/search?tbm=isch&q=fresh+brown+potatoes
+
+294. onion | Cutting onions makes me cry.
+https://www.google.com/search?tbm=isch&q=sliced+red+and+white+onions
+
+295. tomato | A ripe tomato is bright red.
+https://www.google.com/search?tbm=isch&q=fresh+ripe+red+tomatoes
+
+296. carrot | Carrots are orange and very healthy.
+https://www.google.com/search?tbm=isch&q=bunch+of+fresh+orange+carrots
+
+297. pepper | Add a little black pepper to the eggs.
+https://www.google.com/search?tbm=isch&q=black+pepper+grinder+and+bell+peppers
+
+298. fruit | Apples and bananas are sweet fruits.
+https://www.google.com/search?tbm=isch&q=bowl+of+fresh+assorted+fruits
+
+299. apple | An apple a day keeps the doctor away.
+https://www.google.com/search?tbm=isch&q=shiny+red+apple
+
+300. orange | I drink fresh orange juice for breakfast.
+https://www.google.com/search?tbm=isch&q=fresh+oranges+and+orange+juice

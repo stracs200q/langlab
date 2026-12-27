@@ -15,13 +15,18 @@ const display = (char) => (char === " " ? "\u00A0" : char);
 
 /** Characters the learner should never have to type. */
 const SEPARATOR = /^[\s/\-–—\\]$/u;
-const isSeparator = (char) => char !== undefined && char !== null && SEPARATOR.test(String(char));
+/* Full-sentence typing also auto-skips punctuation, so dictation stays focused
+   on the words and keeps the same per-character mechanics. */
+const SENTENCE_SEPARATOR = /^[\s/\-–—\\.,!?;:()\[\]{}"'„“”…]$/u;
 
 const BAD_FLASH_MS = 520;
 
 export function createTypeStation({
   target,
   variant = "block",
+  maskGhost = false,
+  skipPunctuation = false,
+  ariaLabel = "Type the word",
   onComplete = null,
   onWrong = null,
   onEnter = null,
@@ -29,6 +34,8 @@ export function createTypeStation({
   onProgress = null,
   onBackspace = null,
 } = {}) {
+  const separatorPattern = skipPunctuation ? SENTENCE_SEPARATOR : SEPARATOR;
+  const isSeparator = (char) => char !== undefined && char !== null && separatorPattern.test(String(char));
   const chars = Array.from(String(target ?? ""));
   const typed = [];
   let index = 0;
@@ -45,7 +52,7 @@ export function createTypeStation({
   const line = document.createElement("div");
   line.className = "type-line";
   line.setAttribute("role", "textbox");
-  line.setAttribute("aria-label", "Type the word");
+  line.setAttribute("aria-label", ariaLabel);
   line.setAttribute("aria-live", "polite");
 
   const capture = document.createElement("input");
@@ -66,6 +73,7 @@ export function createTypeStation({
       const span = document.createElement("span");
       span.className = "type-char";
 
+      const hiddenGlyph = maskGhost && !isSeparator(char);
       if (i < typed.length) {
         span.classList.add("is-ok");
         if (isSeparator(chars[i])) span.classList.add("is-skip");
@@ -73,10 +81,10 @@ export function createTypeStation({
       } else if (i === index) {
         // The expected glyph never changes: a wrong key only flashes it red.
         span.classList.add(badPos === i ? "is-bad" : "is-cursor");
-        span.textContent = display(char);
+        span.textContent = hiddenGlyph ? "\u2022" : display(char);
       } else {
         span.classList.add("is-ghost");
-        span.textContent = display(char);
+        span.textContent = hiddenGlyph ? "\u2022" : display(char);
       }
 
       if (char === " ") span.classList.add("is-space");
@@ -182,6 +190,28 @@ export function createTypeStation({
     render();
   }
 
+  const isWordChar = (char) => char !== undefined && !isSeparator(char) && /[\p{L}\p{N}]/u.test(char);
+
+  /** Reveal and accept only the first letter of the word under the cursor. */
+  function hintFirstLetter() {
+    if (solved) return false;
+    clearBad();
+    let start = index;
+    while (start > 0 && isWordChar(chars[start - 1])) start -= 1;
+    // The first letter is already visible once the cursor is past it.
+    if (index !== start || !isWordChar(chars[index])) {
+      render();
+      return false;
+    }
+    typed.push(chars[index]);
+    index += 1;
+    skipSeparators();
+    render();
+    onProgress?.({ typedLength: typed.length, total: chars.length });
+    if (index >= chars.length) finish();
+    return true;
+  }
+
   function reveal() {
     if (solved) return;
     revealed = true;
@@ -266,6 +296,7 @@ export function createTypeStation({
     backspace,
     reveal,
     reset,
+    hintFirstLetter,
     destroy,
     get solved() { return solved; },
     get revealed() { return revealed; },

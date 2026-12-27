@@ -1,0 +1,744 @@
+301. grape | Purple grapes are very sweet.
+https://www.google.com/search?tbm=isch&q=bunch+of+fresh+purple+grapes
+
+302. banana | Monkeys love to eat yellow bananas.
+https://www.google.com/search?tbm=isch&q=fresh+yellow+bananas
+
+303. peach | This summer peach is soft and juicy.
+https://www.google.com/search?tbm=isch&q=fresh+juicy+peach+fruit
+
+304. lemon | A yellow lemon tastes very sour.
+https://www.google.com/search?tbm=isch&q=fresh+yellow+lemon+slices
+
+305. milk | Children drink warm milk before bed.
+https://www.google.com/search?tbm=isch&q=glass+of+fresh+white+milk
+
+306. cheese | I put yellow cheese on my sandwich.
+https://www.google.com/search?tbm=isch&q=slices+of+yellow+cheddar+cheese
+
+307. butter | Spread some butter on the warm toast.
+https://www.google.com/search?tbm=isch&q=spreading+butter+on+toast+bread
+
+308. egg | I eat two boiled eggs for breakfast.
+https://www.google.com/search?tbm=isch&q=two+boiled+eggs+breakfast
+
+309. cream | Strawberries with sweet cream taste great.
+https://www.google.com/search?tbm=isch&q=strawberries+with+whipped+cream
+
+310. meal | Dinner is our biggest meal of the day.
+https://www.google.com/search?tbm=isch&q=family+dinner+meal+on+table
+
+311. breakfast | Never skip breakfast in the morning.
+https://www.google.com/search?tbm=isch&q=healthy+morning+breakfast+table
+
+312. lunch | We eat lunch at school at noon.
+https://www.google.com/search?tbm=isch&q=school+lunch+box+meal
+
+313. dinner | My family eats dinner together at seven.
+https://www.google.com/search?tbm=isch&q=family+eating+dinner+together
+
+314. tea | Would you like a cup of hot tea?
+https://www.google.com/search?tbm=isch&q=cup+of+hot+mint+tea
+
+315. coffee | My mother drinks black coffee every morning.
+https://www.google.com/search?tbm=isch&q=cup+of+black+coffee+morning
+
+316. cake | We eat a big cake on my birthday.
+https://www.google.com/search?tbm=isch&q=birthday+cake+with+candles
+
+317. cookie | I love chocolate chip cookies with milk.
+https://www.google.com/search?tbm=isch&q=chocolate+chip+cookies+plate
+
+318. bread | Buy a loaf of fresh bread from the bakery.
+https://www.google.com/search?tbm=isch&q=fresh+baked+loaf+of+bread
+
+319. honey | Bees make sweet yellow honey.
+https://www.google.com/search?tbm=isch&q=jar+of+golden+honey+dipper
+
+320. jam | I like strawberry jam on my bread.
+https://www.google.com/search?tbm=isch&q=jar+of+red+strawberry+jam
+
+321. juice | Apple juice is my favorite drink.
+https://www.google.com/search?tbm=isch&q=glass+of+fresh+apple+juice
+
+322. ice cream | Kids love eating ice cream in summer.
+https://www.google.com/search?tbm=isch&q=colorful+ice+cream+cones+summer
+
+323. water | Fish live in clean water.
+https://www.google.com/search?tbm=isch&q=clear+blue+water+splash
+
+324. rice | We eat white rice with chicken and vegetables.
+https://www.google.com/search?tbm=isch&q=bowl+of+steamed+white+rice
+
+325. chocolate milk | My little brother loves cold chocolate milk.
+https://www.google.com/search?tbm=isch&q=glass+of+chocolate+milk+straw
+
+326. soup | Hot vegetable soup is good in winter.
+https://www.google.com/search?tbm=isch&q=bowl+of+hot+vegetable+soup
+
+327. salad | Eat a green salad with your lunch.
+https://www.google.com/search?tbm=isch&q=bowl+of+fresh+green+salad
+
+328. pizza | Everyone loves hot cheese pizza.
+https://www.google.com/search?tbm=isch&q=hot+pepperoni+cheese+pizza
+
+329. sandwich | I take a cheese sandwich to school.
+https://www.google.com/search?tbm=isch&q=fresh+club+sandwich+plate
+
+330. sugar | Do not put too much sugar in your tea.
+https://www.google.com/search?tbm=isch&q=spoonful+of+white+sugar
+
+331. salt | Pass me the salt, please.
+https://www.google.com/search?tbm=isch&q=salt+shaker+on+dining+table
+
+332. weather | The weather is very nice today.
+https://www.google.com/search?tbm=isch&q=nice+sunny+weather+blue+sky
+
+333. fire | Stay away from the hot fire.
+https://www.google.com/search?tbm=isch&q=warm+campfire+flames
+
+334. hot | The summer sun is very hot.
+https://www.google.com/search?tbm=isch&q=person+sweating+in+hot+summer+sun
+
+335. cold | Drink warm tea when the weather is cold.
+https://www.google.com/search?tbm=isch&q=person+shivering+in+cold+winter+snow
+
+336. sunny | Let us go to the beach on a sunny day.
+https://www.google.com/search?tbm=isch&q=bright+sunny+day+at+beach
+
+337. cloud | Look at the white clouds in the sky.
+https://www.google.com/search?tbm=isch&q=fluffy+white+clouds+in+blue+sky
+
+338. cloudy | Today is gray and cloudy.
+https://www.google.com/search?tbm=isch&q=overcast+gray+cloudy+sky
+
+339. rain | Plants need rain to grow green.
+https://www.google.com/search?tbm=isch&q=raindrops+falling+on+green+leaves
+
+340. rainy | Take your umbrella on a rainy day.
+https://www.google.com/search?tbm=isch&q=rainy+city+street+with+umbrellas
+
+341. snowy | Children play outside on snowy days.
+https://www.google.com/search?tbm=isch&q=children+playing+in+snowy+winter
+
+342. ice | Be careful not to slip on the ice.
+https://www.google.com/search?tbm=isch&q=frozen+ice+cubes+and+icicles
+
+343. nature | I love walking in quiet nature.
+https://www.google.com/search?tbm=isch&q=beautiful+green+nature+landscape
+
+344. sun | The bright sun rises in the morning.
+https://www.google.com/search?tbm=isch&q=bright+morning+sun+rising
+
+345. moon | We see the bright moon at night.
+https://www.google.com/search?tbm=isch&q=full+moon+in+dark+night+sky
+
+346. Earth | We all live on planet Earth.
+https://www.google.com/search?tbm=isch&q=planet+earth+from+space
+
+347. sky | Birds fly high in the blue sky.
+https://www.google.com/search?tbm=isch&q=birds+flying+in+clear+blue+sky
+
+348. river | A long river flows through the city.
+https://www.google.com/search?tbm=isch&q=wide+blue+river+flowing
+
+349. sea | We swim in the blue sea in summer.
+https://www.google.com/search?tbm=isch&q=calm+blue+sea+waves
+
+350. mountain | There is white snow on top of the mountain.
+https://www.google.com/search?tbm=isch&q=high+mountain+with+snow+peak
+
+351. beach | Kids build sandcastles on the beach.
+https://www.google.com/search?tbm=isch&q=sunny+sandy+beach+ocean
+
+352. forest | Many wild animals live in the forest.
+https://www.google.com/search?tbm=isch&q=green+forest+with+tall+trees
+
+353. island | They took a boat to a small island.
+https://www.google.com/search?tbm=isch&q=small+tropical+island+in+ocean
+
+354. star | Look at the bright stars in the night sky.
+https://www.google.com/search?tbm=isch&q=starry+night+sky+milky+way
+
+355. tree | A tall green tree stands in our garden.
+https://www.google.com/search?tbm=isch&q=big+green+oak+tree
+
+356. flower | She loves red and yellow flowers.
+https://www.google.com/search?tbm=isch&q=colorful+garden+flowers+blooming
+
+357. to hear | Can you hear the music from outside?
+https://www.google.com/search?tbm=isch&q=person+cupping+ear+listening+to+sound
+
+358. to listen | Listen carefully to the teacher.
+https://www.google.com/search?tbm=isch&q=student+listening+carefully+in+class
+
+359. to see | I can see the mountains from my window.
+https://www.google.com/search?tbm=isch&q=person+looking+out+window+at+mountains
+
+360. to look | Look at this cute picture of my cat.
+https://www.google.com/search?tbm=isch&q=two+friends+looking+at+photo
+
+361. to watch | We watch movies together on Friday night.
+https://www.google.com/search?tbm=isch&q=family+watching+movie+on+couch
+
+362. to touch | Do not touch the hot stove!
+https://www.google.com/search?tbm=isch&q=hand+reaching+out+to+touch+object
+
+363. to feel | I feel very happy today.
+https://www.google.com/search?tbm=isch&q=happy+smiling+person+feeling+good
+
+364. to talk | Friends love to talk over coffee.
+https://www.google.com/search?tbm=isch&q=two+friends+talking+at+cafe
+
+365. to call | Call me when you arrive home.
+https://www.google.com/search?tbm=isch&q=person+calling+on+cell+phone
+
+366. to like | I like playing tennis with my friends.
+https://www.google.com/search?tbm=isch&q=thumbs+up+like+icon+happy
+
+367. to love | Parents love their children very much.
+https://www.google.com/search?tbm=isch&q=parents+hugging+child+with+love
+
+368. to hate | I hate waking up early on cold mornings.
+https://www.google.com/search?tbm=isch&q=grumpy+person+turning+off+alarm+clock
+
+369. to know | Do you know the answer to this question?
+https://www.google.com/search?tbm=isch&q=student+raising+hand+knowing+answer
+
+370. to learn | We learn new English words every day.
+https://www.google.com/search?tbm=isch&q=person+learning+english+with+books
+
+371. to ask | Raise your hand to ask a question.
+https://www.google.com/search?tbm=isch&q=student+raising+hand+asking+question
+
+372. to study | Students study hard before exams.
+https://www.google.com/search?tbm=isch&q=student+studying+at+desk+with+books
+
+373. to teach | Mr. Brown teaches math at our school.
+https://www.google.com/search?tbm=isch&q=teacher+teaching+math+on+whiteboard
+
+374. to need | I need a pen to write my name.
+https://www.google.com/search?tbm=isch&q=person+searching+for+a+pen
+
+375. to want | Children want to eat ice cream.
+https://www.google.com/search?tbm=isch&q=child+pointing+at+ice+cream+shop
+
+376. to share | Good friends always share their toys.
+https://www.google.com/search?tbm=isch&q=two+children+sharing+toys
+
+377. to put | Put your books inside your school bag.
+https://www.google.com/search?tbm=isch&q=student+putting+books+into+backpack
+
+378. to prepare | My mother prepares breakfast every morning.
+https://www.google.com/search?tbm=isch&q=preparing+healthy+breakfast+in+kitchen
+
+379. to plan | We plan to travel next summer.
+https://www.google.com/search?tbm=isch&q=planning+vacation+with+map+and+notebook
+
+380. to explain | The teacher explains the lesson clearly.
+https://www.google.com/search?tbm=isch&q=teacher+explaining+lesson+to+student
+
+381. to fill | Please fill this glass with cold water.
+https://www.google.com/search?tbm=isch&q=pouring+water+to+fill+glass
+
+382. to fly | Birds and airplanes fly in the sky.
+https://www.google.com/search?tbm=isch&q=airplane+flying+high+in+clouds
+
+383. to get | I get many gifts on my birthday.
+https://www.google.com/search?tbm=isch&q=person+receiving+birthday+gifts
+
+384. to become | She wants to become a famous artist.
+https://www.google.com/search?tbm=isch&q=young+artist+painting+on+canvas
+
+385. school | Children go to school five days a week.
+https://www.google.com/search?tbm=isch&q=elementary+school+building+students
+
+386. college | My older brother studies at a local college.
+https://www.google.com/search?tbm=isch&q=college+campus+students+walking
+
+387. university | She goes to a big university in the city.
+https://www.google.com/search?tbm=isch&q=university+campus+buildings
+
+388. preschool | Little kids play and learn at preschool.
+https://www.google.com/search?tbm=isch&q=colorful+preschool+classroom+kids
+
+389. classroom | There are twenty desks in our classroom.
+https://www.google.com/search?tbm=isch&q=school+classroom+with+desks+and+board
+
+390. student | Every student has a notebook and a pen.
+https://www.google.com/search?tbm=isch&q=smiling+student+holding+books
+
+391. book | I am reading a very interesting book.
+https://www.google.com/search?tbm=isch&q=open+hardcover+book+on+table
+
+392. notebook | Write the new words in your notebook.
+https://www.google.com/search?tbm=isch&q=spiral+notebook+and+pen
+
+393. bag | My school bag is heavy with books.
+https://www.google.com/search?tbm=isch&q=school+backpack+bag
+
+394. pen | Sign your name with a blue pen.
+https://www.google.com/search?tbm=isch&q=blue+ballpoint+pen
+
+395. pencil | Children draw pictures with a pencil.
+https://www.google.com/search?tbm=isch&q=yellow+wooden+pencil
+
+396. eraser | Use an eraser to fix your mistake.
+https://www.google.com/search?tbm=isch&q=white+rubber+eraser+on+paper
+
+397. marker | The teacher writes with a black marker.
+https://www.google.com/search?tbm=isch&q=black+whiteboard+marker+pen
+
+398. homework | Do your homework before watching TV.
+https://www.google.com/search?tbm=isch&q=child+doing+school+homework+at+desk
+
+399. history | We learn about old kings in history class.
+https://www.google.com/search?tbm=isch&q=history+books+and+ancient+globe
+
+400. language | English is an important international language.
+https://www.google.com/search?tbm=isch&q=speech+bubbles+different+languages
+401. science | Science class teaches us about plants and space.
+https://www.google.com/search?tbm=isch&q=science+lab+microscope+and+flasks
+
+402. class | Our English class starts at nine o'clock.
+https://www.google.com/search?tbm=isch&q=students+sitting+in+english+class
+
+403. city | New York is a very big and busy city.
+https://www.google.com/search?tbm=isch&q=modern+big+city+skyline+buildings
+
+404. town | My grandparents live in a small quiet town.
+https://www.google.com/search?tbm=isch&q=small+charming+town+street
+
+405. street | Look left and right before you cross the street.
+https://www.google.com/search?tbm=isch&q=pedestrian+crosswalk+on+city+street
+
+406. bank | I go to the bank to get some money.
+https://www.google.com/search?tbm=isch&q=modern+bank+building+exterior
+
+407. hospital | Sick people go to the hospital to see a doctor.
+https://www.google.com/search?tbm=isch&q=city+hospital+building+emergency+sign
+
+408. restaurant | We eat dinner at an Italian restaurant on Fridays.
+https://www.google.com/search?tbm=isch&q=cozy+italian+restaurant+dining
+
+409. movie theater | Let us watch the new film at the movie theater.
+https://www.google.com/search?tbm=isch&q=cinema+movie+theater+popcorn
+
+410. supermarket | My mom buys fresh fruit at the supermarket.
+https://www.google.com/search?tbm=isch&q=supermarket+grocery+store+aisle
+
+411. post office | You can buy stamps at the post office.
+https://www.google.com/search?tbm=isch&q=post+office+building+and+mailbox
+
+412. bench | Two old men sit on a wooden bench in the park.
+https://www.google.com/search?tbm=isch&q=wooden+park+bench+under+trees
+
+413. museum | We see old paintings at the art museum.
+https://www.google.com/search?tbm=isch&q=visitors+looking+at+art+in+museum
+
+414. park | Children love to run and play in the green park.
+https://www.google.com/search?tbm=isch&q=sunny+green+city+park+playground
+
+415. hotel | Tourists sleep in a nice hotel near the beach.
+https://www.google.com/search?tbm=isch&q=luxury+beach+hotel+resort
+
+416. police | Call the police if you need help in an emergency.
+https://www.google.com/search?tbm=isch&q=police+car+with+flashing+lights
+
+417. map | Use a map to find the train station.
+https://www.google.com/search?tbm=isch&q=tourist+looking+at+paper+city+map
+
+418. hobby | Painting is my favorite weekend hobby.
+https://www.google.com/search?tbm=isch&q=person+painting+watercolor+hobby
+
+419. movie | This comedy movie is very funny.
+https://www.google.com/search?tbm=isch&q=friends+laughing+watching+comedy+movie
+
+420. music | I listen to relaxing music when I study.
+https://www.google.com/search?tbm=isch&q=person+wearing+headphones+listening+to+music
+
+421. guitar | My brother plays the acoustic guitar very well.
+https://www.google.com/search?tbm=isch&q=person+playing+acoustic+guitar
+
+422. piano | She practices the piano every afternoon.
+https://www.google.com/search?tbm=isch&q=hands+playing+grand+piano+keys
+
+423. violin | The violin makes a very sweet sound.
+https://www.google.com/search?tbm=isch&q=musician+playing+wooden+violin
+
+424. swimming | Swimming is a great sport for summer.
+https://www.google.com/search?tbm=isch&q=person+swimming+in+blue+pool
+
+425. soccer | Boys and girls play soccer on the green field.
+https://www.google.com/search?tbm=isch&q=kids+playing+soccer+football+match
+
+426. volleyball | We play volleyball on the sand at the beach.
+https://www.google.com/search?tbm=isch&q=friends+playing+beach+volleyball
+
+427. hiking | We go hiking in the mountains on weekends.
+https://www.google.com/search?tbm=isch&q=hikers+walking+on+mountain+trail
+
+428. tennis | Two players hit a yellow ball in tennis.
+https://www.google.com/search?tbm=isch&q=tennis+racket+and+yellow+ball+on+court
+
+429. bicycle | I ride my blue bicycle to school every day.
+https://www.google.com/search?tbm=isch&q=blue+city+bicycle+parked
+
+430. sport | Doing sport keeps your body strong and healthy.
+https://www.google.com/search?tbm=isch&q=different+sports+equipment+balls
+
+431. game | Chess is a very smart board game.
+https://www.google.com/search?tbm=isch&q=two+people+playing+chess+board+game
+
+432. video game | Kids play video games on the computer.
+https://www.google.com/search?tbm=isch&q=kid+holding+controller+playing+video+game
+
+433. newspaper | My grandfather reads the morning newspaper with coffee.
+https://www.google.com/search?tbm=isch&q=man+reading+morning+newspaper
+
+434. magazine | She reads a fashion magazine on the train.
+https://www.google.com/search?tbm=isch&q=woman+reading+colorful+magazine
+
+435. to walk | I walk to the park with my dog every evening.
+https://www.google.com/search?tbm=isch&q=person+walking+dog+in+park
+
+436. to run | Athletes run very fast in a race.
+https://www.google.com/search?tbm=isch&q=runners+running+on+athletic+track
+
+437. to go | We go to the supermarket every Saturday.
+https://www.google.com/search?tbm=isch&q=family+walking+into+supermarket
+
+438. to come | Please come to my birthday party tomorrow!
+https://www.google.com/search?tbm=isch&q=friends+arriving+at+birthday+party
+
+439. to sit | Please sit down on the comfortable chair.
+https://www.google.com/search?tbm=isch&q=person+sitting+on+armchair
+
+440. to fall | Yellow leaves fall from the trees in autumn.
+https://www.google.com/search?tbm=isch&q=autumn+leaves+falling+from+trees
+
+441. to jump | Happy children jump up and down.
+https://www.google.com/search?tbm=isch&q=happy+kids+jumping+in+air
+
+442. to bring | Please bring your notebook to class tomorrow.
+https://www.google.com/search?tbm=isch&q=student+carrying+books+to+class
+
+443. to give | Friends give nice presents on birthdays.
+https://www.google.com/search?tbm=isch&q=giving+a+wrapped+gift+box
+
+444. to find | I cannot find my house keys anywhere!
+https://www.google.com/search?tbm=isch&q=person+looking+for+lost+keys
+
+445. to open | Please open the window to let fresh air in.
+https://www.google.com/search?tbm=isch&q=hand+opening+house+window
+
+446. to close | Close the door when you leave the room.
+https://www.google.com/search?tbm=isch&q=hand+closing+wooden+door
+
+447. to start | School classes start at eight in the morning.
+https://www.google.com/search?tbm=isch&q=clock+at+8+am+school+start
+
+448. to stop | Cars must stop when the traffic light is red.
+https://www.google.com/search?tbm=isch&q=cars+stopped+at+red+traffic+light
+
+449. to finish | Finish your homework before you go outside.
+https://www.google.com/search?tbm=isch&q=student+finishing+homework+smiling
+
+450. to build | Workers build a new tall house.
+https://www.google.com/search?tbm=isch&q=construction+workers+building+a+house
+
+451. to do | What do you usually do on Sundays?
+https://www.google.com/search?tbm=isch&q=person+relaxing+and+reading+on+sunday
+
+452. to get | Where can I get a bus ticket?
+https://www.google.com/search?tbm=isch&q=buying+bus+ticket+at+machine
+
+453. to turn | Turn left at the corner of the street.
+https://www.google.com/search?tbm=isch&q=left+turn+traffic+sign+street
+
+454. to introduce | Let me introduce you to my best friend.
+https://www.google.com/search?tbm=isch&q=two+people+shaking+hands+meeting
+
+455. to travel | We love to travel to new countries by plane.
+https://www.google.com/search?tbm=isch&q=travelers+with+suitcases+at+airport
+
+456. to let | Parents let their kids play in the garden.
+https://www.google.com/search?tbm=isch&q=kids+playing+happily+in+backyard+garden
+
+457. to choose | You can choose any color you like.
+https://www.google.com/search?tbm=isch&q=hand+choosing+from+colorful+swatches
+
+458. to help | Good children help their parents at home.
+https://www.google.com/search?tbm=isch&q=child+helping+mother+in+kitchen
+
+459. to swim | Dolphins swim very fast in the ocean.
+https://www.google.com/search?tbm=isch&q=dolphins+swimming+in+clear+ocean
+
+460. car | My father drives a red car to work.
+https://www.google.com/search?tbm=isch&q=modern+red+sedan+car+driving
+
+461. motorcycle | He wears a helmet when riding his motorcycle.
+https://www.google.com/search?tbm=isch&q=motorcyclist+wearing+helmet+on+road
+
+462. bus | Many students take the yellow school bus.
+https://www.google.com/search?tbm=isch&q=yellow+school+bus+on+street
+
+463. truck | A big truck carries heavy boxes on the highway.
+https://www.google.com/search?tbm=isch&q=big+cargo+truck+on+highway
+
+464. train | The fast train arrives at the station on time.
+https://www.google.com/search?tbm=isch&q=modern+passenger+train+at+station
+
+465. taxi | We take a yellow taxi from the airport to the hotel.
+https://www.google.com/search?tbm=isch&q=yellow+city+taxi+cab
+
+466. subway | The subway train travels fast under the city.
+https://www.google.com/search?tbm=isch&q=underground+subway+metro+train
+
+467. airplane | The big white airplane flies high above the clouds.
+https://www.google.com/search?tbm=isch&q=commercial+airplane+flying+above+clouds
+
+468. helicopter | A rescue helicopter flies over the mountains.
+https://www.google.com/search?tbm=isch&q=helicopter+flying+in+sky
+
+469. ship | A huge cruise ship sails across the blue ocean.
+https://www.google.com/search?tbm=isch&q=large+cruise+ship+on+blue+sea
+
+470. boat | We row a small wooden boat on the calm lake.
+https://www.google.com/search?tbm=isch&q=small+wooden+rowboat+on+lake
+
+471. ticket | Show your train ticket to the conductor.
+https://www.google.com/search?tbm=isch&q=hand+holding+paper+train+ticket
+
+472. van | A white delivery van brings packages to our house.
+https://www.google.com/search?tbm=isch&q=white+delivery+van+parked
+
+473. station | Wait for me at the main bus station.
+https://www.google.com/search?tbm=isch&q=busy+city+bus+station
+
+474. airport | Arrive at the airport two hours before your flight.
+https://www.google.com/search?tbm=isch&q=modern+airport+terminal+departures
+
+475. train station | People buy tickets inside the train station.
+https://www.google.com/search?tbm=isch&q=train+station+platform+and+tracks
+
+476. place | This quiet beach is a wonderful place to relax.
+https://www.google.com/search?tbm=isch&q=peaceful+tropical+beach+hammock
+
+477. north | Cold winds often blow from the north.
+https://www.google.com/search?tbm=isch&q=compass+pointing+north+direction
+
+478. south | Birds fly south when winter comes.
+https://www.google.com/search?tbm=isch&q=compass+pointing+south+direction
+
+479. east | The sun always rises in the east.
+https://www.google.com/search?tbm=isch&q=sunrise+in+the+east+horizon
+
+480. west | The sun sets in the west every evening.
+https://www.google.com/search?tbm=isch&q=sunset+in+the+west+sky
+
+481. back | Sit in the back seat of the car.
+https://www.google.com/search?tbm=isch&q=back+seat+interior+of+car
+
+482. right | Write with your right hand if you are right-handed.
+https://www.google.com/search?tbm=isch&q=right+arrow+direction+sign
+
+483. left | Turn left at the next traffic light.
+https://www.google.com/search?tbm=isch&q=left+arrow+direction+sign
+
+484. far | The moon is very far from Earth.
+https://www.google.com/search?tbm=isch&q=long+road+stretching+far+away
+
+485. continent | Africa and Europe are two large continents.
+https://www.google.com/search?tbm=isch&q=world+map+showing+seven+continents
+
+486. Asia | China and Japan are countries in Asia.
+https://www.google.com/search?tbm=isch&q=map+of+asia+continent
+
+487. Asian | We love eating delicious Asian food like noodles.
+https://www.google.com/search?tbm=isch&q=asian+noodles+bowl+chopsticks
+
+488. Europe | France and Germany are in Europe.
+https://www.google.com/search?tbm=isch&q=map+of+europe+continent
+
+489. European | Paris is a famous European city.
+https://www.google.com/search?tbm=isch&q=eiffel+tower+paris+europe
+
+490. Africa | Lions and elephants live in Africa.
+https://www.google.com/search?tbm=isch&q=african+savanna+lions+and+elephants
+
+491. African | African music has wonderful drums and rhythms.
+https://www.google.com/search?tbm=isch&q=traditional+african+djembe+drums
+
+492. outside | Go play outside in the fresh air!
+https://www.google.com/search?tbm=isch&q=children+playing+outside+in+yard
+
+493. always | I always brush my teeth before sleeping.
+https://www.google.com/search?tbm=isch&q=child+brushing+teeth+before+bed
+
+494. never | Good drivers never use their phone while driving.
+https://www.google.com/search?tbm=isch&q=no+cell+phone+while+driving+sign
+
+495. usually | We usually eat dinner at seven o'clock.
+https://www.google.com/search?tbm=isch&q=clock+at+7+pm+family+dinner
+
+496. often | I often read books in the library.
+https://www.google.com/search?tbm=isch&q=person+reading+books+in+library
+
+497. sometimes | Sometimes we eat pizza on Friday nights.
+https://www.google.com/search?tbm=isch&q=friends+eating+pizza+together
+
+498. now | I am studying English right now.
+https://www.google.com/search?tbm=isch&q=person+studying+english+now
+
+499. soon | Dinner will be ready very soon!
+https://www.google.com/search?tbm=isch&q=food+cooking+on+stove+almost+ready
+
+500. too | This coffee is too hot to drink right now.
+https://www.google.com/search?tbm=isch&q=steaming+hot+coffee+cup
+501. here | Please come here and sit next to me.
+https://www.google.com/search?tbm=isch&q=person+pointing+down+here+gesture
+
+502. there | Look over there at the big rainbow!
+https://www.google.com/search?tbm=isch&q=person+pointing+far+away+rainbow
+
+503. again | That movie was great, let us watch it again!
+https://www.google.com/search?tbm=isch&q=repeat+replay+symbol+arrow
+
+504. of course | Can you help me? Yes, of course!
+https://www.google.com/search?tbm=isch&q=smiling+person+giving+thumbs+up
+
+505. really | Are you really going to Paris tomorrow?
+https://www.google.com/search?tbm=isch&q=surprised+person+asking+question
+
+506. why | Why are you wearing a heavy coat in summer?
+https://www.google.com/search?tbm=isch&q=confused+person+thinking+why+question+mark
+
+507. where | Where is the nearest subway station?
+https://www.google.com/search?tbm=isch&q=tourist+asking+for+directions+map
+
+508. when | When does your birthday party start?
+https://www.google.com/search?tbm=isch&q=calendar+and+clock+asking+when
+
+509. what | What is your favorite color?
+https://www.google.com/search?tbm=isch&q=color+palette+asking+what+color
+
+510. who | Who is that tall man standing by the door?
+https://www.google.com/search?tbm=isch&q=silhouette+with+question+mark+who
+
+511. how | How do you spell your last name?
+https://www.google.com/search?tbm=isch&q=person+writing+letters+spelling+name
+
+512. else | Would you like anything else to drink?
+https://www.google.com/search?tbm=isch&q=waiter+serving+drinks+at+cafe
+
+513. before | Wash your hands before you eat lunch.
+https://www.google.com/search?tbm=isch&q=washing+hands+with+soap+before+eating
+
+514. after | We eat sweet dessert after dinner.
+https://www.google.com/search?tbm=isch&q=chocolate+cake+dessert+after+dinner
+
+515. at | I meet my friends at the park at four o'clock.
+https://www.google.com/search?tbm=isch&q=friends+meeting+at+park+entrance
+
+516. in | The red apples are in the wooden basket.
+https://www.google.com/search?tbm=isch&q=red+apples+in+a+wooden+basket
+
+517. on | The books are on the teacher's desk.
+https://www.google.com/search?tbm=isch&q=stack+of+books+on+wooden+desk
+
+518. below | Fish swim below the surface of the water.
+https://www.google.com/search?tbm=isch&q=fish+swimming+underwater+below+surface
+
+519. above | White clouds float high above the mountains.
+https://www.google.com/search?tbm=isch&q=white+clouds+above+mountain+peaks
+
+520. across | Walk carefully across the busy street.
+https://www.google.com/search?tbm=isch&q=people+walking+across+zebra+crosswalk
+
+521. near | There is a big supermarket near my house.
+https://www.google.com/search?tbm=isch&q=house+next+to+a+supermarket
+
+522. between | The small cat sleeps between the two big dogs.
+https://www.google.com/search?tbm=isch&q=cat+sleeping+between+two+dogs
+
+523. next to | Sit next to me on the sofa.
+https://www.google.com/search?tbm=isch&q=two+friends+sitting+next+to+each+other+on+sofa
+
+524. behind | The boy hides behind a big tree.
+https://www.google.com/search?tbm=isch&q=child+hiding+behind+tree+trunk
+
+525. with | I like to drink tea with lemon and honey.
+https://www.google.com/search?tbm=isch&q=cup+of+tea+with+lemon+slice+and+honey
+
+526. to | Every morning I walk to school with my sister.
+https://www.google.com/search?tbm=isch&q=brother+and+sister+walking+to+school
+
+527. another | This cup is dirty, please give me another one.
+https://www.google.com/search?tbm=isch&q=two+coffee+cups+clean+and+dirty
+
+528. this | This red apple in my hand is very sweet.
+https://www.google.com/search?tbm=isch&q=hand+holding+one+red+apple
+
+529. that | Look at that tall building across the street!
+https://www.google.com/search?tbm=isch&q=pointing+at+distant+skyscraper
+
+530. both | Both of my parents are teachers.
+https://www.google.com/search?tbm=isch&q=mother+and+father+smiling+together
+
+531. what | What time is it right now?
+https://www.google.com/search?tbm=isch&q=person+looking+at+wristwatch+for+time
+
+532. over | The bird flies over the blue lake.
+https://www.google.com/search?tbm=isch&q=bird+flying+over+calm+lake
+
+533. under | The shoes are under the bed.
+https://www.google.com/search?tbm=isch&q=pair+of+shoes+under+a+bed
+
+534. young | My little sister is very young, she is only three.
+https://www.google.com/search?tbm=isch&q=cute+three+year+old+little+girl
+
+535. old | My grandfather is eighty years old.
+https://www.google.com/search?tbm=isch&q=smiling+80+year+old+grandfather
+
+536. stupid | Calling people stupid is not polite.
+https://www.google.com/search?tbm=isch&q=person+facepalming+silly+mistake
+
+537. thirsty | I am very thirsty after running in the sun.
+https://www.google.com/search?tbm=isch&q=thirsty+runner+drinking+water+from+bottle
+
+538. fat | The fat orange cat loves to sleep all day.
+https://www.google.com/search?tbm=isch&q=chubby+fat+orange+cat+sleeping
+
+539. thin | He is tall and very thin.
+https://www.google.com/search?tbm=isch&q=tall+slim+thin+young+man
+
+540. tall | Basketball players are usually very tall.
+https://www.google.com/search?tbm=isch&q=tall+basketball+player+holding+ball
+
+541. short | My little brother is still quite short.
+https://www.google.com/search?tbm=isch&q=tall+boy+and+short+little+brother
+
+542. smart | She is a smart student who gets good grades.
+https://www.google.com/search?tbm=isch&q=smart+student+raising+hand+in+class
+
+543. angry | The man is angry because his car will not start.
+https://www.google.com/search?tbm=isch&q=angry+driver+next+to+broken+car
+
+544. fine | How are you today? I am fine, thank you!
+https://www.google.com/search?tbm=isch&q=happy+smiling+person+saying+im+fine
+
+545. sad | The little boy is sad because his toy is broken.
+https://www.google.com/search?tbm=isch&q=sad+little+boy+looking+at+broken+toy
+
+546. happy | We are very happy on our summer vacation!
+https://www.google.com/search?tbm=isch&q=happy+family+smiling+on+beach+vacation
+
+547. hungry | I am hungry, let us eat some lunch now.
+https://www.google.com/search?tbm=isch&q=hungry+person+looking+at+plate+of+food
+
+548. excited | The children are excited about the school trip!
+https://www.google.com/search?tbm=isch&q=excited+children+cheering+on+school+bus
+
+549. ready | Put on your shoes, we are ready to go!
+https://www.google.com/search?tbm=isch&q=family+with+backpacks+ready+to+leave+house

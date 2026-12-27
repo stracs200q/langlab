@@ -3,22 +3,23 @@ import { api } from "./api.js";
 import {
   store, loadPrefs, applyPrefs, cycleTheme, cycleFontSize, setLang, setLevel,
   ensureConfig, refreshStats, paintRails, syncMarks, savePrefs, ROUND_SIZES,
-} from "./store.js?v=11";
+  effectiveRoundSize, isAdvancedLevel,
+} from "./store.js?v=12";
 import { esc, icon, openModal, toast } from "./ui.js?v=9";
 import { primeVoices } from "./speech.js";
 import { renderLanguages } from "./views/languages.js?v=2";
-import { renderHub } from "./views/games.js?v=8";
-import { renderRounds } from "./views/rounds.js?v=12";
-import { renderLevels } from "./views/levels.js?v=8";
-import { renderComplete } from "./views/complete.js";
-import { renderReview } from "./views/review.js";
-import { renderTypingGame } from "./games/typing.js?v=8";
-import { renderMcq } from "./games/mcq.js";
-import { renderImprove } from "./games/improve.js";
-import { renderShadow } from "./games/shadow.js";
-import { renderRain } from "./games/rain.js";
-import { renderMatch } from "./games/match.js";
-import { renderSearch } from "./games/search.js";
+import { renderHub } from "./views/games.js?v=10";
+import { renderRounds } from "./views/rounds.js?v=16";
+import { renderLevels } from "./views/levels.js?v=9";
+import { renderComplete } from "./views/complete.js?v=3";
+import { renderReview } from "./views/review.js?v=4";
+import { renderTypingGame } from "./games/typing.js?v=16";
+import { renderMcq } from "./games/mcq.js?v=3";
+import { renderImprove } from "./games/improve.js?v=3";
+import { renderShadow } from "./games/shadow.js?v=3";
+import { renderRain } from "./games/rain.js?v=4";
+import { renderMatch } from "./games/match.js?v=3";
+import { renderSearch } from "./games/search.js?v=3";
 
 /* Every gameplay route exists once per language: /de/... and /en/... */
 const LANGUAGE_ROUTES = [
@@ -50,6 +51,7 @@ const ROUTES = [
 
 const view = document.getElementById("view");
 let cleanup = null;
+let routeSeq = 0;
 
 function parseHash() {
   const raw = location.hash.replace(/^#/, "") || "/languages";
@@ -110,13 +112,32 @@ function updateDocTitle() {
   document.documentElement.lang = store.lang;
 }
 
-function setActiveNav(path) {
-  const nav = path.startsWith(`${store.base}/games`) || path.startsWith(`${store.base}/rounds`) ? "games"
-    : path === store.base ? "home"
-    : path.startsWith("/languages") ? "languages" : "";
-  document.querySelectorAll("[data-nav]").forEach((el) => {
-    el.classList.toggle("is-active", el.dataset.nav === nav);
-  });
+/* Strict parent-route resolver for the rail Back button: always move up one
+   level in the app hierarchy, never step back through history or game state. */
+const KNOWN_LANGUAGES = ["de", "en"];
+
+function parentRoute(path, params) {
+  if (!path || path === "/" || path === "/languages") return "/languages";
+  const segments = path.split("/").filter(Boolean);
+  const lang = segments[0];
+  const suffix = segments.length > 1 ? `/${segments.slice(1).join("/")}` : "";
+  if (!KNOWN_LANGUAGES.includes(lang)) return "/languages";
+  /* Games hub, rounds and the language root all sit directly under Levels. */
+  if (suffix === "" || suffix === "/games" || suffix === "/rounds") return `/${lang}/levels`;
+  if (suffix === "/levels") return "/languages";
+  /* Every game, typing, mini-game and marked/mistake screen returns to its hub. */
+  const level = params?.level;
+  return `/${lang}/games${level ? `?level=${encodeURIComponent(level)}` : ""}`;
+}
+
+function goBack() {
+  const { path, params } = parseHash();
+  const target = parentRoute(path, params);
+  if (path === "/languages") {
+    if (location.hash !== "#/languages") location.hash = "#/languages";
+    return;
+  }
+  location.hash = `#${target}`;
 }
 
 /** Switch the whole client to one language and level (config, prefs, stats, chrome links). */
@@ -153,6 +174,7 @@ function syncFooter() {
 }
 
 async function route() {
+  const token = ++routeSeq;
   if (typeof cleanup === "function") {
     try { cleanup(); } catch { /* ignore */ }
     cleanup = null;
@@ -169,10 +191,14 @@ async function route() {
   try {
     await applyLanguage(langFromPath(path), params.level);
   } catch (error) {
+    if (token !== routeSeq) return;
     console.error(error);
     view.innerHTML = errorPanel(error);
     return;
   }
+  /* A newer hashchange took over while this route was loading: stop here so
+     the stale route cannot render with another route's config. */
+  if (token !== routeSeq) return;
   const found = findRoute(path);
   view.innerHTML = "";
   try {
@@ -182,12 +208,20 @@ async function route() {
         <div style="margin-top:14px"><a class="btn" href="#/languages">Choose a language</a></div></div></div>`;
       return;
     }
-    cleanup = await found[1](view, params);
+    const result = await found[1](view, params);
+    if (token !== routeSeq) {
+      if (typeof result === "function") {
+        try { result(); } catch { /* ignore */ }
+      }
+      return;
+    }
+    cleanup = result;
   } catch (error) {
+    if (token !== routeSeq) return;
     console.error(error);
     view.innerHTML = errorPanel(error);
   }
-  setActiveNav(path);
+  if (token !== routeSeq) return;
   window.scrollTo({ top: 0, behavior: "instant" in document.documentElement.style ? "instant" : "auto" });
 }
 
@@ -206,7 +240,9 @@ function openSettings() {
     <div class="field">
       <label>Words per round</label>
       <div class="chip-row" id="size-chips">
-        ${sizes.map((n) => `<button class="chip${n === store.prefs.roundSize ? " is-active" : ""}" data-size="${n}">${n} words</button>`).join("")}
+        ${isAdvancedLevel(store.level)
+          ? `<span class="chip is-active">20 words per round</span>`
+          : sizes.map((n) => `<button class="chip${n === store.prefs.roundSize ? " is-active" : ""}" data-size="${n}">${n} words</button>`).join("")}
       </div>
     </div>
     <div class="field">
@@ -270,7 +306,7 @@ async function showProfile() {
   const stats = await api.stats();
   store.stats = stats;
   paintRails();
-  const rounds = await api.rounds(store.prefs.roundSize);
+  const rounds = await api.rounds(effectiveRoundSize(store.level));
   const done = rounds.rounds.filter((r) => r.completed);
   const cfg = store.config;
   openModal("Your profile", `
@@ -300,8 +336,50 @@ async function showProfile() {
   }) });
 }
 
+function openResetModal() {
+  openModal("Reset progress", `
+    <p class="modal-warning">
+      <b>Warning:</b> this wipes your progress back to zero. All levels in all languages
+      return to the unstarted, blank state, as if you never entered them. Completed rounds,
+      stars, scores and mistake records will be removed. This cannot be undone.
+    </p>
+    <div class="modal-actions">
+      <button class="btn btn--green" id="reset-no" type="button">No</button>
+      <button class="btn btn--red" id="reset-yes" type="button">Yes</button>
+    </div>
+  `, {
+    onMount(body, close) {
+      body.addEventListener("click", async (event) => {
+        const btn = event.target.closest("#reset-yes, #reset-no");
+        if (!btn) return;
+        if (btn.id === "reset-no") { close(); return; }
+        btn.disabled = true;
+        try {
+          await api.reset();
+          await Promise.all([refreshStats(), syncMarks()]);
+          close();
+          toast("Progress reset to zero");
+          paintRails();
+          route();
+        } catch {
+          btn.disabled = false;
+          toast("Could not reset progress");
+        }
+      });
+    },
+  });
+}
+
 function bootChrome() {
   updateThemeButton();
+  document.getElementById("reset-progress")?.addEventListener("click", openResetModal);
+  document.addEventListener("click", (event) => {
+    if (event.target.closest("[data-reset-progress]")) {
+      event.preventDefault();
+      openResetModal();
+    }
+  });
+  document.getElementById("rail-back")?.addEventListener("click", goBack);
   document.getElementById("theme-toggle").addEventListener("click", () => {
     cycleTheme();
     updateThemeButton();

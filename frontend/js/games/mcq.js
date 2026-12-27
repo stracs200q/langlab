@@ -1,15 +1,15 @@
 /* Multiple-choice engine: Word Meaning (images), Little Words, Sentence match. */
 import { api } from "../api.js";
-import { refreshStats, toggleMark, store } from "../store.js?v=11";
+import { refreshStats, store } from "../store.js?v=12";
 import {
   esc, icon, imageTag, maskSentence, pickDistractors, shuffle, toast,
 } from "../ui.js?v=9";
 import { speak, speakWord } from "../speech.js";
-import { renderSessionSummary } from "./summary.js";
+import { renderSessionSummary } from "./summary.js?v=2";
 
 const TITLES = {
   image: "Word Meaning",
-  sentence: "Past, Present, Future",
+  sentence: "Context Sentences",
   word: "Little Words",
 };
 
@@ -56,12 +56,10 @@ export async function renderMcq(container, params) {
   container.innerHTML = `
     <div class="play">
       <div class="play-top">
-        <a class="circle-btn" href="#${store.base}/games" aria-label="Back">${icon("back")}</a>
         <div class="round-pill-wrap">
           <div class="round-pill">${esc(title)} · card <b id="card-pos">1</b> of <b>${items.length}</b></div>
           <div class="pill-bar"><i id="bar" style="width:0%"></i></div>
         </div>
-        <button class="ghost-btn" id="restart">${icon("restart")} Restart</button>
       </div>
 
       <div class="stage" id="stage" style="align-items:stretch;justify-content:safe center;padding-top:8px;padding-bottom:24px"></div>
@@ -90,9 +88,7 @@ export async function renderMcq(container, params) {
             <div class="mcq-word">${esc(item.q.word)}</div>
             <div class="mcq-sentence">${esc(item.q.sentence)}</div>
           </div>
-          <button class="round-btn mcq-star${store.markedIds.has(item.q.index) ? " is-on" : ""}" id="star" title="Mark this word">${icon("star")}</button>
-        </div>
-        <p class="mcq-note" style="margin:0 0 14px">${esc(HINTS[kind]())}</p>`
+        </div>`
       : kind === "sentence"
         ? `<div class="mcq-head">
             ${imageTag(item.q, "stage-img stage-img--small", item.q.word)}
@@ -100,7 +96,6 @@ export async function renderMcq(container, params) {
               <div class="mcq-word">${esc(item.q.word)}</div>
               <div class="mcq-sentence">${esc(HINTS[kind]())}</div>
             </div>
-            <button class="round-btn mcq-star${store.markedIds.has(item.q.index) ? " is-on" : ""}" id="star" title="Mark this word">${icon("star")}</button>
           </div>`
         : `<div class="mcq-head">
             ${imageTag(item.q, "stage-img stage-img--small", item.q.word)}
@@ -108,7 +103,6 @@ export async function renderMcq(container, params) {
               <div class="sentence-big" style="margin:0">${masked ? masked.html : esc(item.q.sentence)}</div>
               <div class="mcq-sentence">${esc(HINTS[kind]())}</div>
             </div>
-            <button class="round-btn mcq-star${store.markedIds.has(item.q.index) ? " is-on" : ""}" id="star" title="Mark this word">${icon("star")}</button>
           </div>`;
 
     const options = item.options.map((opt, i) => {
@@ -136,12 +130,6 @@ export async function renderMcq(container, params) {
       </div>`;
 
     stage.querySelector("#audio")?.addEventListener("click", () => speakCurrent(item));
-    const starButton = stage.querySelector("#star");
-    starButton.addEventListener("click", async () => {
-      const on = await toggleMark(item.q.index);
-      starButton.classList.toggle("is-on", on);
-      toast(on ? "Word marked" : "Mark removed");
-    });
 
     stage.querySelector("#options").addEventListener("click", (event) => {
       const btn = event.target.closest("[data-opt]");
@@ -246,13 +234,6 @@ export async function renderMcq(container, params) {
     }
   };
   document.addEventListener("keydown", onKey);
-
-  container.querySelector("#restart").addEventListener("click", () => {
-    state.index = 0;
-    state.correctCount = 0;
-    state.withoutHelp = 0;
-    renderCard();
-  });
 
   renderCard();
   return () => document.removeEventListener("keydown", onKey);

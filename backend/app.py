@@ -137,15 +137,15 @@ def modes_for(lang: str, total: int, level: str = DEFAULT_LEVEL) -> list[dict[st
         {
             "id": "improve",
             "title": "Improve Your Vocabulary",
-            "subtitle": f"Study the {total} words",
-            "description": "Flip through every card and star the ones to revisit.",
+            "subtitle": "Listen and pick",
+            "description": "Hear a word and choose it from four options.",
             "group": "new",
             "badge": "Bo recommends",
             "route": f"/{lang}/improve{q}",
         },
         {
             "id": "sentences",
-            "title": "Past, Present, Future",
+            "title": "Context Sentences",
             "subtitle": "Sentence match",
             "description": "Pick the sentence that belongs to the picture.",
             "group": "new",
@@ -611,9 +611,14 @@ def api_review_clear(lang: Lang = "de", level: Level = DEFAULT_LEVEL,
 
 
 @app.post("/api/reset")
-def api_reset(lang: Lang = "de", level: Level = DEFAULT_LEVEL) -> dict[str, Any]:
-    db.reset_all(scope(lang, level))
-    return {"ok": True}
+def api_reset(lang: Lang = "de", level: Level = DEFAULT_LEVEL,
+              all_scopes: bool = Query(default=True, alias="all")) -> dict[str, Any]:
+    if all_scopes:
+        db.reset_everywhere()
+        return {"ok": True, "scope": "all"}
+    key = scope(lang, level)
+    db.reset_all(key)
+    return {"ok": True, "scope": key}
 
 
 class SettingsIn(BaseModel):

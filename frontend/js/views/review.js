@@ -1,8 +1,8 @@
 /* Marked words / Mistake words review lists. */
 import { api } from "../api.js";
-import { store, syncMarks, refreshStats } from "../store.js?v=11";
+import { store, syncMarks, refreshStats } from "../store.js?v=12";
 import { esc, icon, toast } from "../ui.js?v=9";
-import { wordCardHtml, bindWordCards } from "./cards.js";
+import { wordCardHtml, bindWordCards } from "./cards.js?v=2";
 
 export async function renderReview(container, params) {
   const kind = params.kind === "mistake" ? "mistake" : "marked";
@@ -12,17 +12,16 @@ export async function renderReview(container, params) {
 
   const title = isMistake ? "Mistake words" : "Marked words";
   const blurb = isMistake
-    ? "Words you answered incorrectly or needed help with. They stay here until you answer them without help."
-    : "Words you starred to come back to. Star any word while you practise.";
+    ? "Words you answered incorrectly or needed help with."
+    : "Words you starred to revisit.";
   const ids = entries.map((e) => e.index).join(",");
   const practiceHref = entries.length
-    ? `#${store.base}/play?ids=${ids}&mode=word&title=${encodeURIComponent(title)}`
+    ? `#${store.base}/play?ids=${ids}&mode=word&level=${store.level}&title=${encodeURIComponent(title)}`
     : "";
 
   container.innerHTML = `
     <div class="page page--wide">
       <div class="rounds-top">
-        <a class="circle-btn" href="#${store.base}/games" aria-label="Back to games">${icon("back")}</a>
         <span class="rounds-mode"><span aria-hidden="true">${isMistake ? "🩹" : "⭐"}</span> Your lists</span>
       </div>
       <div class="review-head">

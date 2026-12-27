@@ -1,5 +1,6 @@
 /* Games hub — "Let's play with words." */
-import { store } from "../store.js?v=11";
+import { api } from "../api.js";
+import { store } from "../store.js?v=12";
 import { esc, icon } from "../ui.js?v=9";
 
 /* One distinct icon per game, so no two cards repeat the same picture. */
@@ -28,10 +29,22 @@ function gameCard(mode) {
   </a>`;
 }
 
-export function renderHub(container) {
+export async function renderHub(container) {
   const modes = store.config.modes;
   const start = modes.find((m) => m.group === "start");
   const fresh = modes.filter((m) => m.group === "new");
+
+  /* Count starred words for the active language + level scope only. */
+  let markedCount = Number(store.stats.marked) || 0;
+  try {
+    const marks = await api.marks();
+    markedCount = marks.marked.length;
+  } catch {
+    /* keep the scoped stats count when the marks call fails */
+  }
+  const langName = store.config.languageName || (store.lang === "en" ? "English" : "German");
+  const levelLabel = String(store.level || "a1").toUpperCase();
+  const markedHref = `#${store.base}/play?marked=1&level=${store.level}&title=${encodeURIComponent("Marked Words")}`;
 
   container.innerHTML = `
     <div class="page page--wide">
@@ -69,8 +82,20 @@ export function renderHub(container) {
 
       <div class="section-head">
         <h2 class="section-title">New games available</h2>
-        <span class="section-sub">Fresh in Ur LangLab · try them first</span>
       </div>
-      <div class="game-grid">${fresh.map(gameCard).join("")}</div>
+      <div class="game-grid">
+        <a class="game-card" href="${esc(markedHref)}">
+          <span class="badge badge--blue">★ ${markedCount}</span>
+          <span class="game-icon" aria-hidden="true">${icon("star")}</span>
+          <span>
+            <h3>Marked Words</h3>
+            <p>${markedCount
+              ? `${markedCount} starred word${markedCount === 1 ? "" : "s"} in ${esc(langName)} ${esc(levelLabel)}.`
+              : `No starred words in ${esc(langName)} ${esc(levelLabel)} yet.`}</p>
+          </span>
+          <span class="kbd-hint" aria-hidden="true">▶</span>
+        </a>
+        ${fresh.map(gameCard).join("")}
+      </div>
     </div>`;
 }

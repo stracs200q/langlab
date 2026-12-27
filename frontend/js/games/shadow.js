@@ -1,9 +1,9 @@
 /* Shadowing — listen, repeat out loud, move on. */
 import { api } from "../api.js";
-import { refreshStats, toggleMark, store } from "../store.js?v=11";
+import { refreshStats, store } from "../store.js?v=12";
 import { esc, icon, imageTag, toast } from "../ui.js?v=9";
 import { speakSentence } from "../speech.js";
-import { renderSessionSummary } from "./summary.js";
+import { renderSessionSummary } from "./summary.js?v=2";
 
 export async function renderShadow(container) {
   const data = await api.random(8, "all");
@@ -13,12 +13,10 @@ export async function renderShadow(container) {
   container.innerHTML = `
     <div class="play">
       <div class="play-top">
-        <a class="circle-btn" href="#${store.base}/games" aria-label="Back">${icon("back")}</a>
         <div class="round-pill-wrap">
           <div class="round-pill">Shadowing · card <b id="pos">1</b> of <b>${entries.length}</b></div>
           <div class="pill-bar"><i id="bar" style="width:0%"></i></div>
         </div>
-        <button class="ghost-btn" id="restart">${icon("restart")} Restart</button>
       </div>
       <div class="stage" id="stage"></div>
     </div>`;
@@ -40,7 +38,6 @@ export async function renderShadow(container) {
       <div class="pad" style="margin-top:22px">
         <button class="pad-btn" id="hear" style="padding:0 18px">${icon("speaker")} Hear it</button>
         <button class="pad-btn" id="slow" style="padding:0 18px">Slowly</button>
-        <button class="round-btn${store.markedIds.has(entry.index) ? " is-on" : ""}" id="star" title="Mark this word">${icon("star")}</button>
       </div>
       <div class="feedback" id="feedback" style="color:var(--muted);font-weight:600">
         Listen, then say the sentence out loud.
@@ -53,11 +50,6 @@ export async function renderShadow(container) {
     stage.querySelector("#hear").addEventListener("click", () => play(0.95));
     stage.querySelector("#slow").addEventListener("click", () => play(0.62));
     stage.querySelector("#again").addEventListener("click", () => play(0.95));
-    const starButton = stage.querySelector("#star");
-    starButton.addEventListener("click", async () => {
-      const on = await toggleMark(entry.index);
-      starButton.classList.toggle("is-on", on);
-    });
     stage.querySelector("#done").addEventListener("click", () => finishCard(true));
   }
 
@@ -87,12 +79,6 @@ export async function renderShadow(container) {
     }
     renderCard();
   }
-
-  container.querySelector("#restart").addEventListener("click", () => {
-    state.index = 0;
-    state.repeated = 0;
-    renderCard();
-  });
 
   renderCard();
 }

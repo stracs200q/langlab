@@ -1,6 +1,6 @@
 /* CEFR / level overview — only real numbers from the shipped datasets. */
-import { store } from "../store.js?v=11";
-import { esc, icon } from "../ui.js?v=9";
+import { store } from "../store.js?v=12";
+import { esc } from "../ui.js?v=9";
 
 export async function renderLevels(container) {
   const cfg = store.config;
@@ -38,7 +38,6 @@ export async function renderLevels(container) {
   container.innerHTML = `
     <div class="page page--wide">
       <div class="rounds-top">
-        <a class="circle-btn" href="#/languages" aria-label="Back">${icon("back")}</a>
         <span class="rounds-mode"><span aria-hidden="true">🌱</span> Vocabulary overview</span>
       </div>
       <div class="levels-head levels-head--center">

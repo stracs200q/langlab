@@ -1,6 +1,8 @@
 /* Round chooser: serpentine path of rounds built from the active level's entries. */
 import { api } from "../api.js";
-import { store, ROUND_SIZES, normalizeRoundSize, savePrefs } from "../store.js?v=11";
+import {
+  store, ROUND_SIZES, effectiveRoundSize, isAdvancedLevel, savePrefs, refreshStats, syncMarks,
+} from "../store.js?v=12";
 import { esc, icon, toast } from "../ui.js?v=9";
 
 function columnsFor(width) {
@@ -16,27 +18,32 @@ function starRow(count) {
 }
 
 export async function renderRounds(container) {
-  const size = normalizeRoundSize(store.prefs.roundSize);
+  /* A2 and above are fixed at 20 words per round; A1 keeps the chooser. */
+  const showSizeChooser = !isAdvancedLevel(store.level);
+  const size = effectiveRoundSize(store.level);
   const data = await api.rounds(size);
   const cols = columnsFor(window.innerWidth);
 
   container.innerHTML = `
     <div class="page page--wide">
       <div class="rounds-top">
-        <a class="circle-btn" href="#${store.base}/games" aria-label="Back to games">${icon("back")}</a>
         <span class="rounds-mode">Type Your Words</span>
       </div>
       <div class="rounds-title">
         <h1>Choose a round</h1>
       </div>
       <p class="lead" style="margin-top:2px">
-        ${data.count} rounds × ${size} words · ${store.config.totalEntries} ${store.config.languageName} entries in original order.
+        ${data.count} rounds × ${size} words · ${store.config?.totalEntries ?? data.fromLast ?? "—"} ${store.config?.languageName ?? ""} entries in original order.
       </p>
-      <div class="section-head" style="margin-top:16px">
-        <div class="chip-row" id="size-row">
-          ${ROUND_SIZES.map((n) => `<button class="chip${n === size ? " is-active" : ""}" data-size="${n}">${n} per round</button>`).join("")}
+      <div class="section-head" style="margin-top:16px;align-items:center">
+        ${showSizeChooser
+          ? `<div class="chip-row" id="size-row">
+               ${ROUND_SIZES.map((n) => `<button class="chip${n === size ? " is-active" : ""}" data-size="${n}">${n} per round</button>`).join("")}
+             </div>`
+          : ""}
+        <div class="rounds-actions">
+          <button class="rounds-reset" id="reset-rounds" type="button" data-reset-progress title="Reset progress" aria-label="Reset progress">${icon("refresh")}</button>
         </div>
-        <button class="chip" id="continue-next">${icon("arrowRight")} Continue</button>
       </div>
 
       <div class="rounds-wrap" id="rounds-wrap">
@@ -110,7 +117,7 @@ export async function renderRounds(container) {
   const onResize = () => requestAnimationFrame(draw);
   window.addEventListener("resize", onResize);
 
-  container.querySelector("#size-row").addEventListener("click", async (e) => {
+  container.querySelector("#size-row")?.addEventListener("click", async (e) => {
     const btn = e.target.closest("[data-size]");
     if (!btn) return;
     const next = Number(btn.dataset.size);
@@ -119,11 +126,6 @@ export async function renderRounds(container) {
     try { await api.setRoundSize(next); } catch { /* ignore */ }
     toast(`Rounds now hold ${next} words`);
     renderRounds(container);
-  });
-
-  container.querySelector("#continue-next").addEventListener("click", () => {
-    const next = data.rounds.find((r) => !r.completed) || data.rounds[0];
-    location.hash = `#${store.base}/play?round=${next.round}&size=${size}&level=${store.level}`;
   });
 
   return () => {

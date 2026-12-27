@@ -1,0 +1,27 @@
+[audio] 578 entries x 2 clips · workers=6
+[audio] 25/578 entries · 25 complete · 2s
+[audio] 50/578 entries · 50 complete · 5s
+[audio] 75/578 entries · 75 complete · 7s
+[audio] 100/578 entries · 100 complete · 10s
+[audio] 125/578 entries · 125 complete · 13s
+[audio] 150/578 entries · 150 complete · 16s
+[audio] 175/578 entries · 175 complete · 20s
+[audio] 200/578 entries · 200 complete · 23s
+[audio] 225/578 entries · 225 complete · 26s
+[audio] 250/578 entries · 250 complete · 29s
+[audio] 275/578 entries · 275 complete · 31s
+[audio] 300/578 entries · 300 complete · 34s
+[audio] 325/578 entries · 325 complete · 36s
+[audio] 350/578 entries · 350 complete · 38s
+[audio] 375/578 entries · 375 complete · 41s
+[audio] 400/578 entries · 400 complete · 44s
+[audio] 425/578 entries · 425 complete · 46s
+[audio] 450/578 entries · 450 complete · 48s
+[audio] 475/578 entries · 475 complete · 51s
+[audio] 500/578 entries · 500 complete · 53s
+[audio] 525/578 entries · 525 complete · 56s
+[audio] 550/578 entries · 550 complete · 58s
+[audio] 575/578 entries · 575 complete · 61s
+[audio] 578/578 entries · 578 complete · 62s
+[audio] this run: {"ok": 578}
+[audio] dataset audio stats: {'words': 578, 'sentences': 578, 'entriesWithBoth': 578, 'missing': 0}

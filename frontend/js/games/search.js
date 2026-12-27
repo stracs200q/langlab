@@ -1,8 +1,8 @@
 /* Word Search — find words hidden in a letter grid. */
 import { api } from "../api.js";
 import { esc, icon, imageTag, shuffle, toast } from "../ui.js?v=9";
-import { renderSessionSummary } from "./summary.js";
-import { refreshStats, store } from "../store.js?v=11";
+import { renderSessionSummary } from "./summary.js?v=2";
+import { refreshStats, store } from "../store.js?v=12";
 
 const GRID = 10;
 const LETTERS = () => (store.lang === "en"
@@ -85,7 +85,6 @@ export async function renderSearch(container) {
   container.innerHTML = `
     <div class="page page--wide">
       <div class="rounds-top">
-        <a class="circle-btn" href="#${store.base}/games" aria-label="Back">${icon("back")}</a>
         <span class="rounds-mode"><span aria-hidden="true">🔎</span> Word Search</span>
       </div>
       <div class="review-head">
