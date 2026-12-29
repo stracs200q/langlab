@@ -1,103 +1,403 @@
-/* Reading texts: de A1, texts 1-100 in source order. */
+/* Reading texts: de A1, 100 texts with titles in source order. */
 export default [
-  "Guten Tag! Mein Vorname ist Ahmed und mein Familienname ist Alami. Wie ist Ihr Name? Das Alter von dem Kind ist fünf Jahre. Die Anrede ist „Herr“ oder „Frau“. Mein Geburtsjahr ist 1995 und mein Geburtsort ist Safi. Ich lerne eine neue Sprache. Ich habe meinen Ausweis in der Tasche. Hast du deinen Pass dabei? Bitte zeigen Sie Ihre Papiere. Ich bin in Marokko geboren. Sie wollen im Sommer heiraten. Ich heiße Karim. Wie ist deine Adresse? Die Postleitzahl von Berlin ist 10115. Die Vorwahl von Deutschland ist 0049. Die Frau kauft Brot. Guten Tag, Herr Müller! Ich brauche eine Information. Hier fehlt noch Ihre Unterschrift. Mein Familienstand ist ledig.",
-  "Wir wohnen in einer kleinen Wohnung. Meine Familie ist sehr groß. Mein Vater arbeitet in einer Firma. Meine Mutter kocht gut. Meine Eltern wohnen in Rabat. Mein Bruder spielt Fußball. Meine Schwester lernt Deutsch. Ich habe zwei Geschwister. Meine Großmutter ist sehr nett. Mein Großvater liest die Zeitung. Wir besuchen heute die Großeltern. Meine Oma macht guten Kuchen. Mein Opa geht in den Park. Ihr Sohn geht in die Schule. Unsere Tochter ist drei Jahre alt. Der Junge spielt im Garten. Das Kind schläft im Bett. Das Baby trinkt Milch. Das ist mein Freund Ali. Ich esse gern Salat. Kinder mögen Pommes frites.",
-  "Mein Nachbar trinkt ein Bier. Ich trinke morgens Kaffee. Die Milch ist im Kühlschrank. Ich möchte ein Glas Saft. In Marokko trinken wir viel Tee. Ich trinke viel Wasser. Er trinkt ein Glas Wein. Was ist dein Lieblingsgetränk? Das Essen schmeckt sehr gut. Wir grillen am Wochenende im Garten. Ich esse jeden Tag einen Apfel. Die Banane ist gelb und süß. Ich kaufe ein Kilo Birnen. Wir essen Fleisch mit Kartoffeln. Die Tomate ist rot. Gemüse ist sehr gesund. Ich kaufe frisches Obst auf dem Markt. Ich habe großen Hunger. Wir essen um ein Uhr zu Mittag. Wir treffen uns im Café.",
-  "Das Restaurant ist heute geöffnet. Das Lokal ist in der Nähe. Ich habe Durst und trinke Wasser. Das Frühstück ist um acht Uhr. Guten Appetit! Bitte bringen Sie die Speisekarte. Möchtest du etwas trinken? Wir frühstücken zusammen. Der Kuchen schmeckt lecker. Ich kaufe Brot beim Bäcker. Zum Frühstück esse ich ein Brötchen. Die Butter ist auf dem Tisch. Ich esse ein Ei zum Frühstück. Er isst kein Fleisch. Wir essen am Freitag Fisch. Das Hähnchen mit Reis ist lecker. Sie backt einen Kuchen. Wir kochen heute Reis. Er isst ein Brot mit Schinken. Die Suppe braucht ein bisschen Salz. Wir brauchen Öl zum Kochen.",
-  "Ich kaufe Lebensmittel im Supermarkt. Das Apartment ist sehr modern. Unsere Wohnung hat drei Zimmer. Das Haus hat einen Garten. Wir nehmen den Aufzug in den dritten Stock. Die Wohnung hat einen schönen Balkon. Dieser Raum ist sehr hell. Mein Zimmer ist nicht groß. Die Küche ist sauber. Das Bad hat eine Dusche. Die Dusche ist warm. Wo ist bitte die Toilette? Ich wohne im zweiten Stock. Die Miete ist 500 Euro. Wir möchten eine Wohnung mieten. Herr Weber vermietet ein Zimmer. Unser Vermieter ist freundlich. Am Montag fängt die Arbeit an. Am Dienstag habe ich Deutschkurs. Am Mittwoch gehen wir einkaufen.",
-  "Am Donnerstag besuche ich meinen Freund. Am Freitag habe ich frei. Am Samstag schlafe ich lange. Am Sonntag bleiben wir zu Hause. Die Woche hat sieben Tage. Montag ist ein Wochentag. Schönes Wochenende! Ein Monat hat dreißig Tage. Im Januar ist es sehr kalt. Der Februar ist ein kurzer Monat. Im März beginnt der Frühling. Im April regnet es oft. Im Mai scheint oft die Sonne. Im Juni haben wir Urlaub. Der Juli ist sehr warm. Im August fahren wir ans Meer. Im September beginnt die Schule. Im Oktober ist es windig. Im November wird es kalt. Im Dezember ist der Winter da.",
-  "Das Jahr hat vier Jahreszeiten. Im Frühling blühen die Blumen. Im Frühjahr ist das Wetter schön. Im Sommer ist es heiß. Im Herbst fallen die Blätter. Im Winter schneit es in Deutschland. Ein Jahr hat zwölf Monate. Wie spät ist es? Es ist acht Uhr. Ich warte auf den Bus. Eine Minute hat sechzig Sekunden. Ich komme in fünf Minuten. Der Kurs dauert zwei Stunden. Einen Moment bitte! Wir lernen die Tageszeiten auf Deutsch. Am Morgen trinke ich Tee. Am Vormittag bin ich in der Schule. Am Nachmittag mache ich Sport. Am Abend sehe ich fern. Gute Nacht und schlaf gut!",
-  "Ich habe heute keine Zeit. Der Film dauert zwei Stunden. Welches Datum haben wir heute? Casablanca ist eine große Stadt. Meine Großeltern wohnen in einem Dorf. Ich gehe zur Bank und hole Geld. Am Samstag gehen sie in die Disco. Das Kind geht in den Kindergarten. Wir gehen heute Abend ins Kino. Das Hotel liegt im Zentrum. Den Schlüssel bekommen Sie an der Rezeption. Die Praxis von Dr. Meyer ist geöffnet. Im Sommer gehen wir ins Schwimmbad. Auf dem Platz sind viele Leute. Die Bäckerei ist um die Ecke. Das ist eine bekannte Sehenswürdigkeit. Das ist ein schöner Ort. Ich kaufe Brötchen in der Bäckerei.",
-  "Ich möchte die ganze Welt sehen. Er hat eine neue Stelle gefunden. Wir buchen den Flug im Reisebüro. In welcher Straße wohnst du? Unsere Klasse hat fünfzehn Schüler. Wir machen einen Ausflug ans Meer. In meiner Freizeit lese ich gern. Mein Bruder spielt gern Fußball. Mein Hobby ist Musik hören. Sport ist gesund. Er ist in einem Sportverein. Sie tanzt sehr gut. Ich schwimme gern im Meer. Die Kinder spielen im Park. Wir wandern gern in den Bergen. Wir besichtigen heute die Stadt. Ich habe einen Anruf bekommen. Ich schreibe einen Brief an meine Mutter. Ich schicke dir eine E-Mail.",
-  "Mein Vater liest die Zeitung. Der Film ist sehr interessant. Hören Sie die Ansage am Bahnhof. Ich lese die Anzeige in der Zeitung. Das ist eine wichtige Durchsage. Hier ist ein Prospekt von der Stadt. Das Foto ist sehr schön. Wir haben ein langes Gespräch. Ich suche die Information im Internet. Der Absender steht oben auf dem Brief. Wer ist der Empfänger von dem Paket? Kannst du mir das Foto schicken? Ich telefoniere mit meinem Bruder. Abends sehe ich gern fern. Die Nummer ist leider besetzt. Bitte hier anklicken. Ich spreche Arabisch und ein bisschen Deutsch. Was hast du gesagt?",
-  "Ich bekomme morgen ein Paket. Der Lehrer erklärt das Wort. Das Geschäft öffnet um neun Uhr. Der Laden ist sehr klein. Der Preis ist sehr gut. Das Fleisch ist heute im Angebot. Ich habe kein Geld dabei. Kann ich mit Kreditkarte bezahlen? Die Rechnung, bitte! Bitte zahlen Sie an der Kasse. Ich kaufe eine Zeitung am Kiosk. Der Kunde kauft ein Buch. Der Verkäufer ist sehr freundlich. Ich kaufe eine neue Jacke. Er verkauft sein altes Auto. Wie viel kostet das Brot? Wir gehen am Samstag einkaufen. Ich möchte bar bezahlen. Wir bestellen eine Pizza. Zahlen, bitte! Ich überweise die Miete per Bank.",
-  "Ich habe ein Konto bei der Bank. Ich freue mich auf den Urlaub. Ich liebe meine Familie. Sei nicht böse auf mich! Wir sind sehr glücklich zusammen. Ich glaube, er kommt heute nicht. Ich möchte einen Tee trinken. Ich mag Schokolade. Wir wollen nach Deutschland fahren. Kennst du diesen Mann? Die Wohnung gefällt mir gut. Das Auto ist schwarz. Die Wand ist weiß. Der Himmel ist heute grau. Der Tisch ist braun. Das Meer ist blau. Die Blume ist rot. Die Sonne ist gelb. Der Baum ist grün. Welche Farbe magst du? Die Orange ist orange. Sie hat ein lila Kleid.",
-  "Das Kind mag die Farbe rosa. Die Feier beginnt um acht Uhr. Unser Gast kommt aus Berlin. Danke für das schöne Geschenk! Herzlichen Glückwunsch zum Geburtstag! Die Hochzeit ist im August. Wir machen eine Party. Danke für die Einladung! Ich lade dich zum Essen ein. Wir feiern heute meinen Geburtstag. Ich gratuliere dir herzlich. Wann hast du Geburtstag? Wir sitzen im Garten. Im Norden ist es oft kalt. Im Süden scheint viel die Sonne. Die Sonne geht im Osten auf. Die Sonne geht im Westen unter. Vor dem Haus steht ein Baum. Die Blume riecht gut. Ich wohne nah am Meer.",
-  "Wir fahren an den See. Die Sonne scheint heute. Ich mag den Regen nicht. Wie ist das Wetter heute? Der Wind ist heute stark. Es regnet heute den ganzen Tag. Die Sonne scheint warm. Es sind heute zwanzig Grad. Mein Auto ist neu. Ich fahre mit dem Fahrrad zur Arbeit. Der Bus kommt um zehn Uhr. Die Haltestelle ist da vorne. Wir nehmen ein Taxi zum Bahnhof. Wo ist der Bahnhof? Der Zug fährt von Gleis drei ab. Ich fahre oft mit der Bahn. Die S-Bahn fährt schnell. In der Stadt gibt es eine Straßenbahn. Der Zug hat fünf Minuten Verspätung.",
-  "Auf der Autobahn darf man schnell fahren. Das Flugzeug fliegt nach München. Der Flughafen ist groß. Der LKW fährt langsam. Ich fahre gern Rad. Wir fliegen im Sommer nach Spanien. Ich fahre mit dem Zug. Bitte schnell einsteigen! Ich muss hier aussteigen. Wann kommt der Zug an? Ich habe ein Ticket gekauft. Ich reise sehr gern. Die Polizei hilft den Menschen. Die Arbeit macht mir Spaß. Was sind Sie von Beruf? Er sucht einen neuen Job. Mein Arbeitsplatz ist im Büro. Ich arbeite bei einer großen Firma. Ich muss zum Arzt gehen. Der Beamte arbeitet im Rathaus. Mein Chef ist sehr nett.",
-  "Guten Tag, Herr Doktor! Mein Kollege heißt Thomas. Meine Mutter ist Hausfrau. Mein Onkel ist Hausmann. Der Lehrer erklärt die Grammatik. Der Reiseführer zeigt uns die Stadt. Ich arbeite von acht bis vier Uhr. Der Fahrer fährt vorsichtig. Er ist seit einem Monat arbeitslos. Sie verdient gut in ihrem Job. Ich brauche eine Briefmarke für den Brief. Mein Handy ist kaputt. Das Telefon klingelt. Ich arbeite am Computer. Der Drucker hat kein Papier mehr. Das Bild hängt an der Wand. Ich schreibe mit einem Bleistift. Hast du einen Kugelschreiber? Ich brauche ein Blatt Papier. Mein Gepäck ist sehr schwer.",
-  "Ich habe einen Plan von der Stadt. Bitte mach das Licht an. Das Bett ist sehr bequem. Die Butter ist im Kühlschrank. Eine Flasche Wasser, bitte. Das Essen steht auf dem Herd. Ich finde meinen Schlüssel nicht. Die Kleidung ist im Schrank. Wir sitzen auf dem Sofa. Das Buch liegt auf dem Tisch. Ich trinke ein Glas Milch. Wo kann ich eine Fahrkarte kaufen? Der Hund spielt im Garten. Die Katze schläft auf dem Sofa. Das Pferd läuft schnell. Die Kuh gibt Milch. Das Schwein lebt auf dem Bauernhof. Das Schaf ist weiß. Der Vogel singt im Baum. Der Fisch schwimmt im Wasser.",
-  "Die Maus ist sehr klein. Der Löwe ist ein großes Tier. Der Esel trägt das Gepäck. Ich komme aus Marokko. Woher kommst du? Er wohnt in Berlin. Sie lernt Deutsch. Es ist heute kalt. Wir gehen ins Kino. Was macht ihr heute? Wie heißen Sie? Der Mann ist mein Lehrer. Die Tasche ist blau. Das Buch ist neu. Das ist ein Apfel. Ich habe kein Auto. Dieses Buch ist gut. Das ist mein Handy. Ist das dein Stift? Das ist ihr Kind. Unser Haus ist groß. Euer Garten ist schön. Kannst du mich hören? Ich besuche dich morgen.",
-  "Ich kenne ihn gut. Er hilft uns bei der Arbeit. Gib mir bitte das Salz. Wie geht es dir? Das Buch gehört ihm. Ich danke ihnen sehr. Alle Schüler sind heute da. Wer ist diese Frau? Was machst du? Ab morgen habe ich Urlaub. Das Bild hängt an der Wand. Die Tasse steht auf dem Tisch. Ich komme aus Safi. Ich wohne bei meinen Eltern. Der Kurs geht bis zwölf Uhr. Wir gehen durch den Park. Das Geschenk ist für dich. Wir spielen gegen eine gute Mannschaft. Ich wohne in einer Wohnung. Ich fahre mit dem Bus. Nach dem Kurs gehe ich nach Hause.",
-  "Ich trinke Kaffee ohne Zucker. Ich lerne seit zwei Monaten Deutsch. Die Lampe hängt über dem Tisch. Der Film beginnt um acht Uhr. Die Katze liegt unter dem Bett. Das ist ein Buch von meinem Bruder. Der Bus hält vor dem Haus. Ich gehe zu meinem Freund. Der Stuhl steht zwischen Tisch und Schrank. Das Zimmer ist sehr hell. Im Winter wird es früh dunkel. Das Essen schmeckt gut. Das Wetter ist heute schlecht. Die Straße ist sehr ruhig. Ich habe ein neues Handy. Das T-Shirt ist sehr billig. Der Preis ist günstig. Das Hotel ist zu teuer. Der Film ist sehr lustig.",
-  "Das Wetter ist wunderbar! Der Kaffee ist ohne Zucker bitter. Der Kuchen ist lecker. Die Straße ist sehr breit. Der Weg ist schmal. Alles ist klar! Das ist ganz normal. Meine Schwester ist noch jung. Wie alt bist du? Mein Bruder ist noch ledig. Meine Tante ist verheiratet. Kreuzen Sie „männlich“ oder „weiblich“ an. Die Katze ist weiblich. Das Zimmer ist klein. Mein Vater ist groß. Der Film ist sehr kurz. Die Straße ist lang. Die Antwort ist leider falsch. Ja, das ist richtig! Der Zug fährt schnell. Bitte sprechen Sie langsam! Die Musik ist zu laut.",
-  "Bitte seid leise! Die Übung ist leicht. Ich bin sehr erleichtert. Der Koffer ist sehr schwer. Der Supermarkt ist bis acht Uhr geöffnet. Am Sonntag sind die Geschäfte geschlossen. Die Tür geht automatisch auf. Ich zahle bar. Ich habe es heute eilig. Das Essen ist fertig! Die Stadt ist mir noch fremd. Herzlichen Dank! Mein Fahrrad ist kaputt. Ist das heute möglich? Nächste Woche fahren wir nach Rabat. Es ist schon spät. Der Bahnhof ist nicht weit. Deutsch lernen ist wichtig. Sein Opa ist vor zwei Jahren gestorben. Die Blume ist tot. Er hat Angst vor dem Tod.",
-  "Das ist mein bester Freund. Ist dieser Platz noch frei? Das ist ganz einfach. Ich komme gleich! Ich bin heute sehr müde. Der Baum ist sehr hoch. Ich habe nur wenig Zeit. Wir machen ein kulturelles Programm. Mein Pass ist noch gültig. Rauchen ist hier verboten. Ich bin glücklich. Was machst du heute Abend? Darf ich etwas fragen? Bitte antworten Sie auf die Frage. Ich kümmere mich um das Essen. Kannst du schwimmen? Ich finde den Schlüssel nicht. Stell die Flasche auf den Tisch. Ich suche meine Brille. Es wird heute kalt. Der Unterricht fängt um neun Uhr an.",
-  "Der Film endet um zehn Uhr. Darf ich dein Handy benutzen? Woher kommen Sie? Bitte hier unterschreiben. Wir leben in Marokko. Ich sehe dich morgen. Ich höre gern Musik. Kannst du mir helfen? Ich brauche ein neues Heft. Ich muss heute arbeiten. Ich muss das Formular abgeben. Ich hole Brot beim Bäcker. Ich dusche mich jeden Morgen. Das Kind badet gern. Ich wasche mir die Hände. Am Sonntag besuchen wir Oma. Mach bitte das Licht an! Ich schlafe acht Stunden. Meine Mutter kocht Suppe. Ich stehe um sieben Uhr auf. Er steht vor der Tür.",
-  "Wir gehen in den Park. Er läuft jeden Tag im Park. Ich mache den Fernseher an. Mach bitte das Licht aus! Das Essen riecht gut. Das Buch liegt auf dem Sofa. Wir sitzen in der Küche. Der Eintritt kostet fünf Euro. Von hier hat man einen schönen Blick. Das ist ein Teil von der Aufgabe. Das Ticket kaufst du am Automat. Bitte füllen Sie das Formular aus. Jeder macht mal einen Fehler. Das Leben ist schön. Mach kein Feuer im Wald! Die Reparatur ist teuer. Ich habe einen Termin beim Arzt. Zum Schluss singen wir ein Lied. Im Sommer habe ich Urlaub.",
-  "Rauchen ist ungesund. Gute Reise! Am Anfang ist Deutsch nicht leicht. Die Ankunft ist um zwölf Uhr. Ich habe keinen Anschluss mehr. Wo ist der Ausgang? Fragen Sie bitte an der Auskunft. Gib mir ein Beispiel, bitte. Das Ende von dem Film ist schön. Das Ergebnis ist sehr gut. Die Führung durch das Museum dauert eine Stunde. Das Gewicht von dem Koffer ist zwanzig Kilo. Viel Glück bei der Prüfung! Wir lernen in einer Gruppe. Welche Größe haben Sie? Ich schreibe eine Karte aus dem Urlaub. Ich kenne dieses Lied. Die Maschine ist neu. Der Tisch steht in der Mitte.",
-  "In meinem Zimmer ist Ordnung. Kein Problem! Ich verstehe dieses Wort nicht. Er raucht eine Zigarette. Wir müssen durch den Zoll gehen. Er ist ein netter Mensch. Früher habe ich in einem Dorf gewohnt. Bis später! Wann kommst du nach Hause? Zuerst esse ich, dann lerne ich. Bis bald! Ich koche gerade. Ich muss jetzt gehen. Zurzeit habe ich viel Arbeit. Ich komme sofort! Gestern war ich im Kino. Heute ist Montag. Morgen gehen wir schwimmen. Er ist immer pünktlich. Ich trinke oft Tee. Er kommt nie zu spät. Wir warten schon lange.",
-  "Warum lernst du Deutsch? Wie geht es dir? Wie viel kostet das? Also, bis morgen! Der Kurs dauert circa zwei Stunden. Ich habe leider keine Zeit. Ich trinke lieber Tee als Kaffee. Ich habe nur fünf Euro. Vielleicht komme ich morgen mit. Bitte lesen Sie weiter. Wann kommst du zurück? Wir lernen zusammen Deutsch. Ich wohne allein. Vielen Dank! Ich spiele gern Fußball. Ich möchte mehr Wasser. Meist gehe ich um elf Uhr ins Bett. Das ist sehr gut. Ich komme auch mit. Es ist so kalt heute! Wo wohnst du? Wohin gehst du? Woher kommst du?",
-  "Dein Buch liegt da. Die Bank ist gleich daneben. Mein Freund wohnt dort. Ich fahre morgen dorthin. Die Kinder spielen draußen. Gehen Sie bitte geradeaus. Hier ist mein Platz. Das Bad ist hinten. Die Post ist links. Die Bäckerei ist rechts. Mein Zimmer ist oben. Die Küche ist unten. Viele Grüße an deine Familie! Bitte schreiben Sie Ihre persönlichen Informationen. Ich verbringe Zeit mit Familie und Freunde. Wir kaufen Essen und Getränke für die Party. Das Essen ist fertig. Wir brauchen alle Zutaten für den Kuchen. Das Thema heute ist Körper und Gesundheit.",
-  "Ich bin gern in meinem Heim. Schule und Bildung sind wichtig. Nächste Woche habe ich frei. Wir lernen die Monate und Jahreszeiten. Hast du kurz Zeit? Wir besuchen viele Orte in Marokko. Was sind deine Hobbys und Unterhaltung? Wie ist deine Nummer? Kommunikation und Medien sind heute wichtig. Das war ein guter Kauf. Wir sprechen über Gedanken und Gefühle. Kinder malen gern mit vielen Farben. Es gibt viele Anlässe und Feiern im Jahr. Ich liebe Natur und Wetter im Frühling. Fahrzeuge und Transport gibt es in jeder Stadt. Wir sprechen im Kurs über Jobs und Berufe.",
-  "Im Büro gibt es viele Objekte und Geräte. Was ist Ihre Nationalität? Kinder mögen Tiere. Wir üben Pronomen und Determinatoren. Präpositionen sind manchmal schwer. Gut und schlecht sind Adjektive der Qualität. Groß und klein sind gegenteilige Adjektive. Wir lernen gebräuchliche Adjektive. Im Deutschkurs üben wir gemeinsame Verben. Wir sprechen über Alltag und Alltagshandlungen. Das sind wichtige Substantive für A1. Ich lerne jeden Tag gebräuchliche Substantive. Heute und morgen sind Adverbien der Zeit. Ich lerne gebräuchliche Adverbien. Hier und dort sind Adverbien des Ortes.",
-  "Am Montagmorgen stehe ich früh auf, trinke eine Tasse Kaffee und gehe in die Küche. Meine Mutter macht Frühstück mit Brot, Butter, Käse und Ei. Danach nehme ich meinen Rucksack, meinen Ausweis und meinen Pass und fahre mit dem Bus zur Schule. Unser Lehrer erklärt neue Wörter, und wir schreiben in unsere Hefte. Am Nachmittag besuche ich meinen Freund Ali. Wir spielen Fußball im Park, kaufen ein Eis und sprechen über unsere Hobbys. Am Abend rufe ich meine Großeltern an, esse eine warme Suppe und gehe müde ins Bett.",
-  "Im Sommer fahren wir mit der ganzen Familie ans Meer. Mein Vater bucht das Hotel im Reisebüro, und meine Mutter packt die Koffer. Wir nehmen Kleidung, Badeanzüge, Sonnenbrillen und Bücher mit. Die Fahrt mit dem Auto dauert lange, aber wir hören Musik und singen zusammen. In der Stadt gibt es einen großen Markt, wo wir frisches Obst, Tomaten, Kartoffeln und Fisch kaufen. Am Strand schwimmen die Kinder im blauen Wasser, während meine Großmutter im Schatten sitzt und die Zeitung liest. Abends grillen wir im Garten und feiern den Urlaub.",
-  "Heute ist mein Geburtstag, und viele Freunde kommen zu unserer Party. Meine Schwester backt einen großen Schokoladenkuchen, und mein Bruder kauft Getränke, Saft und Wasser im Supermarkt. An der Tür begrüßen wir unsere Gäste mit einem Lächeln. Alle bringen schöne Geschenke und Blumen mit. Wir sitzen am Tisch, essen zusammen und hören Musik. Mein Nachbar gratuliert mir herzlich und erzählt lustige Geschichten. Später machen wir Fotos und tanzen im Wohnzimmer. Es ist ein wunderbarer Tag, und ich bin sehr glücklich mit meiner Familie und meinen Freunden.",
-  "Unsere neue Wohnung liegt im dritten Stock eines modernen Hauses. Sie hat drei Zimmer, einen Balkon und eine helle Küche. Im Wohnzimmer stehen ein bequemes Sofa, ein Tisch und ein Fernseher. Mein Zimmer ist klein, aber ruhig, und mein Schreibtisch steht direkt am Fenster. Im Bad gibt es eine warme Dusche und einen Spiegel. Die Miete ist nicht zu hoch, und unser Vermieter ist sehr freundlich. Am Wochenende putzen wir zusammen, kaufen Lebensmittel ein und laden unsere Nachbarn zum Kaffee ein.",
-  "Beim Einkaufen im Zentrum gehen wir zuerst in die Bäckerei und kaufen Brötchen und Brot. Danach besuchen wir den Metzger und den Supermarkt. Auf der Liste stehen Milch, Reis, Öl, Salz, Gemüse und Äpfel. An der Kasse fragt die Verkäuferin, ob wir bar oder mit Kreditkarte bezahlen möchten. Ich gebe ihr das Geld, nehme die Tasche und prüfe die Rechnung. Draußen regnet es ein bisschen, deshalb öffnen wir den Schirm und gehen schnell zur Bushaltestelle. Zu Hause räumen wir alles in den Kühlschrank und die Schränke.",
-  "In der Deutschklasse lernen wir jeden Tag neue Themen. Heute sprechen wir über Berufe, Reisen und das Wetter. Mein Kollege Thomas arbeitet als Techniker, und seine Frau ist Krankenschwester im Krankenhaus. Ich möchte später in einer großen Firma arbeiten und gut verdienen. Der Lehrer schreibt wichtige Sätze an die Tafel und erklärt die Grammatik. Danach machen wir eine Partnerübung und stellen uns Fragen über Familie, Heimat und Hobbys. Am Ende des Kurses bekommen wir Hausaufgaben und eine kurze E-Mail mit Informationen für die nächste Woche.",
-  "Das Wetter in Deutschland wechselt oft zwischen Sonne, Regen und Wind. Im Frühling blühen die Blumen im Park, und die Temperaturen steigen langsam. Im Sommer ist es manchmal sehr heiß, und viele Menschen gehen ins Schwimmbad oder an den See. Im Herbst fallen die bunten Blätter von den Bäumen, und es wird früh dunkel. Im Winter schneit es oft, und wir tragen warme Jacken, Mützen und Schals. Trotzdem reise ich gern in verschiedene Städte, weil ich neue Orte und Menschen kennenlernen möchte.",
-  "Am Sonntag besuchen wir meine Großeltern in einem kleinen Dorf. Mein Opa wartet schon vor dem Haus und zeigt uns seinen Garten. Dort wachsen Äpfel, Birnen und viele bunte Blumen. Meine Oma macht frischen Tee und einen leckeren Kuchen mit Obst. Wir sitzen auf der Terrasse, trinken zusammen und erzählen von der Arbeit und der Schule. Nach dem Essen machen wir einen Spaziergang durch den Wald und sehen Vögel und Eichhörnchen. Am Abend verabschieden wir uns herzlich und fahren mit dem Zug zurück in die Stadt.",
-  "Reisen mit dem Zug ist meistens bequem und praktisch. Zuerst kaufen wir die Tickets am Automaten oder im Internet und prüfen den Fahrplan. Auf dem Bahnsteig warten viele Reisende mit Koffern und Taschen. Wenn der Zug einfährt, steigen wir schnell ein und suchen unsere Plätze. Während der Fahrt lese ich ein Buch, höre Musik oder schaue aus dem Fenster. Manchmal hat der Zug Verspätung, aber das ist kein großes Problem. Am Ziel angekommen, nehmen wir ein Taxi oder gehen zu Fuß zum Hotel.",
-  "Guten Tag! Mein Vorname ist Ahmed und mein Familienname ist Alami. Wie ist Ihr Name? Das Alter von dem Kind ist fünf Jahre. Die Anrede ist „Herr“ oder „Frau“. Mein Geburtsjahr ist 1995 und mein Geburtsort ist Safi. Ich lerne eine neue Sprache. Ich habe meinen Ausweis in der Tasche. Hast du deinen Pass dabei? Bitte zeigen Sie Ihre Papiere. Ich bin in Marokko geboren. Sie wollen im Sommer heiraten. Ich heiße Karim. Wie ist deine Adresse? Die Postleitzahl von Berlin ist 10115. Die Vorwahl von Deutschland ist 0049. Die Frau kauft Brot. Guten Tag, Herr Müller! Ich brauche eine Information. Hier fehlt noch Ihre Unterschrift. Mein Familienstand ist ledig.",
-  "Wir wohnen in einer kleinen Wohnung. Meine Familie ist sehr groß. Mein Vater arbeitet in einer Firma. Meine Mutter kocht gut. Meine Eltern wohnen in Rabat. Mein Bruder spielt Fußball. Meine Schwester lernt Deutsch. Ich habe zwei Geschwister. Meine Großmutter ist sehr nett. Mein Großvater liest die Zeitung. Wir besuchen heute die Großeltern. Meine Oma macht guten Kuchen. Mein Opa geht in den Park. Ihr Sohn geht in die Schule. Unsere Tochter ist drei Jahre alt. Der Junge spielt im Garten. Das Kind schläft im Bett. Das Baby trinkt Milch. Das ist mein Freund Ali. Ich esse gern Salat. Kinder mögen Pommes frites.",
-  "Mein Nachbar trinkt ein Bier. Ich trinke morgens Kaffee. Die Milch ist im Kühlschrank. Ich möchte ein Glas Saft. In Marokko trinken wir viel Tee. Ich trinke viel Wasser. Er trinkt ein Glas Wein. Was ist dein Lieblingsgetränk? Das Essen schmeckt sehr gut. Wir grillen am Wochenende im Garten. Ich esse jeden Tag einen Apfel. Die Banane ist gelb und süß. Ich kaufe ein Kilo Birnen. Wir essen Fleisch mit Kartoffeln. Die Tomate ist rot. Gemüse ist sehr gesund. Ich kaufe frisches Obst auf dem Markt. Ich habe großen Hunger. Wir essen um ein Uhr zu Mittag. Wir treffen uns im Café.",
-  "Das Restaurant ist heute geöffnet. Das Lokal ist in der Nähe. Ich habe Durst und trinke Wasser. Das Frühstück ist um acht Uhr. Guten Appetit! Bitte bringen Sie die Speisekarte. Möchtest du etwas trinken? Wir frühstücken zusammen. Der Kuchen schmeckt lecker. Ich kaufe Brot beim Bäcker. Zum Frühstück esse ich ein Brötchen. Die Butter ist auf dem Tisch. Ich esse ein Ei zum Frühstück. Er isst kein Fleisch. Wir essen am Freitag Fisch. Das Hähnchen mit Reis ist lecker. Sie backt einen Kuchen. Wir kochen heute Reis. Er isst ein Brot mit Schinken. Die Suppe braucht ein bisschen Salz. Wir brauchen Öl zum Kochen.",
-  "Ich kaufe Lebensmittel im Supermarkt. Das Apartment ist sehr modern. Unsere Wohnung hat drei Zimmer. Das Haus hat einen Garten. Wir nehmen den Aufzug in den dritten Stock. Die Wohnung hat einen schönen Balkon. Dieser Raum ist sehr hell. Mein Zimmer ist nicht groß. Die Küche ist sauber. Das Bad hat eine Dusche. Die Dusche ist warm. Wo ist bitte die Toilette? Ich wohne im zweiten Stock. Die Miete ist 500 Euro. Wir möchten eine Wohnung mieten. Herr Weber vermietet ein Zimmer. Unser Vermieter ist freundlich. Am Montag fängt die Arbeit an. Am Dienstag habe ich Deutschkurs. Am Mittwoch gehen wir einkaufen.",
-  "Am Donnerstag besuche ich meinen Freund. Am Freitag habe ich frei. Am Samstag schlafe ich lange. Am Sonntag bleiben wir zu Hause. Die Woche hat sieben Tage. Montag ist ein Wochentag. Schönes Wochenende! Ein Monat hat dreißig Tage. Im Januar ist es sehr kalt. Der Februar ist ein kurzer Monat. Im März beginnt der Frühling. Im April regnet es oft. Im Mai scheint oft die Sonne. Im Juni haben wir Urlaub. Der Juli ist sehr warm. Im August fahren wir ans Meer. Im September beginnt die Schule. Im Oktober ist es windig. Im November wird es kalt. Im Dezember ist der Winter da.",
-  "Das Jahr hat vier Jahreszeiten. Im Frühling blühen die Blumen. Im Frühjahr ist das Wetter schön. Im Sommer ist es heiß. Im Herbst fallen die Blätter. Im Winter schneit es in Deutschland. Ein Jahr hat zwölf Monate. Wie spät ist es? Es ist acht Uhr. Ich warte auf den Bus. Eine Minute hat sechzig Sekunden. Ich komme in fünf Minuten. Der Kurs dauert zwei Stunden. Einen Moment bitte! Wir lernen die Tageszeiten auf Deutsch. Am Morgen trinke ich Tee. Am Vormittag bin ich in der Schule. Am Nachmittag mache ich Sport. Am Abend sehe ich fern. Gute Nacht und schlaf gut!",
-  "Ich habe heute keine Zeit. Der Film dauert zwei Stunden. Welches Datum haben wir heute? Casablanca ist eine große Stadt. Meine Großeltern wohnen in einem Dorf. Ich gehe zur Bank und hole Geld. Am Samstag gehen sie in die Disco. Das Kind geht in den Kindergarten. Wir gehen heute Abend ins Kino. Das Hotel liegt im Zentrum. Den Schlüssel bekommen Sie an der Rezeption. Die Praxis von Dr. Meyer ist geöffnet. Im Sommer gehen wir ins Schwimmbad. Auf dem Platz sind viele Leute. Die Bäckerei ist um die Ecke. Das ist eine bekannte Sehenswürdigkeit. Das ist ein schöner Ort. Ich kaufe Brötchen in der Bäckerei.",
-  "Ich möchte die ganze Welt sehen. Er hat eine neue Stelle gefunden. Wir buchen den Flug im Reisebüro. In welcher Straße wohnst du? Unsere Klasse hat fünfzehn Schüler. Wir machen einen Ausflug ans Meer. In meiner Freizeit lese ich gern. Mein Bruder spielt gern Fußball. Mein Hobby ist Musik hören. Sport ist gesund. Er ist in einem Sportverein. Sie tanzt sehr gut. Ich schwimme gern im Meer. Die Kinder spielen im Park. Wir wandern gern in den Bergen. Wir besichtigen heute die Stadt. Ich habe einen Anruf bekommen. Ich schreibe einen Brief an meine Mutter. Ich schicke dir eine E-Mail.",
-  "Mein Vater liest die Zeitung. Der Film ist sehr interessant. Hören Sie die Ansage am Bahnhof. Ich lese die Anzeige in der Zeitung. Das ist eine wichtige Durchsage. Hier ist ein Prospekt von der Stadt. Das Foto ist sehr schön. Wir haben ein langes Gespräch. Ich suche die Information im Internet. Der Absender steht oben auf dem Brief. Wer ist der Empfänger von dem Paket? Kannst du mir das Foto schicken? Ich telefoniere mit meinem Bruder. Abends sehe ich gern fern. Die Nummer ist leider besetzt. Bitte hier anklicken. Ich spreche Arabisch und ein bisschen Deutsch. Was hast du gesagt?",
-  "Ich bekomme morgen ein Paket. Der Lehrer erklärt das Wort. Das Geschäft öffnet um neun Uhr. Der Laden ist sehr klein. Der Preis ist sehr gut. Das Fleisch ist heute im Angebot. Ich habe kein Geld dabei. Kann ich mit Kreditkarte bezahlen? Die Rechnung, bitte! Bitte zahlen Sie an der Kasse. Ich kaufe eine Zeitung am Kiosk. Der Kunde kauft ein Buch. Der Verkäufer ist sehr freundlich. Ich kaufe eine neue Jacke. Er verkauft sein altes Auto. Wie viel kostet das Brot? Wir gehen am Samstag einkaufen. Ich möchte bar bezahlen. Wir bestellen eine Pizza. Zahlen, bitte! Ich überweise die Miete per Bank.",
-  "Ich habe ein Konto bei der Bank. Ich freue mich auf den Urlaub. Ich liebe meine Familie. Sei nicht böse auf mich! Wir sind sehr glücklich zusammen. Ich glaube, er kommt heute nicht. Ich möchte einen Tee trinken. Ich mag Schokolade. Wir wollen nach Deutschland fahren. Kennst du diesen Mann? Die Wohnung gefällt mir gut. Das Auto ist schwarz. Die Wand ist weiß. Der Himmel ist heute grau. Der Tisch ist braun. Das Meer ist blau. Die Blume ist rot. Die Sonne ist gelb. Der Baum ist grün. Welche Farbe magst du? Die Orange ist orange. Sie hat ein lila Kleid.",
-  "Das Kind mag die Farbe rosa. Die Feier beginnt um acht Uhr. Unser Gast kommt aus Berlin. Danke für das schöne Geschenk! Herzlichen Glückwunsch zum Geburtstag! Die Hochzeit ist im August. Wir machen eine Party. Danke für die Einladung! Ich lade dich zum Essen ein. Wir feiern heute meinen Geburtstag. Ich gratuliere dir herzlich. Wann hast du Geburtstag? Wir sitzen im Garten. Im Norden ist es oft kalt. Im Süden scheint viel die Sonne. Die Sonne geht im Osten auf. Die Sonne geht im Westen unter. Vor dem Haus steht ein Baum. Die Blume riecht gut. Ich wohne nah am Meer.",
-  "Wir fahren an den See. Die Sonne scheint heute. Ich mag den Regen nicht. Wie ist das Wetter heute? Der Wind ist heute stark. Es regnet heute den ganzen Tag. Die Sonne scheint warm. Es sind heute zwanzig Grad. Mein Auto ist neu. Ich fahre mit dem Fahrrad zur Arbeit. Der Bus kommt um zehn Uhr. Die Haltestelle ist da vorne. Wir nehmen ein Taxi zum Bahnhof. Wo ist der Bahnhof? Der Zug fährt von Gleis drei ab. Ich fahre oft mit der Bahn. Die S-Bahn fährt schnell. In der Stadt gibt es eine Straßenbahn. Der Zug hat fünf Minuten Verspätung.",
-  "Auf der Autobahn darf man schnell fahren. Das Flugzeug fliegt nach München. Der Flughafen ist groß. Der LKW fährt langsam. Ich fahre gern Rad. Wir fliegen im Sommer nach Spanien. Ich fahre mit dem Zug. Bitte schnell einsteigen! Ich muss hier aussteigen. Wann kommt der Zug an? Ich habe ein Ticket gekauft. Ich reise sehr gern. Die Polizei hilft den Menschen. Die Arbeit macht mir Spaß. Was sind Sie von Beruf? Er sucht einen neuen Job. Mein Arbeitsplatz ist im Büro. Ich arbeite bei einer großen Firma. Ich muss zum Arzt gehen. Der Beamte arbeitet im Rathaus. Mein Chef ist sehr nett.",
-  "Guten Tag, Herr Doktor! Mein Kollege heißt Thomas. Meine Mutter ist Hausfrau. Mein Onkel ist Hausmann. Der Lehrer erklärt die Grammatik. Der Reiseführer zeigt uns die Stadt. Ich arbeite von acht bis vier Uhr. Der Fahrer fährt vorsichtig. Er ist seit einem Monat arbeitslos. Sie verdient gut in ihrem Job. Ich brauche eine Briefmarke für den Brief. Mein Handy ist kaputt. Das Telefon klingelt. Ich arbeite am Computer. Der Drucker hat kein Papier mehr. Das Bild hängt an der Wand. Ich schreibe mit einem Bleistift. Hast du einen Kugelschreiber? Ich brauche ein Blatt Papier. Mein Gepäck ist sehr schwer.",
-  "Ich habe einen Plan von der Stadt. Bitte mach das Licht an. Das Bett ist sehr bequem. Die Butter ist im Kühlschrank. Eine Flasche Wasser, bitte. Das Essen steht auf dem Herd. Ich finde meinen Schlüssel nicht. Die Kleidung ist im Schrank. Wir sitzen auf dem Sofa. Das Buch liegt auf dem Tisch. Ich trinke ein Glas Milch. Wo kann ich eine Fahrkarte kaufen? Der Hund spielt im Garten. Die Katze schläft auf dem Sofa. Das Pferd läuft schnell. Die Kuh gibt Milch. Das Schwein lebt auf dem Bauernhof. Das Schaf ist weiß. Der Vogel singt im Baum. Der Fisch schwimmt im Wasser.",
-  "Die Maus ist sehr klein. Der Löwe ist ein großes Tier. Der Esel trägt das Gepäck. Ich komme aus Marokko. Woher kommst du? Er wohnt in Berlin. Sie lernt Deutsch. Es ist heute kalt. Wir gehen ins Kino. Was macht ihr heute? Wie heißen Sie? Der Mann ist mein Lehrer. Die Tasche ist blau. Das Buch ist neu. Das ist ein Apfel. Ich habe kein Auto. Dieses Buch ist gut. Das ist mein Handy. Ist das dein Stift? Das ist ihr Kind. Unser Haus ist groß. Euer Garten ist schön. Kannst du mich hören? Ich besuche dich morgen.",
-  "Ich kenne ihn gut. Er hilft uns bei der Arbeit. Gib mir bitte das Salz. Wie geht es dir? Das Buch gehört ihm. Ich danke ihnen sehr. Alle Schüler sind heute da. Wer ist diese Frau? Was machst du? Ab morgen habe ich Urlaub. Das Bild hängt an der Wand. Die Tasse steht auf dem Tisch. Ich komme aus Safi. Ich wohne bei meinen Eltern. Der Kurs geht bis zwölf Uhr. Wir gehen durch den Park. Das Geschenk ist für dich. Wir spielen gegen eine gute Mannschaft. Ich wohne in einer Wohnung. Ich fahre mit dem Bus. Nach dem Kurs gehe ich nach Hause.",
-  "Ich trinke Kaffee ohne Zucker. Ich lerne seit zwei Monaten Deutsch. Die Lampe hängt über dem Tisch. Der Film beginnt um acht Uhr. Die Katze liegt unter dem Bett. Das ist ein Buch von meinem Bruder. Der Bus hält vor dem Haus. Ich gehe zu meinem Freund. Der Stuhl steht zwischen Tisch und Schrank. Das Zimmer ist sehr hell. Im Winter wird es früh dunkel. Das Essen schmeckt gut. Das Wetter ist heute schlecht. Die Straße ist sehr ruhig. Ich habe ein neues Handy. Das T-Shirt ist sehr billig. Der Preis ist günstig. Das Hotel ist zu teuer. Der Film ist sehr lustig.",
-  "Das Wetter ist wunderbar! Der Kaffee ist ohne Zucker bitter. Der Kuchen ist lecker. Die Straße ist sehr breit. Der Weg ist schmal. Alles ist klar! Das ist ganz normal. Meine Schwester ist noch jung. Wie alt bist du? Mein Bruder ist noch ledig. Meine Tante ist verheiratet. Kreuzen Sie „männlich“ oder „weiblich“ an. Die Katze ist weiblich. Das Zimmer ist klein. Mein Vater ist groß. Der Film ist sehr kurz. Die Straße ist lang. Die Antwort ist leider falsch. Ja, das ist richtig! Der Zug fährt schnell. Bitte sprechen Sie langsam! Die Musik ist zu laut.",
-  "Bitte seid leise! Die Übung ist leicht. Ich bin sehr erleichtert. Der Koffer ist sehr schwer. Der Supermarkt ist bis acht Uhr geöffnet. Am Sonntag sind die Geschäfte geschlossen. Die Tür geht automatisch auf. Ich zahle bar. Ich habe es heute eilig. Das Essen ist fertig! Die Stadt ist mir noch fremd. Herzlichen Dank! Mein Fahrrad ist kaputt. Ist das heute möglich? Nächste Woche fahren wir nach Rabat. Es ist schon spät. Der Bahnhof ist nicht weit. Deutsch lernen ist wichtig. Sein Opa ist vor zwei Jahren gestorben. Die Blume ist tot. Er hat Angst vor dem Tod.",
-  "Das ist mein bester Freund. Ist dieser Platz noch frei? Das ist ganz einfach. Ich komme gleich! Ich bin heute sehr müde. Der Baum ist sehr hoch. Ich habe nur wenig Zeit. Wir machen ein kulturelles Programm. Mein Pass ist noch gültig. Rauchen ist hier verboten. Ich bin glücklich. Was machst du heute Abend? Darf ich etwas fragen? Bitte antworten Sie auf die Frage. Ich kümmere mich um das Essen. Kannst du schwimmen? Ich finde den Schlüssel nicht. Stell die Flasche auf den Tisch. Ich suche meine Brille. Es wird heute kalt. Der Unterricht fängt um neun Uhr an.",
-  "Der Film endet um zehn Uhr. Darf ich dein Handy benutzen? Woher kommen Sie? Bitte hier unterschreiben. Wir leben in Marokko. Ich sehe dich morgen. Ich höre gern Musik. Kannst du mir helfen? Ich brauche ein neues Heft. Ich muss heute arbeiten. Ich muss das Formular abgeben. Ich hole Brot beim Bäcker. Ich dusche mich jeden Morgen. Das Kind badet gern. Ich wasche mir die Hände. Am Sonntag besuchen wir Oma. Mach bitte das Licht an! Ich schlafe acht Stunden. Meine Mutter kocht Suppe. Ich stehe um sieben Uhr auf. Er steht vor der Tür.",
-  "Wir gehen in den Park. Er läuft jeden Tag im Park. Ich mache den Fernseher an. Mach bitte das Licht aus! Das Essen riecht gut. Das Buch liegt auf dem Sofa. Wir sitzen in der Küche. Der Eintritt kostet fünf Euro. Von hier hat man einen schönen Blick. Das ist ein Teil von der Aufgabe. Das Ticket kaufst du am Automat. Bitte füllen Sie das Formular aus. Jeder macht mal einen Fehler. Das Leben ist schön. Mach kein Feuer im Wald! Die Reparatur ist teuer. Ich habe einen Termin beim Arzt. Zum Schluss singen wir ein Lied. Im Sommer habe ich Urlaub.",
-  "Rauchen ist ungesund. Gute Reise! Am Anfang ist Deutsch nicht leicht. Die Ankunft ist um zwölf Uhr. Ich habe keinen Anschluss mehr. Wo ist der Ausgang? Fragen Sie bitte an der Auskunft. Gib mir ein Beispiel, bitte. Das Ende von dem Film ist schön. Das Ergebnis ist sehr gut. Die Führung durch das Museum dauert eine Stunde. Das Gewicht von dem Koffer ist zwanzig Kilo. Viel Glück bei der Prüfung! Wir lernen in einer Gruppe. Welche Größe haben Sie? Ich schreibe eine Karte aus dem Urlaub. Ich kenne dieses Lied. Die Maschine ist neu. Der Tisch steht in der Mitte.",
-  "In meinem Zimmer ist Ordnung. Kein Problem! Ich verstehe dieses Wort nicht. Er raucht eine Zigarette. Wir müssen durch den Zoll gehen. Er ist ein netter Mensch. Früher habe ich in einem Dorf gewohnt. Bis später! Wann kommst du nach Hause? Zuerst esse ich, dann lerne ich. Bis bald! Ich koche gerade. Ich muss jetzt gehen. Zurzeit habe ich viel Arbeit. Ich komme sofort! Gestern war ich im Kino. Heute ist Montag. Morgen gehen wir schwimmen. Er ist immer pünktlich. Ich trinke oft Tee. Er kommt nie zu spät. Wir warten schon lange.",
-  "Warum lernst du Deutsch? Wie geht es dir? Wie viel kostet das? Also, bis morgen! Der Kurs dauert circa zwei Stunden. Ich habe leider keine Zeit. Ich trinke lieber Tee als Kaffee. Ich habe nur fünf Euro. Vielleicht komme ich morgen mit. Bitte lesen Sie weiter. Wann kommst du zurück? Wir lernen zusammen Deutsch. Ich wohne allein. Vielen Dank! Ich spiele gern Fußball. Ich möchte mehr Wasser. Meist gehe ich um elf Uhr ins Bett. Das ist sehr gut. Ich komme auch mit. Es ist so kalt heute! Wo wohnst du? Wohin gehst du? Woher kommst du?",
-  "Dein Buch liegt da. Die Bank ist gleich daneben. Mein Freund wohnt dort. Ich fahre morgen dorthin. Die Kinder spielen draußen. Gehen Sie bitte geradeaus. Hier ist mein Platz. Das Bad ist hinten. Die Post ist links. Die Bäckerei ist rechts. Mein Zimmer ist oben. Die Küche ist unten. Viele Grüße an deine Familie! Bitte schreiben Sie Ihre persönlichen Informationen. Ich verbringe Zeit mit Familie und Freunde. Wir kaufen Essen und Getränke für die Party. Das Essen ist fertig. Wir brauchen alle Zutaten für den Kuchen. Das Thema heute ist Körper und Gesundheit.",
-  "Ich bin gern in meinem Heim. Schule und Bildung sind wichtig. Nächste Woche habe ich frei. Wir lernen die Monate und Jahreszeiten. Hast du kurz Zeit? Wir besuchen viele Orte in Marokko. Was sind deine Hobbys und Unterhaltung? Wie ist deine Nummer? Kommunikation und Medien sind heute wichtig. Das war ein guter Kauf. Wir sprechen über Gedanken und Gefühle. Kinder malen gern mit vielen Farben. Es gibt viele Anlässe und Feiern im Jahr. Ich liebe Natur und Wetter im Frühling. Fahrzeuge und Transport gibt es in jeder Stadt. Wir sprechen im Kurs über Jobs und Berufe.",
-  "Im Büro gibt es viele Objekte und Geräte. Was ist Ihre Nationalität? Kinder mögen Tiere. Wir üben Pronomen und Determinatoren. Präpositionen sind manchmal schwer. Gut und schlecht sind Adjektive der Qualität. Groß und klein sind gegenteilige Adjektive. Wir lernen gebräuchliche Adjektive. Im Deutschkurs üben wir gemeinsame Verben. Wir sprechen über Alltag und Alltagshandlungen. Das sind wichtige Substantive für A1. Ich lerne jeden Tag gebräuchliche Substantive. Heute und morgen sind Adverbien der Zeit. Ich lerne gebräuchliche Adverbien. Hier und dort sind Adverbien des Ortes.",
-  "Am Montagmorgen stehe ich früh auf, trinke eine Tasse Kaffee und gehe in die Küche. Meine Mutter macht Frühstück mit Brot, Butter, Käse und Ei. Danach nehme ich meinen Rucksack, meinen Ausweis und meinen Pass und fahre mit dem Bus zur Schule. Unser Lehrer erklärt neue Wörter, und wir schreiben in unsere Hefte. Am Nachmittag besuche ich meinen Freund Ali. Wir spielen Fußball im Park, kaufen ein Eis und sprechen über unsere Hobbys. Am Abend rufe ich meine Großeltern an, esse eine warme Suppe und gehe müde ins Bett.",
-  "Im Sommer fahren wir mit der ganzen Familie ans Meer. Mein Vater bucht das Hotel im Reisebüro, und meine Mutter packt die Koffer. Wir nehmen Kleidung, Badeanzüge, Sonnenbrillen und Bücher mit. Die Fahrt mit dem Auto dauert lange, aber wir hören Musik und singen zusammen. In der Stadt gibt es einen großen Markt, wo wir frisches Obst, Tomaten, Kartoffeln und Fisch kaufen. Am Strand schwimmen die Kinder im blauen Wasser, während meine Großmutter im Schatten sitzt und die Zeitung liest. Abends grillen wir im Garten und feiern den Urlaub.",
-  "Heute ist mein Geburtstag, und viele Freunde kommen zu unserer Party. Meine Schwester backt einen großen Schokoladenkuchen, und mein Bruder kauft Getränke, Saft und Wasser im Supermarkt. An der Tür begrüßen wir unsere Gäste mit einem Lächeln. Alle bringen schöne Geschenke und Blumen mit. Wir sitzen am Tisch, essen zusammen und hören Musik. Mein Nachbar gratuliert mir herzlich und erzählt lustige Geschichten. Später machen wir Fotos und tanzen im Wohnzimmer. Es ist ein wunderbarer Tag, und ich bin sehr glücklich mit meiner Familie und meinen Freunden.",
-  "Unsere neue Wohnung liegt im dritten Stock eines modernen Hauses. Sie hat drei Zimmer, einen Balkon und eine helle Küche. Im Wohnzimmer stehen ein bequemes Sofa, ein Tisch und ein Fernseher. Mein Zimmer ist klein, aber ruhig, und mein Schreibtisch steht direkt am Fenster. Im Bad gibt es eine warme Dusche und einen Spiegel. Die Miete ist nicht zu hoch, und unser Vermieter ist sehr freundlich. Am Wochenende putzen wir zusammen, kaufen Lebensmittel ein und laden unsere Nachbarn zum Kaffee ein.",
-  "Beim Einkaufen im Zentrum gehen wir zuerst in die Bäckerei und kaufen Brötchen und Brot. Danach besuchen wir den Metzger und den Supermarkt. Auf der Liste stehen Milch, Reis, Öl, Salz, Gemüse und Äpfel. An der Kasse fragt die Verkäuferin, ob wir bar oder mit Kreditkarte bezahlen möchten. Ich gebe ihr das Geld, nehme die Tasche und prüfe die Rechnung. Draußen regnet es ein bisschen, deshalb öffnen wir den Schirm und gehen schnell zur Bushaltestelle. Zu Hause räumen wir alles in den Kühlschrank und die Schränke.",
-  "In der Deutschklasse lernen wir jeden Tag neue Themen. Heute sprechen wir über Berufe, Reisen und das Wetter. Mein Kollege Thomas arbeitet als Techniker, und seine Frau ist Krankenschwester im Krankenhaus. Ich möchte später in einer großen Firma arbeiten und gut verdienen. Der Lehrer schreibt wichtige Sätze an die Tafel und erklärt die Grammatik. Danach machen wir eine Partnerübung und stellen uns Fragen über Familie, Heimat und Hobbys. Am Ende des Kurses bekommen wir Hausaufgaben und eine kurze E-Mail mit Informationen für die nächste Woche.",
-  "Das Wetter in Deutschland wechselt oft zwischen Sonne, Regen und Wind. Im Frühling blühen die Blumen im Park, und die Temperaturen steigen langsam. Im Sommer ist es manchmal sehr heiß, und viele Menschen gehen ins Schwimmbad oder an den See. Im Herbst fallen die bunten Blätter von den Bäumen, und es wird früh dunkel. Im Winter schneit es oft, und wir tragen warme Jacken, Mützen und Schals. Trotzdem reise ich gern in verschiedene Städte, weil ich neue Orte und Menschen kennenlernen möchte.",
-  "Am Sonntag besuchen wir meine Großeltern in einem kleinen Dorf. Mein Opa wartet schon vor dem Haus und zeigt uns seinen Garten. Dort wachsen Äpfel, Birnen und viele bunte Blumen. Meine Oma macht frischen Tee und einen leckeren Kuchen mit Obst. Wir sitzen auf der Terrasse, trinken zusammen und erzählen von der Arbeit und der Schule. Nach dem Essen machen wir einen Spaziergang durch den Wald und sehen Vögel und Eichhörnchen. Am Abend verabschieden wir uns herzlich und fahren mit dem Zug zurück in die Stadt.",
-  "Reisen mit dem Zug ist meistens bequem und praktisch. Zuerst kaufen wir die Tickets am Automaten oder im Internet und prüfen den Fahrplan. Auf dem Bahnsteig warten viele Reisende mit Koffern und Taschen. Wenn der Zug einfährt, steigen wir schnell ein und suchen unsere Plätze. Während der Fahrt lese ich ein Buch, höre Musik oder schaue aus dem Fenster. Manchmal hat der Zug Verspätung, aber das ist kein großes Problem. Am Ziel angekommen, nehmen wir ein Taxi oder gehen zu Fuß zum Hotel.",
-  "Am Wochenende machen wir einen Ausflug in die Berge. Das Wetter ist klar, und die Sonne scheint warm. Wir packen Wasser, Brot, Obst und eine Decke in den Rucksack. Auf dem Weg sehen wir Kühe, Schafe und hohe Bäume. Mein Bruder macht viele Fotos, und meine Schwester singt ein Lied. Oben angekommen, haben wir einen tollen Blick über das Tal. Nach einer kurzen Pause gehen wir langsam zurück zum Parkplatz und fahren müde nach Hause.",
-  "In der Stadt gibt es viele Geschäfte, Cafés und Restaurants. Am Samstag treffe ich meine Freundin im Café neben dem Bahnhof. Wir bestellen Tee und Kuchen und sprechen über unsere Pläne für den Urlaub. Danach gehen wir in ein kleines Geschäft und schauen nach Jacken und Schuhen. Der Verkäufer ist sehr nett und hilft uns. Zum Schluss kaufen wir ein Geschenk für unsere Mutter und fahren mit der Straßenbahn zurück.",
-  "Mein Arbeitsalltag beginnt um acht Uhr im Büro. Zuerst lese ich meine E-Mails, beantworte Anrufe und plane den Tag. Mein Chef ist freundlich, und meine Kollegen helfen mir oft bei schwierigen Aufgaben. Um zwölf Uhr machen wir eine Pause und essen zusammen in der Kantine. Am Nachmittag arbeite ich am Computer und drucke wichtige Dokumente aus. Um sechzehn Uhr schließe ich den Laptop, verabschiede mich und fahre mit dem Fahrrad nach Hause.",
-  "Im Winter ist es draußen oft kalt und dunkel. Zu Hause machen wir die Heizung an und trinken heißen Tee. Meine Mutter backt Plätzchen, und mein Vater liest ein Buch auf dem Sofa. Die Kinder spielen mit ihren Spielsachen auf dem Teppich. An Weihnachten kommt die ganze Familie zusammen, wir essen gut und singen Lieder. Am Silvesterabend feiern wir mit Freunden und wünschen uns ein gutes neues Jahr.",
-  "Sport ist wichtig für die Gesundheit. Jeden Dienstag und Donnerstag gehe ich ins Schwimmbad oder ins Fitnessstudio. Mein Freund spielt lieber Fußball im Verein, und meine Schwester läuft gern im Park. Nach dem Training duschen wir, trinken viel Wasser und fühlen uns fit. Am Wochenende machen wir manchmal eine Fahrradtour am Fluss entlang. So bleiben wir aktiv und haben gute Laune.",
-  "Wenn ich krank bin, gehe ich zum Arzt. Letzte Woche hatte ich Schnupfen, Husten und Kopfschmerzen. Der Arzt hat mich untersucht und mir ein Rezept für die Apotheke gegeben. Ich habe warmen Tee getrunken, viel geschlafen und Medikamente genommen. Nach drei Tagen ging es mir schon viel besser. Jetzt passe ich wieder gut auf und trage im Wind eine warme Jacke.",
-  "Unsere Nachbarn sind sehr nett und hilfsbereit. Wenn wir im Urlaub sind, gießen sie unsere Blumen und holen die Post ab. Manchmal trinken wir zusammen Kaffee auf dem Balkon. Ihre Kinder spielen oft mit unserem Hund im Garten. Im Sommer machen wir zusammen ein Grillfest. Es ist schön, gute Nachbarn zu haben.",
-  "In der Bibliothek ist es immer ruhig. Viele Studenten lernen dort, lesen Bücher oder arbeiten am Laptop. Ich leihe mir ein Wörterbuch aus und suche Informationen für mein Referat. Wenn ich Fragen habe, hilft mir die Mitarbeiterin freundlich. Am Nachmittag gehe ich nach Hause und schreibe den Text fertig.",
-  "Beim Kochen probiere ich gern neue Rezepte aus. Heute mache ich Suppe mit Kartoffeln, Karotten, Zwiebeln und Petersilie. Zuerst schneide ich das Gemüse klein und brate es mit etwas Öl an. Dann gebe ich Wasser und Salz dazu und lasse alles kochen. Zum Schluss schmeckt es wunderbar, und meine Familie ist zufrieden.",
-  "Am Flughafen ist immer viel los. Wir kommen zwei Stunden vor dem Abflug an, geben unser Gepäck ab und bekommen die Bordkarten. Danach gehen wir zur Sicherheitskontrolle und warten am Gate. Im Flugzeug lese ich ein Magazin und trinke Saft. Nach der Landung holen wir die Koffer und fahren ins Zentrum.",
-  "Mein Bruder möchte ein neues Auto kaufen. Er sucht im Internet nach Angeboten und vergleicht die Preise. Ein Neuwagen ist zu teuer, deshalb schaut er nach einem Gebrauchtwagen. Am Samstag fahren wir zusammen ins Autohaus und machen eine Probefahrt. Der Wagen fährt gut und hat wenig Kilometer.",
-  "Im Herbst ist die Natur besonders bunt. Wir machen einen Spaziergang im Wald und sammeln Kastanien und Blätter. Der Wind weht kühl, aber die Sonne scheint zwischendurch. Zu Hause trinken wir Kakao und essen ein Stück Kuchen. Es ist eine ruhige und schöne Jahreszeit.",
-  "Auf dem Wochenmarkt gibt es frische Lebensmittel aus der Region. Wir kaufen Erdbeeren, Trauben, Gurken, Eier und Käse. Die Verkäufer sind freundlich und geben oft Tipps zum Kochen. Danach gehen wir in ein kleines Café und frühstücken zusammen.",
-  "Mein Handy ist gestern heruntergefallen, und das Display ist kaputt. Heute gehe ich in ein Geschäft und frage nach einer Reparatur. Der Techniker sagt, dass es zwei Tage dauert. Solange benutze ich mein altes Telefon für Anrufe und Nachrichten.",
-  "Am Freitagabend gehen wir ins Kino. Wir kaufen Tickets und Popcorn und suchen unsere Plätze. Der Film ist lustig und spannend, und wir lachen viel. Nach dem Kino trinken wir noch etwas in der Nähe und fahren mit dem Bus nach Hause.",
-  "Mein Zimmer muss ich regelmäßig aufräumen. Ich lege die Bücher ins Regal, hänge die Jacken in den Schrank und sauge den Teppich. Danach öffne ich das Fenster, damit frische Luft reinkommt. Ein sauberes Zimmer hilft mir beim Lernen.",
-  "Im Deutschkurs üben wir Dialoge für den Alltag. Wir spielen Situationen im Restaurant, im Hotel und am Bahnhof. So lernen wir, höflich zu fragen, Preise zu verstehen und Hilfe zu bitten. Das macht Spaß und gibt Sicherheit.",
-  "Mein Opa erzählt gern Geschichten von früher. Er hat in vielen Städten gelebt und gearbeitet. Wir hören ihm aufmerksam zu und stellen Fragen. Aus seinen Erfahrungen können wir viel lernen.",
-  "Am Wochenende planen wir eine kleine Feier für unsere Freunde. Wir schreiben Einladungen, kaufen Getränke und richten das Wohnzimmer ein. Alle freuen sich schon auf den Abend mit Musik, Essen und guten Gesprächen.",
-  "Vielen Dank für das Lesen dieser Texte! Ich wünsche Ihnen viel Erfolg beim Deutschlernen. Bleiben Sie gesund, üben Sie jeden Tag ein bisschen und bis zum nächsten Mal!"
+  {
+    title: "Mein erster Tag im Sprachkurs",
+    text: "Heute ist ein besonderer Tag, denn mein neuer Deutschkurs beginnt endlich im Zentrum der Stadt. Am Morgen stehe ich früh auf, dusche schnell und frühstücke zusammen mit meiner Familie in der Küche. Es gibt frisches Brot, Butter, Käse und einen warmen Tee. Danach packe ich meinen Ausweis, meinen Pass, ein Heft und einen Kugelschreiber in die Tasche und gehe zur Bushaltestelle. Im Kursraum sind fünfzehn Schüler aus verschiedenen Ländern. Unser Lehrer ist sehr nett und stellt sich zuerst mit seinem Vornamen und Familiennamen vor. Danach sagen alle ihren Namen, ihr Alter, ihren Geburtsort und ihre Adresse. Ich fühle mich ein wenig nervös, aber die Atmosphäre ist freundlich und ruhig. Wir lernen die ersten wichtigen Wörter und schreiben sie langsam in unsere Hefte. Am Ende der Stunde machen wir eine kurze Pause und trinken Kaffee im kleinen Café neben der Schule."
+  },
+  {
+    title: "Ein Wochenende mit der Familie",
+    text: "Am Samstag besuchen wir meine Großeltern in einem ruhigen Dorf nicht weit von der Stadt. Meine Eltern, mein Bruder, meine Schwester und ich fahren zusammen mit dem Auto dorthin. Schon vor dem Haus wartet mein Großvater mit unserem großen Hund im Garten. Meine Großmutter hat bereits einen leckeren Kuchen gebacken und kocht frischen Kaffee für alle. Wir sitzen zusammen auf dem Balkon, essen den Kuchen und sprechen über die Schule und die Arbeit. Mein kleiner Bruder spielt mit dem Ball im Garten, während meine Schwester meiner Oma in der Küche hilft. Zum Mittagessen gibt es Hähnchen mit Reis, Kartoffeln und einem grünen Salat. Nach dem Essen machen wir einen langen Spaziergang durch den Park und sehen viele bunte Blumen. Am Abend verabschieden wir uns herzlich von Oma und Opa und fahren müde, aber sehr glücklich zurück nach Hause."
+  },
+  {
+    title: "Einkaufen auf dem Markt und im Supermarkt",
+    text: "Jeden Samstagmorgen gehe ich mit meiner Mutter einkaufen. Zuerst besuchen wir den großen Markt auf dem Platz im Zentrum. Dort kaufen wir frisches Obst und gesundes Gemüse, zum Beispiel rote Tomaten, süße Bananen, Äpfel und Birnen. Die Verkäufer sind sehr freundlich und die Preise sind oft günstig. Danach gehen wir in die Bäckerei um die Ecke und holen zwei frische Brötchen und ein Brot. Zum Schluss gehen wir noch in den Supermarkt für die anderen Lebensmittel. Wir nehmen Milch, Butter, Eier, Salz, Öl und eine Flasche Wasser aus dem Regal und legen alles in den Korb. An der Kasse fragt der Verkäufer, ob wir bar oder mit Kreditkarte bezahlen möchten. Meine Mutter bezahlt bar, nimmt die Rechnung und wir tragen die schweren Taschen zusammen nach Hause. Zu Hause räumen wir die Milch und die Butter sofort in den Kühlschrank."
+  },
+  {
+    title: "Unsere neue Wohnung",
+    text: "Vor einer Woche sind wir endlich in unsere neue Wohnung umgezogen. Sie liegt im dritten Stock eines modernen Hauses und hat einen praktischen Aufzug. Die Wohnung hat drei helle Zimmer, eine saubere Küche, ein kleines Bad mit warmer Dusche und einen schönen Balkon. Im Wohnzimmer stehen ein bequemes Sofa, ein großer Tisch und ein neuer Fernseher. Mein eigenes Zimmer ist nicht sehr groß, aber es ist ruhig und das Fenster zeigt zum Garten. Auf meinem Schreibtisch liegen meine Bücher, mein Computer und ein Blatt Papier. Die Miete ist nicht zu hoch und unser Vermieter wohnt direkt im Haus und ist sehr hilfsbereit. Am Sonntag laden wir unsere Nachbarn zum Kaffee ein und zeigen ihnen die neuen Räume. Wir fühlen uns hier schon sehr wohl und genießen das Leben in der neuen Straße."
+  },
+  {
+    title: "Das Wetter und die vier Jahreszeiten",
+    text: "Das Jahr hat zwölf Monate und vier verschiedene Jahreszeiten, und jede Zeit hat ihren eigenen Charakter. Im Frühling, besonders im März, April und Mai, blühen die Blumen und die Bäume werden wieder grün. Im Sommer ist es oft sehr warm oder heiß, und die Sonne scheint fast den ganzen Tag. Deshalb fahren viele Familien im Juli und August ans Meer oder gehen ins Schwimmbad. Im Herbst wird das Wetter windig, die Blätter fallen von den Bäumen und es regnet manchmal den ganzen Tag. Im Winter, im Dezember, Januar und Februar, ist es in Deutschland sehr kalt und es schneit oft. Dann tragen die Menschen warme Jacken, Mützen und feste Schuhe. Egal wie das Wetter ist, ein guter Tag mit Freunden und einer warmen Tasse Tee macht immer Freude."
+  },
+  {
+    title: "Ein Ausflug mit dem Zug",
+    text: "Am Freitag haben wir keinen Unterricht, deshalb machen meine Freunde und ich einen kleinen Ausflug ans Meer. Wir treffen uns um acht Uhr pünktlich am Bahnhof und kaufen unsere Fahrkarten am Automaten. Auf dem Plan steht, dass unser Zug von Gleis drei abfährt. Wir warten nur fünf Minuten, dann kommt der Zug schon an. Wir steigen schnell ein und suchen uns freie Plätze am Fenster. Während der Fahrt sprechen wir über unsere Hobbys, hören Musik und essen kleine Brötchen und Äpfel. Nach einer Stunde kommen wir in der kleinen Stadt am Meer an. Wir gehen zu Fuß zum Strand, schwimmen im blauen Wasser und machen viele schöne Fotos. Am späten Nachmittag fahren wir mit der Bahn wieder zurück und sind froh über den wunderbaren Tag."
+  },
+  {
+    title: "Berufe und Arbeit im Alltag",
+    text: "In meiner Familie arbeiten alle in ganz unterschiedlichen Berufen. Mein Vater ist Lehrer und erklärt den Schülern jeden Tag Deutsch und Englisch in der Schule. Meine Mutter arbeitet als Ärztin in einer kleinen Praxis und hilft kranken Menschen. Mein großer Bruder hat eine neue Stelle bei einer großen Firma im Büro gefunden und arbeitet dort oft am Computer. Meine Tante ist Verkäuferin in einem kleinen Geschäft im Zentrum und mein Onkel fährt als Fahrer jeden Tag einen Bus durch die Stadt. Alle sagen, dass ihre Arbeit nicht immer leicht ist, aber sie verdienen gut und haben nette Kollegen. Wenn ich mit der Schule fertig bin, möchte ich gern auch eine gute Arbeit finden, die mir jeden Tag Spaß macht."
+  },
+  {
+    title: "Ein Abend im Restaurant",
+    text: "Zum Geburtstag meines Bruders gehen wir am Samstagabend alle zusammen in ein kleines Restaurant in der Nähe. Das Lokal ist sehr schön und alle Tische sind bereits besetzt, aber wir haben zum Glück einen Platz reserviert. Der Kellner begrüßt uns freundlich und bringt sofort die Speisekarte. Mein Vater bestellt Fisch mit Kartoffeln, meine Mutter nimmt eine warme Suppe und Hähnchen mit Reis, und mein Bruder möchte eine große Pizza. Zum Trinken bestellen wir Wasser, Apfelsaft und Tee. Das Essen schmeckt wunderbar und wir lachen viel zusammen. Nach dem Essen bringt der Kellner die Rechnung, mein Vater bezahlt und wir wünschen dem Personal einen schönen Abend. Zum Schluss gehen wir noch kurz durch die beleuchtete Straße spazieren."
+  },
+  {
+    title: "Mein Alltag von Morgen bis Abend",
+    text: "Unter der Woche habe ich immer einen klaren Plan für jeden Tag. Um sieben Uhr stehe ich auf, wasche mir die Hände und das Gesicht und ziehe meine Kleidung an. Um halb acht frühstücke ich und trinke eine große Tasse Kaffee. Dann gehe ich zur Arbeit oder zum Deutschkurs, wo ich von neun bis zwölf Uhr lerne. Zu Mittag esse ich meist einen kleinen Salat oder ein Brot mit Käse. Am Nachmittag habe ich ein wenig Freizeit; oft mache ich Sport im Park, lese ein Buch oder telefoniere mit meinen Freunden. Am Abend koche ich etwas Warmes, sehe ein bisschen fern oder lerne noch neue Wörter. Gegen elf Uhr mache ich das Licht aus und gehe müde ins Bett."
+  },
+  {
+    title: "Tiere auf dem Bauernhof",
+    text: "In den Ferien besuchen wir oft den kleinen Bauernhof meines Onkels auf dem Land. Dort leben viele verschiedene Tiere, die mir alle sehr gut gefallen. Morgens wacht man schon früh auf, weil der Hahn laut kräht und die Vögel vor dem Fenster singen. Im Stall stehen drei große Kühe, die jeden Tag frische Milch geben, und zwei weiße Schafe. Draußen auf der Wiese läuft ein schnelles Pferd neben einem kleinen Esel. Im Garten spielt der freundliche Hund mit der faulen Katze, die am liebsten auf dem warmen Sofa schläft. In einem kleinen See neben dem Hof schwimmen außerdem bunte Fische. Das Leben auf dem Bauernhof ist ruhig, und es gibt immer viel zu tun und zu entdecken."
+  },
+  {
+    title: "Im Kleidergeschäft",
+    text: "Heute gehe ich in die Stadt, weil ich eine neue Hose und einen warmen Pullover brauche. Im Geschäft gibt es viele Kleider, Jacken, Hemden und Schuhe in verschiedenen Farben. Ich sehe einen blauen Pullover und frage die Verkäuferin nach meiner Größe. Sie bringt mir Größe M und zeigt mir die Kabine. Der Pullover passt gut, aber die Hose ist zu lang. Danach kaufe ich noch ein Paar schwarze Socken und eine rote Mütze. An der Kasse bezahle ich mit Karte und gehe zufrieden nach Hause."
+  },
+  {
+    title: "Mein Zimmer aufräumen",
+    text: "Am Samstagmorgen ist mein Zimmer sehr unordentlich. Auf dem Boden liegen Bücher, Hefte, Stifte und ein alter Ball. Ich öffne das Fenster und mache Musik an. Zuerst räume ich den Schreibtisch auf und lege die Hefte in das Regal. Dann stelle ich die Schuhe in den Schrank und mache das Bett. Zum Schluss sauge ich den Teppich und wische den Tisch. Jetzt ist alles sauber und hell, und ich kann in Ruhe lernen."
+  },
+  {
+    title: "Im Krankenhaus",
+    text: "Mein Freund Tobias hat heute im Sportunterricht einen Unfall gehabt und sein Bein verletzt. Wir fahren zusammen ins Krankenhaus. Im Wartezimmer sitzen schon viele Leute. Nach zwanzig Minuten ruft die Krankenschwester seinen Namen. Der Arzt untersucht das Bein und macht ein Foto. Zum Glück ist nichts gebrochen, aber Tobias muss eine Woche zu Hause bleiben. Er bekommt eine Salbe und einen Verband. Danach bringen wir ihn mit dem Taxi nach Hause."
+  },
+  {
+    title: "Ein Telefongespräch",
+    text: "Mein Handy klingelt und Anna ist am Apparat. Sie fragt, ob ich am Sonntag Zeit habe. Ich schaue in meinen Kalender und sage: „Ja, am Nachmittag bin ich frei.“ Anna möchte ins Kino gehen oder einen Kaffee trinken. Wir verabreden uns um fünfzehn Uhr vor dem Kino am Hauptplatz. Ich freue mich schon sehr, denn wir haben uns lange nicht gesehen."
+  },
+  {
+    title: "In der Bank und bei der Post",
+    text: "Am Montagmorgen habe ich viel zu tun. Zuerst gehe ich zur Bank und hole ein bisschen Geld am Automaten. Danach gehe ich zur Post. Dort kaufe ich zwei Briefmarken und schicke ein Paket an meine Schwester in Berlin. Die Schlange ist lang, aber die Mitarbeiterin arbeitet schnell. Zum Schluss gehe ich noch in die Apotheke und hole Hustensaft für meinen Vater."
+  },
+  {
+    title: "Sport im Verein",
+    text: "Seit einem Jahr spiele ich Fußball im Sportverein. Zweimal pro Woche, am Dienstag und am Donnerstag, haben wir Training. Unser Trainer ist streng, aber sehr fair. Wir laufen zuerst um den Platz, machen Gymnastik und spielen dann gegeneinander. Am Samstag haben wir oft ein Spiel gegen eine andere Mannschaft. Nach dem Spiel trinken wir zusammen Wasser und duschen. Sport macht mich fit und ich habe viele neue Freunde gefunden."
+  },
+  {
+    title: "Urlaub am Meer",
+    text: "Im August fahren wir zwei Wochen an die Ostsee. Wir wohnen in einem kleinen Hotel direkt am Strand. Jeden Morgen wachen wir auf, hören das Meer und essen Frühstück auf dem Balkon. Danach gehen wir schwimmen, lesen ein Buch oder spielen Volleyball. Am Nachmittag essen wir ein Eis und machen einen Spaziergang am Hafen. Abends essen wir Fisch in einem Restaurant. Der Urlaub ist kurz, aber sehr erholsam."
+  },
+  {
+    title: "Geburtstag feiern",
+    text: "Morgen habe ich Geburtstag und werde zwanzig Jahre alt. Heute putze ich die Wohnung und kaufe Getränke, Chips, Kuchen und Saft. Meine Mutter backt einen Schokoladenkuchen. Am Abend kommen zwölf Freunde. Sie bringen Geschenke, Blumen und Karten mit. Wir hören Musik, tanzen, lachen und machen Fotos. Um Mitternacht essen wir noch ein Stück Kuchen. Das war ein wunderbarer Abend."
+  },
+  {
+    title: "Im Büro arbeiten",
+    text: "Mein Büro liegt im vierten Stock. Ich beginne die Arbeit um halb neun. Zuerst schalte ich den Computer ein und lese meine E-Mails. Dann telefoniere ich mit Kunden und schreibe Angebote. Um zwölf Uhr mache ich eine Pause und esse in der Kantine mit meinen Kollegen. Am Nachmittag habe ich ein Meeting mit meinem Chef. Um siebzehn Uhr schließe ich das Büro und fahre mit dem Bus nach Hause."
+  },
+  {
+    title: "Ein Tag im Zoo",
+    text: "Heute besuche ich mit meinem kleinen Neffen den Zoo. Am Eingang kaufen wir zwei Karten und einen Plan. Zuerst sehen wir die Löwen und die Tiger. Danach gehen wir zu den Affen, die sehr lustig sind. Mein Neffe lacht laut, weil ein Affe eine Banane isst. Bei den Elefanten machen wir ein Foto. Zum Schluss kaufen wir Popcorn und fahren müde mit der Straßenbahn zurück."
+  },
+  {
+    title: "Die Stadtbibliothek",
+    text: "Wenn ich ruhig lernen möchte, gehe ich in die Bibliothek. Dort gibt es Bücher, Zeitungen, Wörterbücher und Computer. Ich zeige meinen Ausweis und suche einen freien Platz am Tisch. Viele Studenten sitzen dort und schreiben. Ich lese zwei Stunden Deutsch und mache Notizen. Mein Handy ist aus. Um vier Uhr gebe ich ein Buch zurück und leihe ein neues aus."
+  },
+  {
+    title: "Zu spät gekommen",
+    text: "Heute habe ich den Wecker nicht gehört. Ich wache erst um acht Uhr auf! Ich ziehe mich schnell an, trinke keinen Kaffee und laufe zur Bushaltestelle. Der Bus ist schon weg. Ich nehme das Fahrrad, aber es regnet stark. Um neun Uhr komme ich nass in den Kurs. Der Lehrer lächelt und sagt: „Bitte setz dich, aber nächstes Mal kommst du pünktlich.“"
+  },
+  {
+    title: "Eine Einladung zum Essen",
+    text: "Familie Weber lädt uns am Sonntag zum Mittagessen ein. Wir kaufen einen Strauß Blumen und eine Flasche Saft als Geschenk. Um zwölf Uhr klingeln wir an der Tür. Herr und Frau Weber begrüßen uns herzlich. Auf dem Tisch stehen Suppe, Fleisch, Kartoffeln, Gemüse und Salat. Wir unterhalten uns über den Urlaub, die Arbeit und unsere Hobbys. Nach dem Essen gibt es Kaffee und Kuchen."
+  },
+  {
+    title: "In der Stadt unterwegs",
+    text: "Das Zentrum unserer Stadt ist sehr lebendig. Es gibt Geschäfte, Cafés, Banken, Kirchen und ein großes Rathaus. Die Straßenbahn fährt alle zehn Minuten. Viele Menschen gehen zu Fuß oder fahren mit dem Fahrrad. An der Ampel warten wir auf Grün. Neben dem Brunnen sitzt ein Mann und spielt Gitarre. Ich mag diese Stadt, weil sie nicht zu groß ist."
+  },
+  {
+    title: "Krank zu Hause",
+    text: "Heute bleibe ich im Bett, weil ich Fieber und Kopfschmerzen habe. Meine Mutter bringt mir warmen Tee und Zitrone. Ich kann nicht essen und schlafe viel. Am Nachmittag ruft mein Freund an und fragt, wie es mir geht. Er schickt mir die Hausaufgaben per E-Mail. Ich hoffe, dass ich morgen wieder gesund bin."
+  },
+  {
+    title: "Im Museum",
+    text: "Am Sonntag gehen mein Bruder und ich ins Stadtmuseum. Der Eintritt ist für Studenten billig. Wir sehen alte Bilder, Fotos, Möbel und Kleidung aus dem letzten Jahrhundert. Ein Schild erklärt jedes Bild. Mein Bruder fotografiert gern, aber hier darf man nicht blitzlichten. Nach einer Stunde trinken wir im Museumscafé einen Kakao."
+  },
+  {
+    title: "Ein neuer Mitbewohner",
+    text: "Seit dieser Woche wohnt Paul in unserer WG. Er ist dreiundzwanzig Jahre alt und studiert Informatik. Wir zeigen ihm sein Zimmer, die Küche und das Bad. Am Abend kochen wir zusammen Nudeln mit Tomatensoße. Paul ist sehr freundlich und spielt gut Klavier. Wir machen einen Plan, wer wann putzt."
+  },
+  {
+    title: "Der Weg zur Arbeit",
+    text: "Jeden Morgen fahre ich mit dem Zug zur Arbeit. Der Weg dauert fünfunddreißig Minuten. Im Zug lese ich die Zeitung oder höre Musik. Manchmal ist der Zug voll und ich muss stehen. Am Bahnhof steige ich aus und gehe zehn Minuten zu Fuß. Wenn es schneit, fahre ich früher los."
+  },
+  {
+    title: "Beim Friseur",
+    text: "Meine Haare sind zu lang. Ich gehe zum Friseur ohne Termin und warte fünfzehn Minuten. Der Friseur fragt: „Wie möchten Sie die Haare?“ Ich sage: „Kurz und modern.“ Er wäscht meine Haare, schneidet sie und föhnt sie. Danach bezahle ich zwanzig Euro und gebe zwei Euro Trinkgeld. Ich sehe gut aus!"
+  },
+  {
+    title: "Ein Abend vor dem Fernseher",
+    text: "Nach einer langen Arbeitswoche habe ich keine Lust mehr zu kochen. Ich bestelle eine Pizza und mache das Licht im Wohnzimmer aus. Ich lege mich aufs Sofa und schalte den Fernseher ein. Zuerst kommt ein Bericht über das Wetter, dann ein Film. Ich schlafe fast ein. Um elf Uhr gehe ich ins Bett."
+  },
+  {
+    title: "Die Schule früher und heute",
+    text: "Mein Großvater erzählt oft von seiner Schule. Früher hatten die Schüler keine Tablets und keine Laptops. Sie schrieben mit Tinte und Füller. Die Klassen waren groß und der Lehrer war sehr streng. Heute haben wir Computer, Beamer und das Internet. Aber Hausaufgaben müssen wir trotzdem machen."
+  },
+  {
+    title: "Ein Picknick im Park",
+    text: "Heute ist es warm und sonnig. Sandra und ich machen ein Picknick im Park. Wir packen Brot, Käse, Gurken, Äpfel, Wasser und eine Decke ein. Unter einem großen Baum finden wir Schatten. Wir essen, reden und hören Vögel. Nach zwei Stunden räumen wir den Müll weg und gehen spazieren."
+  },
+  {
+    title: "Im Hotel ankommen",
+    text: "Wir kommen um vierzehn Uhr am Hotel an. An der Rezeption begrüßt uns eine freundliche Frau. Wir geben unsere Ausweise und bekommen den Schlüssel für Zimmer 304. Das Zimmer hat ein Bett, einen Tisch, einen Schrank und ein Bad. Das WLAN ist kostenlos. Wir packen die Koffer aus und gehen dann in die Stadt."
+  },
+  {
+    title: "Geld sparen",
+    text: "Ich möchte ein neues Fahrrad kaufen, aber es ist teuer. Deshalb spare ich jeden Monat Geld. Ich gehe nicht mehr so oft ins Café und kaufe keine teuren Marken. Wenn ich einkaufe, mache ich eine Liste. Mein Vater hilft mir auch ein bisschen. Im Sommer habe ich hoffentlich genug Geld."
+  },
+  {
+    title: "Ein schlechter Tag",
+    text: "Heute klappt gar nichts. Zuerst verliere ich meinen Schlüssel, dann finde ich den Regenschirm nicht. Im Bus vergesse ich mein Buch. Bei der Arbeit geht der Computer kaputt und der Drucker hat kein Papier. Am Abend bin ich müde und traurig. Ich mache einen Tee und gehe früh schlafen."
+  },
+  {
+    title: "Musik hören und spielen",
+    text: "Musik ist mein Lieblingshobby. Ich spiele seit fünf Jahren Gitarre. Jeden Abend übe ich dreißig Minuten in meinem Zimmer. Manchmal singe ich auch. Meine Schwester spielt Klavier. Am Wochenende spielen wir zusammen für unsere Eltern. Musik macht uns froh."
+  },
+  {
+    title: "Im Schwimmbad",
+    text: "Am Mittwoch gehe ich ins Hallenbad. Ich bezahle den Eintritt und gehe in die Umkleidekabine. Ich ziehe die Badehose an und dusche. Das Wasser ist angenehm warm. Ich schwimme zwanzig Bahnen und mache eine Pause am Beckenrand. Danach gehe ich in die Sauna. Nach einer Stunde fahre ich nach Hause."
+  },
+  {
+    title: "Ein Brief an die Freundin",
+    text: "Ich sitze am Schreibtisch und schreibe eine Postkarte an Maria. Sie wohnt in Spanien. Ich schreibe über das Wetter, meinen Deutschkurs und unsere neue Wohnung. Ich frage auch nach ihrer Familie und ihrem Job. Dann klebe ich eine Briefmarke auf und werfe die Karte in den Briefkasten."
+  },
+  {
+    title: "Frühstück im Café",
+    text: "Am Sonntag frühstücke ich gern im Café. Ich bestelle ein Croissant, zwei Brötchen, Butter, Marmelade und einen Milchkaffee. Neben mir sitzt ein älterer Mann und liest ein Buch. Die Musik ist leise. Ich genieße die Ruhe und plane meinen Tag."
+  },
+  {
+    title: "Die Familie am Telefon",
+    text: "Meine Eltern wohnen weit weg. Jeden Sonntag rufe ich sie an. Wir sprechen eine halbe Stunde. Meine Mutter erzählt über den Garten und die Nachbarn. Mein Vater fragt nach meinem Studium und meinen Noten. Am Ende sagen wir: „Bis nächste Woche, bleib gesund!“"
+  },
+  {
+    title: "Ein Ausflug in die Berge",
+    text: "Im Herbst fahren wir in die Berge. Die Luft ist frisch und klar. Wir wandern zwei Stunden auf einem schmalen Weg. Oben sehen wir eine kleine Hütte. Dort essen wir Suppe und Brot. Dann gehen wir wieder nach unten. Die Fotos sind super."
+  },
+  {
+    title: "Im Reisebüro",
+    text: "Ich möchte im Sommer nach Italien fliegen. Ich gehe ins Reisebüro und spreche mit einem Berater. Er zeigt mir verschiedene Hotels und Flugzeiten. Ein Hotel am Meer ist frei und nicht zu teuer. Ich buche das Zimmer und den Flug. Jetzt freue ich mich auf den Urlaub."
+  },
+  {
+    title: "Hausaufgaben machen",
+    text: "Nach der Schule trinke ich einen Saft und mache zuerst meine Hausaufgaben. Für Deutsch muss ich einen Text lesen und zehn Wörter lernen. Für Mathe rechne ich Aufgaben im Heft. Wenn etwas schwer ist, frage ich meinen Bruder. Um sechs Uhr bin ich fertig und habe frei."
+  },
+  {
+    title: "Der Wochenplan",
+    text: "Montags habe ich Deutsch und Sport. Dienstags arbeite ich im Café. Mittwochs gehe ich ins Kino oder ins Museum. Donnerstags habe ich wieder Deutsch und Treffen mit Freunden. Freitags putze ich die Wohnung. Am Wochenende habe ich Zeit für Familie und Ausflüge."
+  },
+  {
+    title: "Ein Fest im Dorf",
+    text: "Im Sommer gibt es ein großes Straßenfest in unserem Dorf. Überall sind Stände mit Essen, Getränken und Spielen. Die Feuerwehr spielt Musik. Kinder fahren Karussell und essen Zuckerwatte. Wir treffen viele Bekannte und tanzen auf dem Platz. Um zehn Uhr gehen wir zu Fuß nach Hause."
+  },
+  {
+    title: "In der Küche kochen",
+    text: "Heute koche ich Reis mit Gemüse und Fleisch. Zuerst wasche ich die Karotten, Paprika und Zwiebeln. Dann schneide ich alles klein. In der Pfanne brate ich das Fleisch mit Öl. Der Reis kocht im Topf. Nach zwanzig Minuten ist das Essen fertig. Es schmeckt sehr gut."
+  },
+  {
+    title: "Eine neue Brille",
+    text: "Ich sehe an der Tafel nicht mehr gut. Ich gehe zum Augenarzt und mache einen Test. Er sagt, ich brauche eine Brille. Beim Optiker suche ich eine schöne Fassung aus. Eine Woche später hole ich die Brille ab. Jetzt sehe ich alles klar und deutlich."
+  },
+  {
+    title: "Ein Tag im Garten",
+    text: "Unser Garten ist klein, aber schön. Im Frühling pflanzen wir Blumen und Kräuter. Mein Vater schneidet den Rasen und gießt die Bäume. Ich helfe ihm und sammle alte Blätter. Auf der Bank lesen wir ein Buch. Im Sommer essen wir dort oft zu Abend."
+  },
+  {
+    title: "Auf dem Bahnhof",
+    text: "Ich stehe am Bahnhof und warte auf den Zug nach München. Auf der Anzeigetafel steht: „Gleis 7, fünf Minuten Verspätung.“ Ich kaufe eine Zeitung und eine Flasche Wasser. Viele Menschen haben Koffer und Taschen. Endlich kommt der Zug und ich steige ein."
+  },
+  {
+    title: "Ein Geschenk kaufen",
+    text: "Meine Freundin hat bald Geburtstag. Ich überlege lange: Was mag sie? Sie trinkt gern Tee und liest gern. Ich kaufe eine schöne Tasse, ein Buch und ein bisschen Schokolade. Zu Hause packe ich alles in Geschenkpapier ein und schreibe eine Karte."
+  },
+  {
+    title: "Beim Zahnarzt",
+    text: "Ich habe ein Loch im Zahn und gehe zum Zahnarzt. Im Wartezimmer bin ich ein bisschen nervös. Die Zahnärztin ist sehr nett und erklärt alles. Die Behandlung dauert zwanzig Minuten und tut nicht weh. Ich soll zweimal am Tag putzen und weniger Süßigkeiten essen."
+  },
+  {
+    title: "Ein Spaziergang am Abend",
+    text: "Nach dem Abendessen gehe ich noch dreißig Minuten spazieren. Die Straßen sind ruhig und die Lampen brennen. Ich sehe Hunde, Jogger und Paare. Die frische Luft hilft mir beim Schlafen. Zu Hause trinke ich noch ein Glas Wasser."
+  },
+  {
+    title: "Im Supermarkt an der Kasse",
+    text: "Mein Wagen ist voll. Ich stelle mich an der Kasse an und lege alles auf das Band. Die Kassiererin scannt die Produkte schnell. „Das macht vierundvierzig Euro fünfzig“, sagt sie. Ich gebe fünfzig Euro und bekomme Rückgeld. Ich packe die Taschen und gehe hinaus."
+  },
+  {
+    title: "Ein neuer Job",
+    text: "Endlich habe ich eine Stelle als Verkäufer gefunden. Ich arbeite in einem großen Sportgeschäft. Meine Kollegen sind freundlich und zeigen mir alles. Ich muss Regale aufräumen, Preise prüfen und Kunden helfen. Die Arbeit macht Spaß und ich verdiene mein eigenes Geld."
+  },
+  {
+    title: "Regen in der Stadt",
+    text: "Heute regnet es den ganzen Tag. Die Menschen öffnen ihre Regenschirme und laufen schnell. Ich bleibe zu Hause, trinke Tee und höre Musik. Aus dem Fenster sehe ich die nassen Autos. Am Abend hört der Regen auf und der Himmel wird klar."
+  },
+  {
+    title: "Lernen mit Freunden",
+    text: "Vor der Prüfung lernen wir zu dritt in der Küche. Jeder macht Kaffee und bringt Kekse mit. Wir üben Grammatik, schreiben Dialoge und fragen uns gegenseitig Wörter. Wenn wir müde sind, machen wir zehn Minuten Pause und lachen. Das Lernen geht so viel leichter."
+  },
+  {
+    title: "Eine Reise mit dem Bus",
+    text: "Wir fahren mit dem Reisebus nach Prag. Die Fahrt dauert vier Stunden. Der Fahrer ist nett und macht zwei Pausen. Im Bus schlafe ich eine Stunde. In Prag machen wir eine Stadtführung und essen Suppe. Am Abend fahren wir wieder zurück."
+  },
+  {
+    title: "Das Haustier",
+    text: "Wir haben eine Katze. Sie heißt Luna, ist grau und schläft gern auf dem Sofa. Jeden Morgen bekommt sie Futter und frisches Wasser. Wenn ich nach Hause komme, wartet sie an der Tür. Am Wochenende spiele ich mit ihr mit einem Ball."
+  },
+  {
+    title: "Im Autohaus",
+    text: "Mein altes Auto ist kaputt. Ich gehe ins Autohaus und schaue mir neue und gebrauchte Autos an. Der Verkäufer erklärt die Preise und die Motoren. Ein kleiner blauer Wagen gefällt mir. Ich mache eine Probefahrt. Nächste Woche kaufe ich ihn vielleicht."
+  },
+  {
+    title: "Ein Konzert besuchen",
+    text: "Meine Freunde und ich gehen heute Abend ins Konzert. Die Band spielt Rock und Pop. Die Halle ist voll und es ist sehr laut. Alle singen mit und klatschen. Nach zwei Stunden sind wir heiser, aber glücklich."
+  },
+  {
+    title: "Der Morgen im Winter",
+    text: "Im Dezember ist es morgens noch dunkel und kalt. Ich ziehe Mantel, Schal, Handschuhe und Mütze an. Auf dem Auto liegt Schnee. Ich kratze das Eis ab und fahre vorsichtig los. Im Büro trinke ich zuerst einen heißen Kaffee."
+  },
+  {
+    title: "Eine Wohnung suchen",
+    text: "Ich suche eine kleine Wohnung in der Nähe der Universität. Ich lese Anzeigen im Internet und rufe Vermieter an. Heute besichtige ich eine Zwei-Zimmer-Wohnung im zweiten Stock. Sie ist hell und hat einen Balkon. Die Miete ist okay. Ich schreibe eine E-Mail an den Vermieter."
+  },
+  {
+    title: "Im Café mit Kollegen",
+    text: "In der Mittagspause gehen wir ins Café um die Ecke. Ich esse eine Suppe und trinke Wasser. Meine Kollegin nimmt einen Salat. Wir sprechen über das Projekt, den Chef und den Urlaub. Um ein Uhr gehen wir zurück ins Büro."
+  },
+  {
+    title: "Ein Fußballspiel im Fernsehen",
+    text: "Heute Abend spielt unsere Nationalmannschaft. Mein Vater und ich machen Chips und holen Cola. Viele Freunde kommen auch. Wir sitzen vor dem Fernseher und rufen laut. Als das Tor fällt, springen wir auf. Nach dem Spiel feiern wir auf dem Balkon."
+  },
+  {
+    title: "Die Nachbarn",
+    text: "Unsere Nachbarn sind sehr nett. Links wohnt ein altes Ehepaar mit einem Hund. Rechts wohnt eine junge Familie mit zwei Kindern. Wenn wir Hilfe brauchen, helfen sie sofort. Im Sommer grillen wir manchmal zusammen im Hof."
+  },
+  {
+    title: "Ein Tag am Strand",
+    text: "Die Sonne scheint und das Meer ist blau. Wir legen die Handtücher in den Sand. Ich gehe schwimmen, mein Bruder liest ein Buch. Später bauen wir eine Sandburg. Wir trinken viel Wasser und cremen uns ein, damit wir keinen Sonnenbrand bekommen."
+  },
+  {
+    title: "Im Elektronikmarkt",
+    text: "Mein Kopfhörer ist kaputt. Ich gehe in den Elektronikmarkt. Dort gibt es Handys, Laptops, Fernseher und Kameras. Ein Mitarbeiter hilft mir und zeigt drei Modelle. Ich kaufe einen schwarzen Kopfhörer für dreißig Euro. Zu Hause teste ich ihn sofort."
+  },
+  {
+    title: "Eine Hochzeit",
+    text: "Meine Cousine heiratet am Samstag. Alle tragen schöne Kleidung. In der Kirche sind viele Gäste. Danach feiern wir in einem großen Saal. Es gibt Musik, Tanz und viel Essen. Die Torte ist riesig und lecker. Wir bleiben bis Mitternacht."
+  },
+  {
+    title: "Der Computer spinnt",
+    text: "Ich möchte eine E-Mail schicken, aber der Computer reagiert nicht. Der Bildschirm ist schwarz. Ich drücke den Knopf, aber nichts passiert. Ich rufe meinen Freund an. Er kommt vorbei, prüft das Kabel und startet den PC neu. Jetzt funktioniert alles wieder."
+  },
+  {
+    title: "Ein Besuch beim Bäcker",
+    text: "Es ist Sonntag und wir haben kein Brot. Ich gehe zum Bäcker. Dort riecht es wunderbar nach Brot und Kuchen. Ich kaufe sechs Brötchen, ein Vollkornbrot und zwei Schokobrötchen. Zu Hause decken wir den Tisch und frühstücken zusammen."
+  },
+  {
+    title: "Im Kino",
+    text: "Heute Abend gehen wir ins Kino. Wir kaufen Tickets und Popcorn. Der Film ist ein Krimi und sehr spannend. Im Saal ist es dunkel und ruhig. Nach dem Film diskutieren wir, wer der Täter ist. Dann trinken wir noch etwas."
+  },
+  {
+    title: "Die Deutschprüfung",
+    text: "Morgen habe ich die A1-Prüfung. Heute wiederhole ich Wörter, Verben und Fragen. Ich packe Ausweis, Stift und Radiergummi ein. Ich gehe früh ins Bett, damit ich gut schlafe. Ich bin ein bisschen aufgeregt, aber ich schaffe das!"
+  },
+  {
+    title: "Ein Tag auf dem Land",
+    text: "Auf dem Land ist es sehr ruhig. Es gibt Wiesen, Felder, Wälder und kleine Häuser. Wir fahren mit dem Fahrrad vorbei an Kühen und Pferden. Ein Bauer winkt uns zu. Abends sehen wir viele Sterne am Himmel."
+  },
+  {
+    title: "Im Restaurant bestellen",
+    text: "Wir setzen uns an einen Tisch am Fenster. Der Kellner bringt die Karten. Ich frage: „Was empfehlen Sie?“ Er sagt: „Der Fisch ist heute sehr frisch.“ Ich bestelle Fisch mit Reis und einen Salat. Zum Trinken nehme ich Apfelsaft."
+  },
+  {
+    title: "Ein Umzugstag",
+    text: "Heute helfen uns vier Freunde beim Umzug. Wir tragen Kartons, Tische, Stühle und das Sofa in den Transporter. Es ist schwer und warm. In der neuen Wohnung stellen wir alles ab. Zum Dank bestellen wir Pizza und Cola für alle."
+  },
+  {
+    title: "Die Sprache lernen",
+    text: "Deutsch ist am Anfang nicht einfach, besonders die Artikel der, die und das. Aber jeden Tag ein bisschen lernen hilft. Ich höre Podcasts, lese kurze Texte und spreche mit meinem Partner. Fehler sind normal. Wichtig ist, dass man nicht aufgibt."
+  },
+  {
+    title: "Ein Sonntag zu Hause",
+    text: "Heute mache ich gar nichts. Ich schlafe bis zehn Uhr, trinke Kaffee im Bett und lese ein Buch. Am Nachmittag telefoniere ich mit meiner Oma. Am Abend koche ich Nudeln mit Käse. Danach sehe ich einen Film und gehe schlafen."
+  },
+  {
+    title: "In der Apotheke",
+    text: "Ich habe Husten und Schnupfen. Ich gehe in die Apotheke. Der Apotheker fragt, wie lange ich schon krank bin. Er gibt mir Tropfen und Bonbons. Ich bezahle und danke ihm. Zu Hause mache ich einen Tee."
+  },
+  {
+    title: "Eine Stadtrundfahrt",
+    text: "In Wien machen wir eine Stadtrundfahrt mit dem Bus. Wir sehen alte Schlösser, Parks und Museen. Der Guide erklärt die Geschichte der Stadt. Wir machen viele Fotos. Nach zwei Stunden steigen wir aus und trinken Kaffee."
+  },
+  {
+    title: "Der neue Mantel",
+    text: "Im Winter ist es kalt. Ich gehe in ein Kaufhaus und probiere drei Mäntel an. Ein grauer Mantel gefällt mir am besten. Er ist warm und lang. Ich kaufe ihn und trage ihn sofort auf dem Rückweg."
+  },
+  {
+    title: "Ein Anruf beim Arzt",
+    text: "Ich möchte einen Termin beim Arzt. Ich rufe um acht Uhr an, aber es ist besetzt. Um halb neun klappt es. Die Frau am Telefon fragt nach meinem Namen und meinen Beschwerden. Ich bekomme einen Termin um elf Uhr."
+  },
+  {
+    title: "Im Park joggen",
+    text: "Dreimal in der Woche jogge ich im Park. Ich trage Turnschuhe und eine Sportjacke. Zuerst gehe ich langsam, dann laufe ich dreißig Minuten. Danach mache ich Dehnübungen. Ich fühle mich frisch und gesund."
+  },
+  {
+    title: "Ein Essen mit der Firma",
+    text: "Heute Abend haben wir ein Essen mit allen Kollegen. Das Restaurant ist schick. Wir sitzen an einem langen Tisch. Der Chef hält eine kurze Rede und dankt uns für die Arbeit. Wir essen, trinken und lachen viel."
+  },
+  {
+    title: "Die Koffer packen",
+    text: "Morgen fliege ich nach Spanien. Ich lege Kleidung, Schuhe, Sonnenbrille, Ladegerät und Reisepass auf das Bett. Dann packe ich alles in den Koffer. Ich wiege ihn, damit er nicht zu schwer ist. Der Wecker steht auf fünf Uhr."
+  },
+  {
+    title: "Ein Besuch bei Freunden",
+    text: "Am Samstagabend besuchen wir Lukas und Lea. Sie wohnen in einem Haus mit Garten. Wir sitzen draußen und grillen Würstchen, Gemüse und Brot. Die Kinder spielen im Gras. Wir bleiben bis elf Uhr und fahren dann nach Hause."
+  },
+  {
+    title: "In der Werkstatt",
+    text: "Mein Fahrrad hat einen platten Reifen. Ich gehe in die Werkstatt. Der Mechaniker repariert den Schlauch in zwanzig Minuten. Das kostet fünfzehn Euro. Jetzt kann ich wieder sicher zur Schule fahren."
+  },
+  {
+    title: "Ein Tag im Büro ohne Pause",
+    text: "Heute habe ich sehr viel Arbeit. Ich muss Rechnungen schreiben, Tabellen prüfen und viele E-Mails beantworten. Ich esse mein Brot am Schreibtisch und trinke nur Wasser. Um sechs Uhr bin ich fertig und sehr müde."
+  },
+  {
+    title: "Die Jahreszeiten im Bild",
+    text: "Im Frühling sind die Wiesen grün. Im Sommer ist die Sonne gelb und heiß. Im Herbst sind die Blätter braun und rot. Im Winter ist alles weiß. Ich mag den Frühling und den Sommer am meisten."
+  },
+  {
+    title: "Ein Einkaufzettel",
+    text: "Bevor ich einkaufe, schreibe ich eine Liste: Milch, Eier, Butter, Brot, Äpfel, Käse, Nudeln und Wasser. So vergesse ich nichts und kaufe nicht zu viel. Im Laden gehe ich von Regal zu Regal."
+  },
+  {
+    title: "Im Café warten",
+    text: "Ich bin zwanzig Minuten zu früh. Ich setze mich ins Café und bestelle einen Tee. Ich schaue aus dem Fenster auf die Straße. Dann kommt mein Freund und winkt. Wir bestellen noch ein Stück Kuchen."
+  },
+  {
+    title: "Die Uhrzeit verstehen",
+    text: "In Deutschland sagen die Leute oft „halb neun“ für 8:30 Uhr. Das war am Anfang schwer für mich. Jetzt verstehe ich es gut. Viertel nach drei ist 3:15 Uhr und Viertel vor fünf ist 4:45 Uhr."
+  },
+  {
+    title: "Ein Ausflug ins Gebirge",
+    text: "Wir fahren mit dem Auto in die Alpen. Die Straßen sind kurvig. Wir parken das Auto und wandern zu einem Bergsee. Das Wasser ist kalt, aber klar. Wir machen ein Picknick und fahren am Abend zurück."
+  },
+  {
+    title: "Das Telefon aufladen",
+    text: "Mein Handy hat nur noch fünf Prozent Akku. Ich suche das Ladekabel, aber es ist weg. Mein Bruder gibt mir sein Kabel. Ich stecke es in die Steckdose. Nach einer Stunde ist das Handy wieder voll."
+  },
+  {
+    title: "Ein Tag mit der Kamera",
+    text: "Heute mache ich Fotos in der Stadt. Ich fotografiere alte Häuser, Brücken, Blumen und Menschen. Am Abend schaue ich die Bilder auf dem Laptop an. Zwei Fotos sind besonders schön. Ich schicke sie meinen Eltern."
+  },
+  {
+    title: "In der Küche aufräumen",
+    text: "Nach dem Essen ist die Küche schmutzig. Ich räume die Teller in die Spülmaschine, wische den Tisch ab und fege den Boden. Den Müll bringe ich nach draußen. Jetzt ist die Küche wieder sauber."
+  },
+  {
+    title: "Ein Gespräch über Hobbys",
+    text: "In der Pause sprechen wir über Hobbys. Sara malt gern, Tom kocht gern und ich fotografiere gern. Alle hören Musik und reisen gern. Wir merken, dass wir viele gleiche Interessen haben."
+  },
+  {
+    title: "Der erste Schnee",
+    text: "Heute Nacht hat es geschneit! Alles ist weiß. Kinder bauen einen Schneemann im Hof. Ich gehe zur Arbeit und muss vorsichtig gehen. Der Schnee ist schön, aber kalt."
+  },
+  {
+    title: "Eine Einladung zur Party",
+    text: "Am Freitag macht Lisa eine Party. Sie schickt mir eine Nachricht. Ich antworte: „Danke, ich komme gern!“ Ich kaufe eine Flasche Saft und überlege, was ich anziehe. Um acht Uhr gehe ich los."
+  },
+  {
+    title: "Das Leben in der Stadt",
+    text: "In der Stadt gibt es viel Lärm, aber auch viele Möglichkeiten. Man findet schnell Arbeit, gute Schulen, Ärzte und Geschäfte. Manche Menschen mögen das, andere wohnen lieber ruhig auf dem Dorf."
+  },
+  {
+    title: "Ein gutes Jahr",
+    text: "Dieses Jahr war toll. Ich habe Deutsch gelernt, neue Freunde gefunden und eine schöne Reise gemacht. Ich bin gesund und meine Familie auch. Nächstes Jahr möchte ich noch besser Deutsch sprechen."
+  }
 ];

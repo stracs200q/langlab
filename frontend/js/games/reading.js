@@ -3,10 +3,10 @@
    Local progress is stored per (language, level); missing levels show a safe guard. */
 import { store } from "../store.js?v=12";
 import { esc, icon } from "../ui.js?v=9";
-import enA1 from "../data/reading/en-a1.js?v=1";
-import enA2 from "../data/reading/en-a2.js?v=1";
-import deA1 from "../data/reading/de-a1.js?v=1";
-import deA2 from "../data/reading/de-a2.js?v=1";
+import enA1 from "../data/reading/en-a1.js?v=2";
+import enA2 from "../data/reading/en-a2.js?v=2";
+import deA1 from "../data/reading/de-a1.js?v=2";
+import deA2 from "../data/reading/de-a2.js?v=2";
 
 const DATASETS = {
   en: { a1: enA1, a2: enA2 },
@@ -73,6 +73,9 @@ export async function renderReading(container) {
   }
 
   const total = texts.length;
+  /* Each dataset entry is { title, text }; older plain strings still work. */
+  const titleOf = (i) => (typeof texts[i] === "string" ? "" : String(texts[i]?.title ?? ""));
+  const bodyOf = (i) => (typeof texts[i] === "string" ? texts[i] : String(texts[i]?.text ?? ""));
   const storageKey = `${STORAGE_PREFIX}.${lang}.${level}`;
   const state = { index: 0, done: new Set(), speed: "normal" };
   try {
@@ -139,15 +142,16 @@ export async function renderReading(container) {
                 const row = Math.floor(i / cols);
                 const col = row % 2 === 1 ? cols - 1 - (i % cols) : i % cols;
                 const stateLabel = done ? ", completed" : (unlocked ? "" : ", locked");
+                const title = titleOf(i);
                 return `<button class="reading-node${done ? " is-done" : ""}${unlocked ? "" : " is-locked"}" type="button"
                   style="grid-column:${col + 1};grid-row:${row + 1}" data-text="${i}"
                   ${unlocked ? "" : "disabled aria-disabled=\"true\""}
-                  aria-label="Text ${i + 1}${stateLabel}">
+                  aria-label="${esc(title)}${stateLabel}">
                   <span class="reading-node-thumb">
                     <span class="reading-node-circle">${i + 1}</span>
                     ${done ? `<span class="reading-node-check" aria-hidden="true">&#10003;</span>` : ""}
                   </span>
-                  <span class="reading-node-label">Text ${i + 1}</span>
+                  <span class="reading-node-label">${esc(title)}</span>
                 </button>`;
               }).join("")}
             </div>
@@ -237,9 +241,9 @@ export async function renderReading(container) {
           <div class="reading-stage" id="reading-stage">
             <div class="reading-scroll" id="reading-scroll">
               <div class="reading-sheet">
-                <div class="reading-sheet-num">Text ${num}</div>
+                <div class="reading-sheet-num">${esc(titleOf(state.index))}</div>
                 <div class="reading-text">
-                  ${formatText(texts[state.index]).map((block) => `<p>${esc(block)}</p>`).join("")}
+                  ${formatText(bodyOf(state.index)).map((block) => `<p>${esc(block)}</p>`).join("")}
                 </div>
               </div>
             </div>

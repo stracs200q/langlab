@@ -20,7 +20,7 @@ import { renderShadow } from "./games/shadow.js?v=3";
 import { renderRain } from "./games/rain.js?v=4";
 import { renderMatch } from "./games/match.js?v=3";
 import { renderSearch } from "./games/search.js?v=3";
-import { renderReading } from "./games/reading.js?v=8";
+import { renderReading } from "./games/reading.js?v=9";
 
 /* Every gameplay route exists once per language: /de/... and /en/... */
 const LANGUAGE_ROUTES = [
