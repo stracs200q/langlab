@@ -45,6 +45,7 @@ export async function renderHub(container) {
   const langName = store.config.languageName || (store.lang === "en" ? "English" : "German");
   const levelLabel = String(store.level || "a1").toUpperCase();
   const markedHref = `#${store.base}/play?marked=1&level=${store.level}&title=${encodeURIComponent("Marked Words")}`;
+  const readingHref = `#${store.base}/reading?level=${encodeURIComponent(store.level || "a1")}`;
 
   container.innerHTML = `
     <div class="page page--wide">
@@ -96,6 +97,16 @@ export async function renderHub(container) {
           <span class="kbd-hint" aria-hidden="true">▶</span>
         </a>
         ${fresh.map(gameCard).join("")}
+        <a class="game-card game-card--reading" href="${esc(readingHref)}">
+          <span class="game-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5Z"/><path d="M8 7.5h8M8 11h6"/></svg>
+          </span>
+          <span>
+            <h3>Reading</h3>
+            <p>Read one short text at a time, from 1 to 100.</p>
+          </span>
+          <span class="kbd-hint" aria-hidden="true">▶</span>
+        </a>
       </div>
     </div>`;
 }

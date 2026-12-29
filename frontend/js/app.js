@@ -8,7 +8,7 @@ import {
 import { esc, icon, openModal, toast } from "./ui.js?v=9";
 import { primeVoices } from "./speech.js";
 import { renderLanguages } from "./views/languages.js?v=2";
-import { renderHub } from "./views/games.js?v=10";
+import { renderHub } from "./views/games.js?v=11";
 import { renderRounds } from "./views/rounds.js?v=16";
 import { renderLevels } from "./views/levels.js?v=9";
 import { renderComplete } from "./views/complete.js?v=3";
@@ -20,6 +20,7 @@ import { renderShadow } from "./games/shadow.js?v=3";
 import { renderRain } from "./games/rain.js?v=4";
 import { renderMatch } from "./games/match.js?v=3";
 import { renderSearch } from "./games/search.js?v=3";
+import { renderReading } from "./games/reading.js?v=8";
 
 /* Every gameplay route exists once per language: /de/... and /en/... */
 const LANGUAGE_ROUTES = [
@@ -40,6 +41,7 @@ const LANGUAGE_ROUTES = [
   ["/rain", renderRain, ""],
   ["/match", renderMatch, ""],
   ["/search", renderSearch, ""],
+  ["/reading", renderReading, ""],
 ];
 
 const ROUTES = [
