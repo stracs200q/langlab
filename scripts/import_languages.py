@@ -27,11 +27,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LANG_ROOT = ROOT.parent / "languages"
 
+ATTACH_DIR = Path(os.environ.get("LANG_ATTACH_DIR", ".cloud-attachments"))
 ATTACH = {
-    "de_a1": ".cloud-attachments/64e44d1600c85e72581e01e3a52d08032b4b24fc62a74c4e1b9fd8dc7cc62e62.txt",
-    "de_a2": ".cloud-attachments/2a8cd333900c615c209476ffd3f64054f9c2e30900727da5db9c6491ec4e8a0f.txt",
-    "en_a1": ".cloud-attachments/3257b35a9b29bde2c8686ca0c6d9e413178041091ab64e27c2696e6bc29246d0.txt",
-    "en_a2": ".cloud-attachments/ad751f8b1c6f06056febc1ff6b27e2a8a03117c227f49ab60a88420895525fc1.txt",
+    "de_a1": ATTACH_DIR / "64e44d1600c85e72581e01e3a52d08032b4b24fc62a74c4e1b9fd8dc7cc62e62.txt",
+    "de_a2": ATTACH_DIR / "2a8cd333900c615c209476ffd3f64054f9c2e30900727da5db9c6491ec4e8a0f.txt",
+    "en_a1": ATTACH_DIR / "3257b35a9b29bde2c8686ca0c6d9e413178041091ab64e27c2696e6bc29246d0.txt",
+    "en_a2": ATTACH_DIR / "ad751f8b1c6f06056febc1ff6b27e2a8a03117c227f49ab60a88420895525fc1.txt",
 }
 FOLDERS = {
     "de_a1": LANG_ROOT / "Deutsch" / "A1",
