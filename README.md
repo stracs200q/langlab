@@ -202,4 +202,29 @@ in **Settings → Image sources**.
 
   images. Replace any of them with `assets/overrides/` entries.
 # langlab
+1. Interface (Choose a language)
+Entry screen where learners pick between English and German before starting a session.
+More languages are marked as coming soon while keeping progress separate per language.
+
+<img width="1920" height="933" alt="11" src="https://github.com/user-attachments/assets/3c498c11-0f0d-491c-8fa9-75c1fce34010" />
+
+### 2. Pick Levels
+Level selector showing CEFR tiers (A1–C2) with word counts and available rounds.
+Makes it clear which levels are ready to study and which are not in the dataset.
+
+<img width="1920" height="935" alt="12" src="https://github.com/user-attachments/assets/0af9681c-0df8-4e73-8b5f-3b14e73e7ef0" />
+
+### 3. Games Hub
+Main practice hub featuring *Type Your Words* alongside extra modes like *Marked Words* and *Word Rain*.
+Lets you jump into focused recall, listening, reading, or meaning drills at your own pace.
+
+<img width="1920" height="936" alt="13" src="https://github.com/user-attachments/assets/b935fe44-2c9c-4ca7-8cac-7f0b2799b161" />
+
+### 4. Rounds
+Topic-based round map breaking vocabulary into small sets (10 or 20 words per round).
+Tracks star progress in the original dataset order so you can resume where you left off.
+
+<img width="1919" height="936" alt="14" src="https://github.com/user-attachments/assets/dfbbf2bd-b9ba-461c-a0eb-55570a31ddab" />
+
 # langlab
+
