@@ -5,7 +5,7 @@ dataset — **exactly 549 English entries** and **exactly 578 German entries** (
 1 – N, original order preserved) — with local images, local pronunciation, game modes,
 rounds, marked words and mistake words. English and German keep separate progress.
 
-```
+```bash
 python run.py        →  http://127.0.0.1:8000
 ```
 
@@ -70,7 +70,37 @@ progress and mistake counters, level tree, DE flag, settings, profile), top-righ
 text-size toggle (3 steps, remembered in `localStorage`).
 
 ---
+## Setup & Run (VS Code)
 
+### 1. Prerequisites
+- Python 3.x installed and added to `PATH`
+- VS Code with the **Python** extension (optional, for editor support/debugging)
+
+### 2. Create & activate virtual environment
+```bash
+python -m venv .venv
+```
+# Windows (PowerShell):
+```bash
+.\.venv\Scripts\Activate.ps1
+```
+# Windows (Git Bash):
+```bash
+source .venv/Scripts/activate
+```
+# macOS / Linux:
+```bash
+source .venv/bin/activate
+```
+## 3. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+## 4. Run the app
+```bash
+python run.py
+```
+-----------------------------------------------------------------------------
 ## 2. Quick start
 
 Requirements: Python 3.10+ (tested on 3.14), a modern browser.
